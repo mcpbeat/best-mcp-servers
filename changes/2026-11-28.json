@@ -1,0 +1,165 @@
+{
+  "date": "2026-11-28",
+  "findings": {
+    "fixed": 2163,
+    "high": 124,
+    "new": 3331
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "obf.decode_exec",
+      "kind": "new_high",
+      "server": "PostOakLabs/ainumbers-mcp-apps",
+      "url": "https://mcpbeat.com/mcp-servers/ainumbers/tools/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "Areso/safe-ssh-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/areso/safe-ssh-mcp/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "aarwitz/tapp",
+      "url": "https://mcpbeat.com/mcp-servers/aarwitz/tapp/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "unsoldgroup/mail-index",
+      "url": "https://mcpbeat.com/mcp-servers/alunsoldantarctica/mail-index/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "iowarp/clio-kit",
+      "url": "https://mcpbeat.com/mcp-servers/iowarp/jarvis-mcp/"
+    },
+    {
+      "detail": "exfil.cloud_meta",
+      "kind": "new_high",
+      "server": "nirholas/three.ws",
+      "url": "https://mcpbeat.com/mcp-servers/nirholas/threews-avatar/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "samvallad33/vestige",
+      "url": "https://mcpbeat.com/mcp-servers/samvallad33/vestige/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "tenzro/tenzro-network",
+      "url": "https://mcpbeat.com/mcp-servers/tenzro/tenzro-lifi/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "hashgraph-online/hol-guard",
+      "url": "https://mcpbeat.com/mcp-servers/hashgraph-online/hol-guard/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "ArtJack/verdict",
+      "url": "https://mcpbeat.com/mcp-servers/artjack/verdict/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "Cotal-AI/Cotal",
+      "url": "https://mcpbeat.com/mcp-servers/cotal/cotal/"
+    },
+    {
+      "detail": "combo.secrets_out",
+      "kind": "new_high",
+      "server": "allooloo/cm-kg",
+      "url": "https://mcpbeat.com/mcp-servers/allooloo/cm-kg/"
+    },
+    {
+      "detail": "fetch_page_content",
+      "kind": "schema",
+      "server": "keenableai/keenable-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/keenable/web-search/"
+    },
+    {
+      "detail": "createSpeech",
+      "kind": "schema",
+      "server": "Ludo-AI/ludo-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/ludo/game-assets/"
+    },
+    {
+      "detail": "search_recordings",
+      "kind": "schema",
+      "server": "memoket/memoket-backend-go",
+      "url": "https://mcpbeat.com/mcp-servers/memoket/memoket/"
+    },
+    {
+      "detail": "nfe_previsualizar",
+      "kind": "schema",
+      "server": "BrasilNFe/brasilnfe-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/com-brasilnfe/fiscal/"
+    },
+    {
+      "detail": "compare_sites",
+      "kind": "schema",
+      "server": "azmartone67/dchub-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/dchub/mcp-server/"
+    },
+    {
+      "detail": "write_content_candidates",
+      "kind": "schema",
+      "server": "covariance-network/productclank-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/productclank/productclank/"
+    },
+    {
+      "detail": "check_queue_model",
+      "kind": "schema",
+      "server": "chiaha-ai/queuesim-site",
+      "url": "https://mcpbeat.com/mcp-servers/queuesim/public/"
+    },
+    {
+      "detail": "sapiens_image",
+      "kind": "schema",
+      "server": "inhabitants/sapiens-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/sapiensinteticos/sapiens/"
+    },
+    {
+      "detail": "create_invoice",
+      "kind": "schema",
+      "server": "tzatti1/zugferd-validator",
+      "url": "https://mcpbeat.com/mcp-servers/zugferd-validator/validator/"
+    },
+    {
+      "detail": "pdf_protect",
+      "kind": "schema",
+      "server": "pdfops/pdfops-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/pdfops/pdfops-mcp/"
+    },
+    {
+      "detail": "find_paid_service",
+      "kind": "schema",
+      "server": "jalcodev/nohumans-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/nohumans/registry/"
+    },
+    {
+      "detail": "prospect_french_companies",
+      "kind": "schema",
+      "server": "sirenic-eu/sirenic-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/sirenic/sirenic/"
+    }
+  ],
+  "servers": {
+    "gone": 45,
+    "new": 927
+  },
+  "source": "https://mcpbeat.com/data/2026-11-28/",
+  "tools": {
+    "added": 2048,
+    "removed": 908,
+    "schema_changed": 2609
+  }
+}
