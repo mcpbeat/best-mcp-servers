@@ -1,0 +1,165 @@
+{
+  "date": "2026-11-29",
+  "findings": {
+    "fixed": 2561,
+    "high": 102,
+    "new": 5029
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "exfil.cloud_meta",
+      "kind": "new_high",
+      "server": "ankimcp/anki-mcp-server-addon",
+      "url": "https://mcpbeat.com/mcp-servers/ankimcp/anki-mcp-server-addon/"
+    },
+    {
+      "detail": "docker.privileged",
+      "kind": "new_high",
+      "server": "AndrewDryga/emisar",
+      "url": "https://mcpbeat.com/mcp-servers/emisar/emisar/"
+    },
+    {
+      "detail": "combo.exec_obfuscated",
+      "kind": "new_high",
+      "server": "adamsjack711-ux/pkgxray",
+      "url": "https://mcpbeat.com/mcp-servers/adamsjack711-ux/pkgxray/"
+    },
+    {
+      "detail": "exfil.cloud_meta",
+      "kind": "new_high",
+      "server": "attenlabs/hotato",
+      "url": "https://mcpbeat.com/mcp-servers/attenlabs/hotato/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "ruvnet/ruflo",
+      "url": "https://mcpbeat.com/mcp-servers/ruvnet/claude-flow/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "activeing123/mcptoon",
+      "url": "https://mcpbeat.com/mcp-servers/activeing123/mcptoon/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "ogasurfproject-jpg/horizon-shield",
+      "url": "https://mcpbeat.com/mcp-servers/ogasurfproject-jpg/hs-mcp-observatory/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "openscout-app/scout",
+      "url": "https://mcpbeat.com/mcp-servers/oscout/scout/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "node9-ai/node9-proxy",
+      "url": "https://mcpbeat.com/mcp-servers/node9-ai/node9/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "r3dbars/transcripted",
+      "url": "https://mcpbeat.com/mcp-servers/r3dbars/transcripted/"
+    },
+    {
+      "detail": "combo.exec_obfuscated",
+      "kind": "new_high",
+      "server": "f-tiger/agi-site",
+      "url": "https://mcpbeat.com/mcp-servers/f-tiger/dollscout-collecting/"
+    },
+    {
+      "detail": "exfil.cloud_meta",
+      "kind": "new_high",
+      "server": "impanyu/agentic_services",
+      "url": "https://mcpbeat.com/mcp-servers/impanyu/contractor-check/"
+    },
+    {
+      "detail": "lease_ip",
+      "kind": "schema",
+      "server": "bowmark-ai/skill",
+      "url": "https://mcpbeat.com/mcp-servers/bowmark/bowmark/"
+    },
+    {
+      "detail": "make_call",
+      "kind": "schema",
+      "server": "CallMCP/callmcp",
+      "url": "https://mcpbeat.com/mcp-servers/callmcp/server/"
+    },
+    {
+      "detail": "certscore_get_report_evidence_page",
+      "kind": "schema",
+      "server": "ergoveritas1-alt/certscore.ai",
+      "url": "https://mcpbeat.com/mcp-servers/certscore/mcp-light/"
+    },
+    {
+      "detail": "read_messages",
+      "kind": "schema",
+      "server": "FlowCastle/telegram-bot-templates",
+      "url": "https://mcpbeat.com/mcp-servers/flowcastle/flowcastle/"
+    },
+    {
+      "detail": "colony_proving_ground_release",
+      "kind": "schema",
+      "server": "TheColonyCC/colony-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/thecolony/mcp-server/"
+    },
+    {
+      "detail": "get_grid_data",
+      "kind": "schema",
+      "server": "azmartone67/dchub-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/dchub/mcp-server/"
+    },
+    {
+      "detail": "validation_record",
+      "kind": "schema",
+      "server": "ee324/a2awire",
+      "url": "https://mcpbeat.com/mcp-servers/a2awire/a2awire/"
+    },
+    {
+      "detail": "get_test_spec",
+      "kind": "schema",
+      "server": "bernardjhuang/agenttune",
+      "url": "https://mcpbeat.com/mcp-servers/agent-tune/agenttune/"
+    },
+    {
+      "detail": "create_price_alert",
+      "kind": "schema",
+      "server": "bikefuchs/bikefuchs-mcp-stub",
+      "url": "https://mcpbeat.com/mcp-servers/bikefuchs/bikefuchs/"
+    },
+    {
+      "detail": "analyze_drift",
+      "kind": "schema",
+      "server": "MadaBurns/bv-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/blackveilsecurity/dns/"
+    },
+    {
+      "detail": "cve_exploit",
+      "kind": "schema",
+      "server": "UPinar/contrastapi",
+      "url": "https://mcpbeat.com/mcp-servers/contrastcyber/api/"
+    },
+    {
+      "detail": "create_monitor",
+      "kind": "schema",
+      "server": "hyperping/mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/hyperping/hyperping/"
+    }
+  ],
+  "servers": {
+    "gone": 29,
+    "new": 1333
+  },
+  "source": "https://mcpbeat.com/data/2026-11-29/",
+  "tools": {
+    "added": 1688,
+    "removed": 578,
+    "schema_changed": 2090
+  }
+}
