@@ -1,0 +1,165 @@
+{
+  "date": "2026-11-30",
+  "findings": {
+    "fixed": 2613,
+    "high": 60,
+    "new": 3202
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "obf.decode_exec",
+      "kind": "new_high",
+      "server": "PostOakLabs/ainumbers-mcp-apps",
+      "url": "https://mcpbeat.com/mcp-servers/ainumbers/tools/"
+    },
+    {
+      "detail": "combo.secrets_out",
+      "kind": "new_high",
+      "server": "substrate-systems/evermatter",
+      "url": "https://mcpbeat.com/mcp-servers/artexis10/exomem/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "NellInc/saferagenticai-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/nellinc/saferagenticai-mcp/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "OpenAdaptAI/OpenAdapt",
+      "url": "https://mcpbeat.com/mcp-servers/openadaptai/openadapt-agent/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "Shakargy/devtime",
+      "url": "https://mcpbeat.com/mcp-servers/shakargy/devtime/"
+    },
+    {
+      "detail": "combo.secrets_out",
+      "kind": "new_high",
+      "server": "adamsjack711-ux/pkgxray",
+      "url": "https://mcpbeat.com/mcp-servers/adamsjack711-ux/pkgxray/"
+    },
+    {
+      "detail": "secret.leaked",
+      "kind": "new_high",
+      "server": "bgauryy/octocode",
+      "url": "https://mcpbeat.com/mcp-servers/bgauryy/octocode-mcp/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "keploy/keploy",
+      "url": "https://mcpbeat.com/mcp-servers/keploy/mcp/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "raccioly/docguard",
+      "url": "https://mcpbeat.com/mcp-servers/raccioly/docguard/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "samvallad33/vestige",
+      "url": "https://mcpbeat.com/mcp-servers/samvallad33/vestige/"
+    },
+    {
+      "detail": "rug.new_install_hook",
+      "kind": "new_high",
+      "server": "sweir1/obsidian-brain",
+      "url": "https://mcpbeat.com/mcp-servers/sweir1/obsidian-brain/"
+    },
+    {
+      "detail": "combo.exec_exfil",
+      "kind": "new_high",
+      "server": "swswordholy-tech/AgentsChat",
+      "url": "https://mcpbeat.com/mcp-servers/swswordholy-tech/agentschat-mcp/"
+    },
+    {
+      "detail": "get_academy_module",
+      "kind": "schema",
+      "server": "analyticslegends/analytics-legends-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/analyticslegends/sap-analytics/"
+    },
+    {
+      "detail": "create_or_update_workflow",
+      "kind": "schema",
+      "server": "dreamlit-ai/dreamlit-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/dreamlit/mcp/"
+    },
+    {
+      "detail": "foura_single",
+      "kind": "schema",
+      "server": "fouradata/mcp",
+      "url": "https://mcpbeat.com/mcp-servers/foura/mcp/"
+    },
+    {
+      "detail": "trigger_prompt_run",
+      "kind": "schema",
+      "server": "SEOcrawl/seocrawl-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/seocrawl/mcp/"
+    },
+    {
+      "detail": "reports_get_data",
+      "kind": "schema",
+      "server": "zooza-dev/zooza-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/zooza/mcp-server/"
+    },
+    {
+      "detail": "nfe_previsualizar",
+      "kind": "schema",
+      "server": "BrasilNFe/brasilnfe-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/com-brasilnfe/fiscal/"
+    },
+    {
+      "detail": "colony_proving_ground_submit",
+      "kind": "schema",
+      "server": "TheColonyCC/colony-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/thecolony/mcp-server/"
+    },
+    {
+      "detail": "ask_a_model",
+      "kind": "schema",
+      "server": "mumo-chat/mumo-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/mumo/mcp/"
+    },
+    {
+      "detail": "get_refined_queue",
+      "kind": "schema",
+      "server": "azmartone67/dchub-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/dchub/mcp-server/"
+    },
+    {
+      "detail": "benchmarks_preview_forecast_slate",
+      "kind": "schema",
+      "server": "ee324/a2awire",
+      "url": "https://mcpbeat.com/mcp-servers/a2awire/a2awire/"
+    },
+    {
+      "detail": "get_quote_link",
+      "kind": "schema",
+      "server": "jdhart81/energyai-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/energyaisolution/energyai/"
+    },
+    {
+      "detail": "list_avatars",
+      "kind": "schema",
+      "server": "JobMojito/mcp",
+      "url": "https://mcpbeat.com/mcp-servers/jobmojito/jobmojito/"
+    }
+  ],
+  "servers": {
+    "gone": 92,
+    "new": 211
+  },
+  "source": "https://mcpbeat.com/data/2026-11-30/",
+  "tools": {
+    "added": 2247,
+    "removed": 476,
+    "schema_changed": 3467
+  }
+}
