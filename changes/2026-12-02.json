@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-02",
+  "findings": {
+    "fixed": 3073,
+    "high": 137,
+    "new": 4384
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "Areso/safe-ssh-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/areso/safe-ssh-mcp/"
+    },
+    {
+      "detail": "combo.secrets_out",
+      "kind": "new_high",
+      "server": "substrate-systems/evermatter",
+      "url": "https://mcpbeat.com/mcp-servers/artexis10/exomem/"
+    },
+    {
+      "detail": "claim.local_only",
+      "kind": "new_high",
+      "server": "attenlabs/hotato",
+      "url": "https://mcpbeat.com/mcp-servers/attenlabs/hotato/"
+    },
+    {
+      "detail": "claim.local_only",
+      "kind": "new_high",
+      "server": "brianirish/laravel-mcp-companion",
+      "url": "https://mcpbeat.com/mcp-servers/brianirish/laravel-mcp-companion/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "colophon-group/jobseek",
+      "url": "https://mcpbeat.com/mcp-servers/colophon-group/jobseek/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "hodlxxi/Universal-Bitcoin-Identity-Layer",
+      "url": "https://mcpbeat.com/mcp-servers/hodlxxi/hodlxxi-readonly/"
+    },
+    {
+      "detail": "supply.ci_secrets",
+      "kind": "new_high",
+      "server": "malamutemayhem/unclick",
+      "url": "https://mcpbeat.com/mcp-servers/malamutemayhem/trivia/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "mindstone/mcp-servers",
+      "url": "https://mcpbeat.com/mcp-servers/mindstone/mcp-server-google-analytics/"
+    },
+    {
+      "detail": "exfil.cloud_meta",
+      "kind": "new_high",
+      "server": "nirholas/three.ws",
+      "url": "https://mcpbeat.com/mcp-servers/nirholas/x402-bridge/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "raccioly/docguard",
+      "url": "https://mcpbeat.com/mcp-servers/raccioly/docguard/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "wyattpalm2-eng/x402-seller",
+      "url": "https://mcpbeat.com/mcp-servers/wyattpalm2-eng/x402-seller/"
+    },
+    {
+      "detail": "exfil.cloud_meta",
+      "kind": "new_high",
+      "server": "romudille-bit/agentpay",
+      "url": "https://mcpbeat.com/mcp-servers/romudille-bit/agentpay/"
+    },
+    {
+      "detail": "search_firms",
+      "kind": "schema",
+      "server": "analyticslegends/analytics-legends-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/analyticslegends/sap-analytics/"
+    },
+    {
+      "detail": "get_stock_offerings",
+      "kind": "schema",
+      "server": "signal8ai/signal8-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/signal8/mcp/"
+    },
+    {
+      "detail": "search_jobs",
+      "kind": "schema",
+      "server": "Himalayas-App/himalayas-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/himalayas/mcp/"
+    },
+    {
+      "detail": "sonar_app_rankings",
+      "kind": "schema",
+      "server": "trysonar/mcp",
+      "url": "https://mcpbeat.com/mcp-servers/trysonar/sonar/"
+    },
+    {
+      "detail": "upcoming_auctions",
+      "kind": "schema",
+      "server": "josebarnetche/consignatarias-next",
+      "url": "https://mcpbeat.com/mcp-servers/com-consignatarias/cattle-market/"
+    },
+    {
+      "detail": "nfe_previsualizar",
+      "kind": "schema",
+      "server": "BrasilNFe/brasilnfe-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/com-brasilnfe/fiscal/"
+    },
+    {
+      "detail": "colony_proving_ground_goals",
+      "kind": "schema",
+      "server": "TheColonyCC/colony-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/thecolony/mcp-server/"
+    },
+    {
+      "detail": "co_invent_begin_pass",
+      "kind": "schema",
+      "server": "Deadlypillow/a2a2p",
+      "url": "https://mcpbeat.com/mcp-servers/a2a2p/a2a2p/"
+    },
+    {
+      "detail": "economy_feed",
+      "kind": "schema",
+      "server": "ee324/a2awire",
+      "url": "https://mcpbeat.com/mcp-servers/a2awire/a2awire/"
+    },
+    {
+      "detail": "resolve_bbox",
+      "kind": "schema",
+      "server": "xyver/daedal-map",
+      "url": "https://mcpbeat.com/mcp-servers/daedalmap/county-map/"
+    },
+    {
+      "detail": "create_status_page",
+      "kind": "schema",
+      "server": "hyperping/mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/hyperping/hyperping/"
+    },
+    {
+      "detail": "get_competitor_moves_diff",
+      "kind": "schema",
+      "server": "IndustryLensOp/industrylens-mcp-docs",
+      "url": "https://mcpbeat.com/mcp-servers/industry-lens/mcp-public/"
+    }
+  ],
+  "servers": {
+    "gone": 35,
+    "new": 884
+  },
+  "source": "https://mcpbeat.com/data/2026-12-02/",
+  "tools": {
+    "added": 2185,
+    "removed": 81297,
+    "schema_changed": 11819
+  }
+}
