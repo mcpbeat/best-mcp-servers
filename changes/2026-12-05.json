@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-05",
+  "findings": {
+    "fixed": 3132,
+    "high": 276,
+    "new": 5960
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "paperclipai/paperclip",
+      "url": "https://mcpbeat.com/mcp-servers/incorporatedpartners/labelhead-artist-momentum/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "Lykhoyda/ask-llm",
+      "url": "https://mcpbeat.com/mcp-servers/lykhoyda/ask-claude/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "NellInc/saferagenticai-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/nellinc/saferagenticai-mcp/"
+    },
+    {
+      "detail": "combo.exec_exfil",
+      "kind": "new_high",
+      "server": "aarwitz/tapp",
+      "url": "https://mcpbeat.com/mcp-servers/aarwitz/tapp/"
+    },
+    {
+      "detail": "claim.local_only",
+      "kind": "new_high",
+      "server": "attenlabs/hotato",
+      "url": "https://mcpbeat.com/mcp-servers/attenlabs/hotato/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "getmarrow/marrow-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/getmarrow/marrow/"
+    },
+    {
+      "detail": "combo.exec_exfil",
+      "kind": "new_high",
+      "server": "hostinger/api-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/hostinger/hostinger-api-mcp/"
+    },
+    {
+      "detail": "combo.secrets_out",
+      "kind": "new_high",
+      "server": "kensaurus/mushi-mushi",
+      "url": "https://mcpbeat.com/mcp-servers/kensaurus/mushi-mushi/"
+    },
+    {
+      "detail": "net.reverse_shell",
+      "kind": "new_high",
+      "server": "keploy/keploy",
+      "url": "https://mcpbeat.com/mcp-servers/keploy/mcp/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "mindstone/mcp-servers",
+      "url": "https://mcpbeat.com/mcp-servers/mindstone/mcp-server-openai-image/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "nirholas/three.ws",
+      "url": "https://mcpbeat.com/mcp-servers/nirholas/marketplace-mcp/"
+    },
+    {
+      "detail": "exfil.cloud_meta",
+      "kind": "new_high",
+      "server": "nirholas/three.ws",
+      "url": "https://mcpbeat.com/mcp-servers/nirholas/threews-agent/"
+    },
+    {
+      "detail": "create_booking_intent",
+      "kind": "schema",
+      "server": "autonomad-ai/autonomad",
+      "url": "https://mcpbeat.com/mcp-servers/autonomad/travel/"
+    },
+    {
+      "detail": "create_database_sync",
+      "kind": "schema",
+      "server": "TOT-Concept/mcp-server-entity-enricher",
+      "url": "https://mcpbeat.com/mcp-servers/entityenricher/enricher/"
+    },
+    {
+      "detail": "list_available_styles",
+      "kind": "schema",
+      "server": "Retro-Diffusion/retro-diffusion-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/retrodiffusion/pixel-art/"
+    },
+    {
+      "detail": "get_top_movers",
+      "kind": "schema",
+      "server": "signal8ai/signal8-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/signal8/mcp/"
+    },
+    {
+      "detail": "get_roster",
+      "kind": "schema",
+      "server": "jdguggs10/flaim-fantasy",
+      "url": "https://mcpbeat.com/mcp-servers/flaim/mcp/"
+    },
+    {
+      "detail": "realty_loan_limit",
+      "kind": "schema",
+      "server": "sallim-app/korea-realty",
+      "url": "https://mcpbeat.com/mcp-servers/sallim/korea-realty/"
+    },
+    {
+      "detail": "check_species_compatibility",
+      "kind": "schema",
+      "server": "techgardeners/atlarium-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/atlarium/habitat-database/"
+    },
+    {
+      "detail": "colony_proving_ground_take",
+      "kind": "schema",
+      "server": "TheColonyCC/colony-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/thecolony/mcp-server/"
+    },
+    {
+      "detail": "execute_plan",
+      "kind": "schema",
+      "server": "azmartone671/dchub-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/dchub/mcp-server/"
+    },
+    {
+      "detail": "get_tool_help",
+      "kind": "schema",
+      "server": "xyver/daedal-map",
+      "url": "https://mcpbeat.com/mcp-servers/daedalmap/county-map/"
+    },
+    {
+      "detail": "frantic.read_board",
+      "kind": "schema",
+      "server": "gofrantic/frantic-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/gofrantic/frantic/"
+    },
+    {
+      "detail": "open_in_studio",
+      "kind": "schema",
+      "server": "w1ne/kernelCAD-web",
+      "url": "https://mcpbeat.com/mcp-servers/kernelcad/kernelcad/"
+    }
+  ],
+  "servers": {
+    "gone": 26,
+    "new": 1043
+  },
+  "source": "https://mcpbeat.com/data/2026-12-05/",
+  "tools": {
+    "added": 3167,
+    "removed": 4880,
+    "schema_changed": 2803
+  }
+}
