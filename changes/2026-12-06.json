@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-06",
+  "findings": {
+    "fixed": 899,
+    "high": 161,
+    "new": 2577
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "iowarp/clio-kit",
+      "url": "https://mcpbeat.com/mcp-servers/iowarp/spack-mcp/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "thomasxm/CrowdSentinels-AI-MCP",
+      "url": "https://mcpbeat.com/mcp-servers/thomasxm/crowdsentinel-mcp-server/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "hashgraph-online/hol-guard",
+      "url": "https://mcpbeat.com/mcp-servers/hashgraph-online/hol-guard/"
+    },
+    {
+      "detail": "combo.secrets_out",
+      "kind": "new_high",
+      "server": "omarfff/OSA",
+      "url": "https://mcpbeat.com/mcp-servers/omarfff/osa-procurement-guard/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "Cotal-AI/Cotal",
+      "url": "https://mcpbeat.com/mcp-servers/cotal/cotal/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "leancoderkavy/premiere-pro-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/leancoderkavy/premiere-pro/"
+    },
+    {
+      "detail": "combo.secrets_out",
+      "kind": "new_high",
+      "server": "corabase/corabase",
+      "url": "https://mcpbeat.com/mcp-servers/rebasepro/rebase/"
+    },
+    {
+      "detail": "claim.local_only",
+      "kind": "new_high",
+      "server": "Nodesify/astria",
+      "url": "https://mcpbeat.com/mcp-servers/nodesify/astria/"
+    },
+    {
+      "detail": "net.reverse_shell",
+      "kind": "new_high",
+      "server": "MiFaZhan/jms-client",
+      "url": "https://mcpbeat.com/mcp-servers/mifazhan/jms-client/"
+    },
+    {
+      "detail": "combo.obf_exfil",
+      "kind": "new_high",
+      "server": "TeamDzX/workflow-companion",
+      "url": "https://mcpbeat.com/mcp-servers/teamdzx/workflow-companion/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "benethos-hub/yahoo-finance-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/benethos-hub/benethos-yahoo-finance-mcp/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "shiyue1250/nuttle",
+      "url": "https://mcpbeat.com/mcp-servers/shiyue1250/nuttle/"
+    },
+    {
+      "detail": "projects_search",
+      "kind": "schema",
+      "server": "CMS87/epinu-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/epinu/epinu/"
+    },
+    {
+      "detail": "mlp_projection",
+      "kind": "schema",
+      "server": "luc253/lucasandersen-ai",
+      "url": "https://mcpbeat.com/mcp-servers/lucasandersen/mlp-tax/"
+    },
+    {
+      "detail": "get_snow_report",
+      "kind": "schema",
+      "server": "mikeslone/snowsure-web",
+      "url": "https://mcpbeat.com/mcp-servers/snowsure/snow/"
+    },
+    {
+      "detail": "market_stats",
+      "kind": "schema",
+      "server": "Evlek/evlek-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/evlek/mcp-server/"
+    },
+    {
+      "detail": "zone_stats",
+      "kind": "schema",
+      "server": "htristram/trustydata-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/trustydata/trustydata/"
+    },
+    {
+      "detail": "get_quantum_exposure",
+      "kind": "schema",
+      "server": "bykarantelicom/bykaranteli-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/bykaranteli/mcp/"
+    },
+    {
+      "detail": "evaluate_script",
+      "kind": "schema",
+      "server": "w1ne/kernelCAD-web",
+      "url": "https://mcpbeat.com/mcp-servers/kernelcad/kernelcad/"
+    },
+    {
+      "detail": "goal-request-ac-change",
+      "kind": "schema",
+      "server": "dev-lab-global/planner",
+      "url": "https://mcpbeat.com/mcp-servers/monopoly-gold-planner/mcp/"
+    },
+    {
+      "detail": "find_paid_service",
+      "kind": "schema",
+      "server": "jalcodev/nohumans-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/nohumans/registry/"
+    },
+    {
+      "detail": "check_brand",
+      "kind": "schema",
+      "server": "Parsegl/parse",
+      "url": "https://mcpbeat.com/mcp-servers/parse/mcp/"
+    },
+    {
+      "detail": "alterlab_scrape",
+      "kind": "schema",
+      "server": "RapierCraft/alterlab-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/alterlab/mcp-server/"
+    },
+    {
+      "detail": "apis_io_search",
+      "kind": "schema",
+      "server": "api-search/apis-io-aws",
+      "url": "https://mcpbeat.com/mcp-servers/apis/apis-io/"
+    }
+  ],
+  "servers": {
+    "gone": 33,
+    "new": 923
+  },
+  "source": "https://mcpbeat.com/data/2026-12-06/",
+  "tools": {
+    "added": 2331,
+    "removed": 1384,
+    "schema_changed": 2507
+  }
+}
