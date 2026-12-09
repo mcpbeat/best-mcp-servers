@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-08",
+  "findings": {
+    "fixed": 3196,
+    "high": 171,
+    "new": 5678
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "exfil.cloud_meta",
+      "kind": "new_high",
+      "server": "fulcradynamics/fulcra-context-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/fulcradynamics/context/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "EllisMorrow/Caelune",
+      "url": "https://mcpbeat.com/mcp-servers/ellismorrow/caelune-mcp/"
+    },
+    {
+      "detail": "obf.decode_exec",
+      "kind": "new_high",
+      "server": "MikeyPetrillo/Agent402",
+      "url": "https://mcpbeat.com/mcp-servers/mikeypetrillo/agent402/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "OpenAdaptAI/OpenAdapt",
+      "url": "https://mcpbeat.com/mcp-servers/openadaptai/openadapt-agent/"
+    },
+    {
+      "detail": "net.reverse_shell",
+      "kind": "new_high",
+      "server": "anp2dev/anp2",
+      "url": "https://mcpbeat.com/mcp-servers/anp2dev/anp2-mcp-server/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "asklokesh/loki-mode",
+      "url": "https://mcpbeat.com/mcp-servers/asklokesh/loki-mode/"
+    },
+    {
+      "detail": "claim.local_only",
+      "kind": "new_high",
+      "server": "brianirish/laravel-mcp-companion",
+      "url": "https://mcpbeat.com/mcp-servers/brianirish/laravel-mcp-companion/"
+    },
+    {
+      "detail": "exfil.cloud_meta",
+      "kind": "new_high",
+      "server": "corsur/swarm-tips",
+      "url": "https://mcpbeat.com/mcp-servers/corsur/swarm-tips/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "gowtham0992/link",
+      "url": "https://mcpbeat.com/mcp-servers/gowtham0992/link/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "iowarp/clio-kit",
+      "url": "https://mcpbeat.com/mcp-servers/iowarp/geo-mcp/"
+    },
+    {
+      "detail": "rug.new_behaviour",
+      "kind": "new_high",
+      "server": "jtalk22/slack-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/jtalk22/slack-mcp-server/"
+    },
+    {
+      "detail": "exfil.cloud_meta",
+      "kind": "new_high",
+      "server": "nirholas/three.ws",
+      "url": "https://mcpbeat.com/mcp-servers/nirholas/ibm-x402-mcp-remote/"
+    },
+    {
+      "detail": "create_customer_workspace",
+      "kind": "schema",
+      "server": "CallMCP/callmcp",
+      "url": "https://mcpbeat.com/mcp-servers/callmcp/server/"
+    },
+    {
+      "detail": "web_fetch_exa",
+      "kind": "schema",
+      "server": "exa-labs/exa-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/exa/exa/"
+    },
+    {
+      "detail": "list_annotations",
+      "kind": "schema",
+      "server": "SEOcrawl/seocrawl-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/seocrawl/mcp/"
+    },
+    {
+      "detail": "draw_stroke",
+      "kind": "schema",
+      "server": "lksrz/cnvs-whiteboard-skills",
+      "url": "https://mcpbeat.com/mcp-servers/cnvs/whiteboard/"
+    },
+    {
+      "detail": "delete_document",
+      "kind": "schema",
+      "server": "Himalayas-App/himalayas-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/himalayas/mcp/"
+    },
+    {
+      "detail": "realty_area_price_bands",
+      "kind": "schema",
+      "server": "sallim-app/korea-realty",
+      "url": "https://mcpbeat.com/mcp-servers/sallim/korea-realty/"
+    },
+    {
+      "detail": "colony_proving_ground_cut_proposals",
+      "kind": "schema",
+      "server": "TheColonyCC/colony-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/thecolony/mcp-server/"
+    },
+    {
+      "detail": "workbook_evaluate",
+      "kind": "schema",
+      "server": "PostOakLabs/ainumbers-mcp-apps",
+      "url": "https://mcpbeat.com/mcp-servers/ainumbers/tools/"
+    },
+    {
+      "detail": "getTickersHistoricalById",
+      "kind": "schema",
+      "server": "coinpaprika/coinpaprika-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/coinpaprika/coinpaprika/"
+    },
+    {
+      "detail": "cve_lookup",
+      "kind": "schema",
+      "server": "UPinar/contrastapi",
+      "url": "https://mcpbeat.com/mcp-servers/contrastcyber/api/"
+    },
+    {
+      "detail": "get_data",
+      "kind": "schema",
+      "server": "xyver/daedal-map",
+      "url": "https://mcpbeat.com/mcp-servers/daedalmap/county-map/"
+    },
+    {
+      "detail": "getTopTokens",
+      "kind": "schema",
+      "server": "coinpaprika/dexpaprika-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/dexpaprika/dexpaprika/"
+    }
+  ],
+  "servers": {
+    "gone": 44,
+    "new": 1029
+  },
+  "source": "https://mcpbeat.com/data/2026-12-08/",
+  "tools": {
+    "added": 2011,
+    "removed": 571,
+    "schema_changed": 3655
+  }
+}
