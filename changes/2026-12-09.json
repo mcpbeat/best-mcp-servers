@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-09",
+  "findings": {
+    "fixed": 3530,
+    "high": 111,
+    "new": 4901
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "obf.decode_exec",
+      "kind": "new_high",
+      "server": "PostOakLabs/ainumbers-mcp-apps",
+      "url": "https://mcpbeat.com/mcp-servers/ainumbers/tools/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "AndrewDryga/emisar",
+      "url": "https://mcpbeat.com/mcp-servers/emisar/emisar/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "ShaftHQ/SHAFT_ENGINE",
+      "url": "https://mcpbeat.com/mcp-servers/shafthq/shaft-mcp/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "ariffazil/arifOS",
+      "url": "https://mcpbeat.com/mcp-servers/ariffazil/arifos/"
+    },
+    {
+      "detail": "rug.new_behaviour",
+      "kind": "new_high",
+      "server": "asklokesh/loki-mode",
+      "url": "https://mcpbeat.com/mcp-servers/asklokesh/loki-mode/"
+    },
+    {
+      "detail": "exfil.cloud_meta",
+      "kind": "new_high",
+      "server": "coder/coder",
+      "url": "https://mcpbeat.com/mcp-servers/coder/coder/"
+    },
+    {
+      "detail": "net.reverse_shell",
+      "kind": "new_high",
+      "server": "flagrix-io/flagrix-cli",
+      "url": "https://mcpbeat.com/mcp-servers/flagrix-io/flagrix/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "getsentry/toolkit",
+      "url": "https://mcpbeat.com/mcp-servers/getsentry/sentry-mcp/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "mindstone/mcp-servers",
+      "url": "https://mcpbeat.com/mcp-servers/mindstone/mcp-server-canary/"
+    },
+    {
+      "detail": "exfil.cloud_meta",
+      "kind": "new_high",
+      "server": "nirholas/three.ws",
+      "url": "https://mcpbeat.com/mcp-servers/nirholas/naming-mcp/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "ormastes/simple",
+      "url": "https://mcpbeat.com/mcp-servers/ormastes/simple-mcp-server/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "raccioly/docguard",
+      "url": "https://mcpbeat.com/mcp-servers/raccioly/docguard/"
+    },
+    {
+      "detail": "list_suppressions",
+      "kind": "schema",
+      "server": "dreamlit-ai/dreamlit-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/dreamlit/mcp/"
+    },
+    {
+      "detail": "add_report_widget",
+      "kind": "schema",
+      "server": "SEOcrawl/seocrawl-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/seocrawl/mcp/"
+    },
+    {
+      "detail": "create_playlist_art",
+      "kind": "schema",
+      "server": "mameziane/aiponge",
+      "url": "https://mcpbeat.com/mcp-servers/aiponge/mcp/"
+    },
+    {
+      "detail": "get_climate_intel",
+      "kind": "schema",
+      "server": "azmartone671/dchub-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/dchub/mcp-server/"
+    },
+    {
+      "detail": "recommend_rules",
+      "kind": "schema",
+      "server": "bernardjhuang/agenttune",
+      "url": "https://mcpbeat.com/mcp-servers/agent-tune/agenttune/"
+    },
+    {
+      "detail": "asterwise_get_dream_symbol",
+      "kind": "schema",
+      "server": "asterwise/asterwise-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/asterwise/mcp/"
+    },
+    {
+      "detail": "runs_create",
+      "kind": "schema",
+      "server": "homemade-software-inc/completion-kit",
+      "url": "https://mcpbeat.com/mcp-servers/completionkit/evals/"
+    },
+    {
+      "detail": "get_loc_id_info",
+      "kind": "schema",
+      "server": "xyver/daedal-map",
+      "url": "https://mcpbeat.com/mcp-servers/daedalmap/county-map/"
+    },
+    {
+      "detail": "create_case",
+      "kind": "schema",
+      "server": "debitura/Debitura.MCP",
+      "url": "https://mcpbeat.com/mcp-servers/debitura/mcp-server/"
+    },
+    {
+      "detail": "update_position_step",
+      "kind": "schema",
+      "server": "JobMojito/mcp",
+      "url": "https://mcpbeat.com/mcp-servers/jobmojito/jobmojito/"
+    },
+    {
+      "detail": "create_watch_quiz",
+      "kind": "schema",
+      "server": "covariance-network/productclank-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/productclank/productclank/"
+    },
+    {
+      "detail": "sapiens_image",
+      "kind": "schema",
+      "server": "inhabitants/sapiens-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/sapiensinteticos/sapiens/"
+    }
+  ],
+  "servers": {
+    "gone": 19,
+    "new": 1045
+  },
+  "source": "https://mcpbeat.com/data/2026-12-09/",
+  "tools": {
+    "added": 2548,
+    "removed": 1048,
+    "schema_changed": 4492
+  }
+}
