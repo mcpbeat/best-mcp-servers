@@ -1,16 +1,16 @@
 {
-  "checks": 358263856,
-  "generated": "2026-12-13T04:37:48Z",
+  "checks": 364359615,
+  "generated": "2026-12-14T04:37:02Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "method": "JSON-RPC initialize handshake every 15 minutes; installs from npm and PyPI",
   "servers": {
-    "answering": 59367,
-    "listed_active_but_dead": 6122,
-    "tracked": 92728,
-    "with_network_address": 65422
+    "answering": 60070,
+    "listed_active_but_dead": 6188,
+    "tracked": 93649,
+    "with_network_address": 66190
   },
   "skills": {
-    "unique": 74806,
+    "unique": 75086,
     "vendors_publishing": 71
   },
   "source": "https://mcpbeat.com"
