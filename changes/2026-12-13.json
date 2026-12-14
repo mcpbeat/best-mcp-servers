@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-13",
+  "findings": {
+    "fixed": 4156,
+    "high": 154,
+    "new": 5038
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "obf.decode_exec",
+      "kind": "new_high",
+      "server": "Albretsen/MCPEmails",
+      "url": "https://mcpbeat.com/mcp-servers/mcpemails/emails/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "paperclipai/paperclip",
+      "url": "https://mcpbeat.com/mcp-servers/incorporatedpartners/labelhead-artist-momentum/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "Runeward-Labs/RuneBox",
+      "url": "https://mcpbeat.com/mcp-servers/runewardd/runeward/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "bluetouff/l0g",
+      "url": "https://mcpbeat.com/mcp-servers/bluetouff/l0g/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "mindstone/mcp-servers",
+      "url": "https://mcpbeat.com/mcp-servers/mindstone/mcp-server-outreach/"
+    },
+    {
+      "detail": "exfil.cloud_meta",
+      "kind": "new_high",
+      "server": "nirholas/three.ws",
+      "url": "https://mcpbeat.com/mcp-servers/nirholas/agenc-mcp/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "vmware-skills/VMware-Monitor",
+      "url": "https://mcpbeat.com/mcp-servers/vmware-skills/vmware-monitor/"
+    },
+    {
+      "detail": "net.reverse_shell",
+      "kind": "new_high",
+      "server": "SerotoLabs/tashan",
+      "url": "https://mcpbeat.com/mcp-servers/tashan/tashan/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "zrk222/code-factory",
+      "url": "https://mcpbeat.com/mcp-servers/zrk222/code-factory/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "beepboop2025/financial-evidence-skills",
+      "url": "https://mcpbeat.com/mcp-servers/beepboop2025/financial-evidence/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "Cotal-AI/Cotal",
+      "url": "https://mcpbeat.com/mcp-servers/cotal/cotal/"
+    },
+    {
+      "detail": "combo.exec_exfil",
+      "kind": "new_high",
+      "server": "kiycoh/silica-core",
+      "url": "https://mcpbeat.com/mcp-servers/kiycoh/silica-core/"
+    },
+    {
+      "detail": "manage_dns",
+      "kind": "schema",
+      "server": "alainsvrd/borealhost-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/borealhost/mcp/"
+    },
+    {
+      "detail": "support",
+      "kind": "schema",
+      "server": "bowmark-ai/skill",
+      "url": "https://mcpbeat.com/mcp-servers/bowmark/bowmark/"
+    },
+    {
+      "detail": "make_call",
+      "kind": "schema",
+      "server": "CallMCP/callmcp",
+      "url": "https://mcpbeat.com/mcp-servers/callmcp/server/"
+    },
+    {
+      "detail": "apply_actions",
+      "kind": "schema",
+      "server": "FlowCastle/telegram-bot-templates",
+      "url": "https://mcpbeat.com/mcp-servers/flowcastle/flowcastle/"
+    },
+    {
+      "detail": "account_setup",
+      "kind": "schema",
+      "server": "spala-ai/spala-public-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/spala/public-mcp/"
+    },
+    {
+      "detail": "account",
+      "kind": "schema",
+      "server": "Tekgnosis/GnosisMemory",
+      "url": "https://mcpbeat.com/mcp-servers/gnosismemory/memory/"
+    },
+    {
+      "detail": "gribstream_validate_request",
+      "kind": "schema",
+      "server": "GribStream/gribstream-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/gribstream/mcp/"
+    },
+    {
+      "detail": "register_for_live_training",
+      "kind": "schema",
+      "server": "lamont703/Project_InnerG_Complete_Agency",
+      "url": "https://mcpbeat.com/mcp-servers/innergcomplete/shearquery/"
+    },
+    {
+      "detail": "make_call",
+      "kind": "schema",
+      "server": "KaiCalls/kaicalls-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/kaicalls/kaicalls/"
+    },
+    {
+      "detail": "evaluate_script",
+      "kind": "schema",
+      "server": "w1ne/kernelCAD-web",
+      "url": "https://mcpbeat.com/mcp-servers/kernelcad/kernelcad/"
+    },
+    {
+      "detail": "create_link",
+      "kind": "schema",
+      "server": "Linkly-HQ/linkly-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/linklyhq/linkly/"
+    },
+    {
+      "detail": "ai_collection",
+      "kind": "schema",
+      "server": "Noteboxd/mcp",
+      "url": "https://mcpbeat.com/mcp-servers/noteboxd/mcp/"
+    }
+  ],
+  "servers": {
+    "gone": 38,
+    "new": 923
+  },
+  "source": "https://mcpbeat.com/data/2026-12-13/",
+  "tools": {
+    "added": 3310,
+    "removed": 3561,
+    "schema_changed": 4820
+  }
+}
