@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-18",
+  "findings": {
+    "fixed": 3517,
+    "high": 163,
+    "new": 6836
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "net.reverse_shell",
+      "kind": "new_high",
+      "server": "SyedAnas01/mcp-safeguard",
+      "url": "https://mcpbeat.com/mcp-servers/cognivators/mcp-safeguard/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "paperclipai/paperclip",
+      "url": "https://mcpbeat.com/mcp-servers/incorporatedpartners/labelhead-artist-momentum/"
+    },
+    {
+      "detail": "claim.local_only",
+      "kind": "new_high",
+      "server": "MaxFreedomPollard/Compartment",
+      "url": "https://mcpbeat.com/mcp-servers/maxfreedompollard/compartment/"
+    },
+    {
+      "detail": "obf.decode_exec",
+      "kind": "new_high",
+      "server": "MikeyPetrillo/Agent402",
+      "url": "https://mcpbeat.com/mcp-servers/mikeypetrillo/agent402/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "Runeward-Labs/RuneBox",
+      "url": "https://mcpbeat.com/mcp-servers/runewardd/runeward/"
+    },
+    {
+      "detail": "exfil.cloud_meta",
+      "kind": "new_high",
+      "server": "nirholas/three.ws",
+      "url": "https://mcpbeat.com/mcp-servers/nirholas/agentcore-payments-mcp/"
+    },
+    {
+      "detail": "obf.decode_exec",
+      "kind": "new_high",
+      "server": "parterburn/dabble.me",
+      "url": "https://mcpbeat.com/mcp-servers/parterburn/dabble-me/"
+    },
+    {
+      "detail": "combo.secrets_out",
+      "kind": "new_high",
+      "server": "samvallad33/vestige",
+      "url": "https://mcpbeat.com/mcp-servers/samvallad33/vestige/"
+    },
+    {
+      "detail": "combo.exec_exfil",
+      "kind": "new_high",
+      "server": "swswordholy-tech/AgentsChat",
+      "url": "https://mcpbeat.com/mcp-servers/swswordholy-tech/agentschat-mcp/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "zrk222/code-factory",
+      "url": "https://mcpbeat.com/mcp-servers/zrk222/code-factory/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "bvisible/mcp-ssh-manager",
+      "url": "https://mcpbeat.com/mcp-servers/bvisible/mcp-ssh-manager/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "daidaiJ/2native-ssh-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/daidaij/2native-ssh-mcp/"
+    },
+    {
+      "detail": "builds",
+      "kind": "schema",
+      "server": "bowmark-ai/skill",
+      "url": "https://mcpbeat.com/mcp-servers/bowmark/bowmark/"
+    },
+    {
+      "detail": "get_ai_visibility_share_of_voice",
+      "kind": "schema",
+      "server": "SEOcrawl/seocrawl-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/seocrawl/mcp/"
+    },
+    {
+      "detail": "vehicle_crashes",
+      "kind": "schema",
+      "server": "cardog-ai/mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/cardog/mcp/"
+    },
+    {
+      "detail": "request_capacity_intro",
+      "kind": "schema",
+      "server": "azmartone671/dchub-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/dchub/mcp-server/"
+    },
+    {
+      "detail": "verify_business",
+      "kind": "schema",
+      "server": "BizVerify/bizverify-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/bizverify/mcp/"
+    },
+    {
+      "detail": "co_invent_pass_read",
+      "kind": "schema",
+      "server": "Deadlypillow/a2a2p",
+      "url": "https://mcpbeat.com/mcp-servers/a2a2p/a2a2p/"
+    },
+    {
+      "detail": "adw.adw_1629",
+      "kind": "schema",
+      "server": "btabiado/adw-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/alpinedataworks/adw-intelligence-server/"
+    },
+    {
+      "detail": "create_website",
+      "kind": "schema",
+      "server": "atomdomains/atom-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/atom/premium-domains/"
+    },
+    {
+      "detail": "get_options_chain",
+      "kind": "schema",
+      "server": "bykarantelicom/bykaranteli-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/bykaranteli/mcp/"
+    },
+    {
+      "detail": "search_lens_catalog",
+      "kind": "schema",
+      "server": "CommonlandsAbbe/commonlands-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/commonlands/optics-mcp/"
+    },
+    {
+      "detail": "query_bridge",
+      "kind": "schema",
+      "server": "xyver/daedal-map",
+      "url": "https://mcpbeat.com/mcp-servers/daedalmap/county-map/"
+    },
+    {
+      "detail": "update_person",
+      "kind": "schema",
+      "server": "gohluke/dayze-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/dayze/life-context/"
+    }
+  ],
+  "servers": {
+    "gone": 38,
+    "new": 1275
+  },
+  "source": "https://mcpbeat.com/data/2026-12-18/",
+  "tools": {
+    "added": 2194,
+    "removed": 860,
+    "schema_changed": 4072
+  }
+}
