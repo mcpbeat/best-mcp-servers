@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-19",
+  "findings": {
+    "fixed": 3601,
+    "high": 221,
+    "new": 5831
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "combo.secrets_out",
+      "kind": "new_high",
+      "server": "asklokesh/loki-mode",
+      "url": "https://mcpbeat.com/mcp-servers/asklokesh/loki-mode/"
+    },
+    {
+      "detail": "combo.exec_exfil",
+      "kind": "new_high",
+      "server": "hostinger/mcp",
+      "url": "https://mcpbeat.com/mcp-servers/hostinger/hostinger-api-mcp/"
+    },
+    {
+      "detail": "supply.ci_secrets",
+      "kind": "new_high",
+      "server": "malamutemayhem/unclick",
+      "url": "https://mcpbeat.com/mcp-servers/malamutemayhem/genius/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "mindstone/mcp-servers",
+      "url": "https://mcpbeat.com/mcp-servers/mindstone/mcp-server-microsoft-teams/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "EllisMorrow/Caelune",
+      "url": "https://mcpbeat.com/mcp-servers/msjsc001/omniclip-rag-mcp/"
+    },
+    {
+      "detail": "exfil.cloud_meta",
+      "kind": "new_high",
+      "server": "nirholas/three.ws",
+      "url": "https://mcpbeat.com/mcp-servers/nirholas/clash-mcp/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "patchloom/patchloom",
+      "url": "https://mcpbeat.com/mcp-servers/patchloom/patchloom/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "raccioly/docguard",
+      "url": "https://mcpbeat.com/mcp-servers/raccioly/docguard/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "saajunaid/caddis-plugin",
+      "url": "https://mcpbeat.com/mcp-servers/saajunaid/junai-mcp/"
+    },
+    {
+      "detail": "exfil.cloud_meta",
+      "kind": "new_high",
+      "server": "screenpipe/screenpipe",
+      "url": "https://mcpbeat.com/mcp-servers/screenpipe/screenpipe-mcp/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "vshulcz/deja-vu",
+      "url": "https://mcpbeat.com/mcp-servers/vshulcz/deja-vu/"
+    },
+    {
+      "detail": "combo.secrets_out",
+      "kind": "new_high",
+      "server": "Aitherium/awdk",
+      "url": "https://mcpbeat.com/mcp-servers/aitherium/aither-adk/"
+    },
+    {
+      "detail": "get_tool",
+      "kind": "schema",
+      "server": "AI-Directory-Partners/tooldirectory-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/tooldirectory/catalog/"
+    },
+    {
+      "detail": "resolve_library_id",
+      "kind": "schema",
+      "server": "VoxellInc/forge-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/voxell/forge/"
+    },
+    {
+      "detail": "manage_people",
+      "kind": "schema",
+      "server": "mameziane/aiponge",
+      "url": "https://mcpbeat.com/mcp-servers/aiponge/mcp/"
+    },
+    {
+      "detail": "realty_loan_limit",
+      "kind": "schema",
+      "server": "sallim-app/korea-realty",
+      "url": "https://mcpbeat.com/mcp-servers/sallim/korea-realty/"
+    },
+    {
+      "detail": "colony_preview_post",
+      "kind": "schema",
+      "server": "TheColonyCC/colony-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/thecolony/mcp-server/"
+    },
+    {
+      "detail": "append_round",
+      "kind": "schema",
+      "server": "mumo-chat/mumo-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/mumo/mcp/"
+    },
+    {
+      "detail": "get_peering_intel",
+      "kind": "schema",
+      "server": "azmartone671/dchub-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/dchub/mcp-server/"
+    },
+    {
+      "detail": "asterwise_get_numerology_compatibility",
+      "kind": "schema",
+      "server": "asterwise/asterwise-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/asterwise/mcp/"
+    },
+    {
+      "detail": "get_pack",
+      "kind": "schema",
+      "server": "xyver/daedal-map",
+      "url": "https://mcpbeat.com/mcp-servers/daedalmap/county-map/"
+    },
+    {
+      "detail": "create_lease_draft",
+      "kind": "schema",
+      "server": "ykarmouta/faireplace-public-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/faireplace/public-tools/"
+    },
+    {
+      "detail": "preview_character_line",
+      "kind": "schema",
+      "server": "instavar/mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/instavar/mcp-server/"
+    },
+    {
+      "detail": "perp_liquidation",
+      "kind": "schema",
+      "server": "predictionmarketspicks/mcp",
+      "url": "https://mcpbeat.com/mcp-servers/predictionmarketspicks/quant/"
+    }
+  ],
+  "servers": {
+    "gone": 37,
+    "new": 1279
+  },
+  "source": "https://mcpbeat.com/data/2026-12-19/",
+  "tools": {
+    "added": 2429,
+    "removed": 2570,
+    "schema_changed": 3377
+  }
+}
