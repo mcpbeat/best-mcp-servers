@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-20",
+  "findings": {
+    "fixed": 4512,
+    "high": 214,
+    "new": 6924
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "obf.decode_exec",
+      "kind": "new_high",
+      "server": "PostOakLabs/ainumbers-mcp-apps",
+      "url": "https://mcpbeat.com/mcp-servers/ainumbers/tools/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "paperclipai/paperclip",
+      "url": "https://mcpbeat.com/mcp-servers/incorporatedpartners/labelhead-artist-momentum/"
+    },
+    {
+      "detail": "combo.secrets_out",
+      "kind": "new_high",
+      "server": "KyuRish/mcp-dashboards",
+      "url": "https://mcpbeat.com/mcp-servers/kyurish/mcp-dashboards/"
+    },
+    {
+      "detail": "combo.exec_exfil",
+      "kind": "new_high",
+      "server": "Lab94/frenchie-skill",
+      "url": "https://mcpbeat.com/mcp-servers/lab94/frenchie-skill/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "Lykhoyda/ask-llm",
+      "url": "https://mcpbeat.com/mcp-servers/lykhoyda/ask-claude/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "ShaftHQ/SHAFT_ENGINE",
+      "url": "https://mcpbeat.com/mcp-servers/shafthq/shaft-mcp/"
+    },
+    {
+      "detail": "combo.secrets_out",
+      "kind": "new_high",
+      "server": "asklokesh/loki-mode",
+      "url": "https://mcpbeat.com/mcp-servers/asklokesh/loki-mode/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "bluetouff/13flow",
+      "url": "https://mcpbeat.com/mcp-servers/bluetouff/13flow/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "bluetouff/l0g",
+      "url": "https://mcpbeat.com/mcp-servers/bluetouff/l0g/"
+    },
+    {
+      "detail": "exfil.cloud_meta",
+      "kind": "new_high",
+      "server": "corsur/swarm-tips",
+      "url": "https://mcpbeat.com/mcp-servers/corsur/swarm-tips/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "cygnussystems/cygnus-ssh-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/cygnussystems/cygnus-ssh-mcp/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "kryptobaseddev/cleo",
+      "url": "https://mcpbeat.com/mcp-servers/kryptobaseddev/cleo-mcp-server/"
+    },
+    {
+      "detail": "scale",
+      "kind": "schema",
+      "server": "alainsvrd/borealhost-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/borealhost/mcp/"
+    },
+    {
+      "detail": "builds",
+      "kind": "schema",
+      "server": "bowmark-ai/skill",
+      "url": "https://mcpbeat.com/mcp-servers/bowmark/bowmark/"
+    },
+    {
+      "detail": "run_flow_autotest",
+      "kind": "schema",
+      "server": "FlowCastle/telegram-bot-templates",
+      "url": "https://mcpbeat.com/mcp-servers/flowcastle/flowcastle/"
+    },
+    {
+      "detail": "foura_proxy",
+      "kind": "schema",
+      "server": "fouradata/mcp",
+      "url": "https://mcpbeat.com/mcp-servers/foura/mcp/"
+    },
+    {
+      "detail": "browser_click",
+      "kind": "schema",
+      "server": "try-dock-ai/mcp",
+      "url": "https://mcpbeat.com/mcp-servers/trydock/dock/"
+    },
+    {
+      "detail": "llm",
+      "kind": "schema",
+      "server": "vaaya-ai/vaaya-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/vaaya/mcp/"
+    },
+    {
+      "detail": "pdf_text_extract",
+      "kind": "schema",
+      "server": "ToolSnap-app/toolsnap-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/toolsnap/toolsnap-mcp/"
+    },
+    {
+      "detail": "what_changed",
+      "kind": "schema",
+      "server": "alexzavialov/travel-art-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/travel/mcp/"
+    },
+    {
+      "detail": "estimate_coaching_cost",
+      "kind": "schema",
+      "server": "marian-kamenistak/ai-engineering-leader-toolkit",
+      "url": "https://mcpbeat.com/mcp-servers/marian/eng-leadership-toolkit/"
+    },
+    {
+      "detail": "list_resources",
+      "kind": "schema",
+      "server": "bernardjhuang/agenttune",
+      "url": "https://mcpbeat.com/mcp-servers/agent-tune/agenttune/"
+    },
+    {
+      "detail": "asterwise_get_muhurta",
+      "kind": "schema",
+      "server": "asterwise/asterwise-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/asterwise/mcp/"
+    },
+    {
+      "detail": "check_subdomain_takeover",
+      "kind": "schema",
+      "server": "MadaBurns/bv-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/blackveilsecurity/dns/"
+    }
+  ],
+  "servers": {
+    "gone": 34,
+    "new": 1050
+  },
+  "source": "https://mcpbeat.com/data/2026-12-20/",
+  "tools": {
+    "added": 2546,
+    "removed": 1281,
+    "schema_changed": 4495
+  }
+}
