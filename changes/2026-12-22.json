@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-22",
+  "findings": {
+    "fixed": 26208,
+    "high": 82,
+    "new": 9198
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "bluetouff/13flow",
+      "url": "https://mcpbeat.com/mcp-servers/bluetouff/13flow/"
+    },
+    {
+      "detail": "exec.pipe_to_shell",
+      "kind": "new_high",
+      "server": "vectora-company/vectora",
+      "url": "https://mcpbeat.com/mcp-servers/brunosrz/vectora/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "getsentry/toolkit",
+      "url": "https://mcpbeat.com/mcp-servers/getsentry/sentry-mcp/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "kascada/logmcp",
+      "url": "https://mcpbeat.com/mcp-servers/kascada/logmcp/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "zrk222/code-factory",
+      "url": "https://mcpbeat.com/mcp-servers/zrk222/code-factory/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "desplega-ai/agent-swarm",
+      "url": "https://mcpbeat.com/mcp-servers/desplega-ai/agent-swarm/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "node9-ai/node9-proxy",
+      "url": "https://mcpbeat.com/mcp-servers/node9-ai/node9/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "Croomee/x402-markettwits-news",
+      "url": "https://mcpbeat.com/mcp-servers/croomee/x402-markettwits-mcp/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "clotr-app/clotr",
+      "url": "https://mcpbeat.com/mcp-servers/clotr-app/clotr-guard/"
+    },
+    {
+      "detail": "combo.exec_exfil",
+      "kind": "new_high",
+      "server": "flisk-sh/flisk-cli",
+      "url": "https://mcpbeat.com/mcp-servers/flisk-sh/flisk/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "fallow-rs/fallow",
+      "url": "https://mcpbeat.com/mcp-servers/fallow-rs/fallow/"
+    },
+    {
+      "detail": "net.reverse_shell",
+      "kind": "new_high",
+      "server": "verfy-dev/verfy",
+      "url": "https://mcpbeat.com/mcp-servers/verfy-dev/verfy/"
+    },
+    {
+      "detail": "create_agent",
+      "kind": "schema",
+      "server": "CallMCP/callmcp",
+      "url": "https://mcpbeat.com/mcp-servers/callmcp/server/"
+    },
+    {
+      "detail": "check_thesis",
+      "kind": "schema",
+      "server": "SIFR0-dev/djzs-AI",
+      "url": "https://mcpbeat.com/mcp-servers/djzs/trust-mcp/"
+    },
+    {
+      "detail": "get_ai_visibility_counts",
+      "kind": "schema",
+      "server": "SEOcrawl/seocrawl-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/seocrawl/mcp/"
+    },
+    {
+      "detail": "list_videos",
+      "kind": "schema",
+      "server": "try-dock-ai/mcp",
+      "url": "https://mcpbeat.com/mcp-servers/trydock/dock/"
+    },
+    {
+      "detail": "check_recalls",
+      "kind": "schema",
+      "server": "cardog-ai/mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/cardog/mcp/"
+    },
+    {
+      "detail": "realty_search_auctions",
+      "kind": "schema",
+      "server": "sallim-app/korea-realty",
+      "url": "https://mcpbeat.com/mcp-servers/sallim/korea-realty/"
+    },
+    {
+      "detail": "nfe_emitir_complementar",
+      "kind": "schema",
+      "server": "BrasilNFe/brasilnfe-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/com-brasilnfe/fiscal/"
+    },
+    {
+      "detail": "create_deliberation",
+      "kind": "schema",
+      "server": "mumo-chat/mumo-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/mumo/mcp/"
+    },
+    {
+      "detail": "list_saved_sites",
+      "kind": "schema",
+      "server": "azmartone671/dchub-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/dchub/mcp-server/"
+    },
+    {
+      "detail": "list_resources",
+      "kind": "schema",
+      "server": "bernardjhuang/agenttune",
+      "url": "https://mcpbeat.com/mcp-servers/agent-tune/agenttune/"
+    },
+    {
+      "detail": "list_stocks",
+      "kind": "schema",
+      "server": "na77tech-creator/aikstockdata",
+      "url": "https://mcpbeat.com/mcp-servers/aikstockdata/mcp/"
+    },
+    {
+      "detail": "check_subdomain_takeover",
+      "kind": "schema",
+      "server": "MadaBurns/bv-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/blackveilsecurity/dns/"
+    }
+  ],
+  "servers": {
+    "gone": 43,
+    "new": 1407
+  },
+  "source": "https://mcpbeat.com/data/2026-12-22/",
+  "tools": {
+    "added": 3190,
+    "removed": 1494,
+    "schema_changed": 5350
+  }
+}
