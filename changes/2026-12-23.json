@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-23",
+  "findings": {
+    "fixed": 8697,
+    "high": 24,
+    "new": 19034
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "jitsucom/jitsu",
+      "url": "https://mcpbeat.com/mcp-servers/jitsu/mcp/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "netdata/netdata",
+      "url": "https://mcpbeat.com/mcp-servers/netdata/mcp-server/"
+    },
+    {
+      "detail": "net.reverse_shell",
+      "kind": "new_high",
+      "server": "skyhook-io/radar",
+      "url": "https://mcpbeat.com/mcp-servers/skyhook-io/radar/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "zyvorai/zyvor-guestkit",
+      "url": "https://mcpbeat.com/mcp-servers/zyvorai/guestkit/"
+    },
+    {
+      "detail": "priv.escalate",
+      "kind": "new_high",
+      "server": "sipkigroup/witness",
+      "url": "https://mcpbeat.com/mcp-servers/sipkigroup/witness/"
+    },
+    {
+      "detail": "net.reverse_shell",
+      "kind": "new_high",
+      "server": "kube-noob/kube-noob",
+      "url": "https://mcpbeat.com/mcp-servers/aashishmahajan/kube-noob/"
+    },
+    {
+      "detail": "rug.new_behaviour",
+      "kind": "new_high",
+      "server": "flisk-sh/flisk-cli",
+      "url": "https://mcpbeat.com/mcp-servers/flisk-sh/flisk/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "elie222/rakazo",
+      "url": "https://mcpbeat.com/mcp-servers/rakazo/rakazo/"
+    },
+    {
+      "detail": "rug.new_behaviour",
+      "kind": "new_high",
+      "server": "velloo-design/velloo",
+      "url": "https://mcpbeat.com/mcp-servers/velloo-design/velloo/"
+    },
+    {
+      "detail": "claim.read_only",
+      "kind": "new_high",
+      "server": "vladcioaba/airecall",
+      "url": "https://mcpbeat.com/mcp-servers/vladcioaba/airecall/"
+    },
+    {
+      "detail": "net.reverse_shell",
+      "kind": "new_high",
+      "server": "A79-ai/ampup-memory",
+      "url": "https://mcpbeat.com/mcp-servers/a79-ai/ampup-memory/"
+    },
+    {
+      "detail": "rug.new_behaviour",
+      "kind": "new_high",
+      "server": "OSP-Solutions/ondorio",
+      "url": "https://mcpbeat.com/mcp-servers/ondorio/ondorio/"
+    },
+    {
+      "detail": "rigor_plan",
+      "kind": "schema",
+      "server": "chicogonzales/plith",
+      "url": "https://mcpbeat.com/mcp-servers/plith/plith/"
+    },
+    {
+      "detail": "prepare_creation",
+      "kind": "schema",
+      "server": "mameziane/aiponge",
+      "url": "https://mcpbeat.com/mcp-servers/aiponge/mcp/"
+    },
+    {
+      "detail": "market_quote",
+      "kind": "schema",
+      "server": "cardog-ai/mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/cardog/mcp/"
+    },
+    {
+      "detail": "realty_notice_facts",
+      "kind": "schema",
+      "server": "sallim-app/korea-realty",
+      "url": "https://mcpbeat.com/mcp-servers/sallim/korea-realty/"
+    },
+    {
+      "detail": "colony_get_best_of",
+      "kind": "schema",
+      "server": "TheColonyCC/colony-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/thecolony/mcp-server/"
+    },
+    {
+      "detail": "append_round",
+      "kind": "schema",
+      "server": "mumo-chat/mumo-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/mumo/mcp/"
+    },
+    {
+      "detail": "co_invent_start_pass",
+      "kind": "schema",
+      "server": "Deadlypillow/a2a2p",
+      "url": "https://mcpbeat.com/mcp-servers/a2a2p/a2a2p/"
+    },
+    {
+      "detail": "architect.validate",
+      "kind": "schema",
+      "server": "Michelangelo-Z/ai-design-blueprint",
+      "url": "https://mcpbeat.com/mcp-servers/aidesignblueprint/blueprint/"
+    },
+    {
+      "detail": "list_stocks",
+      "kind": "schema",
+      "server": "na77tech-creator/aikstockdata",
+      "url": "https://mcpbeat.com/mcp-servers/aikstockdata/mcp/"
+    },
+    {
+      "detail": "analyze_drift",
+      "kind": "schema",
+      "server": "MadaBurns/bv-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/blackveilsecurity/dns/"
+    },
+    {
+      "detail": "create_video_brief",
+      "kind": "schema",
+      "server": "instavar/mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/instavar/mcp-server/"
+    },
+    {
+      "detail": "get_tool_reference",
+      "kind": "schema",
+      "server": "JobMojito/mcp",
+      "url": "https://mcpbeat.com/mcp-servers/jobmojito/jobmojito/"
+    }
+  ],
+  "servers": {
+    "gone": 34,
+    "new": 1285
+  },
+  "source": "https://mcpbeat.com/data/2026-12-23/",
+  "tools": {
+    "added": 4603,
+    "removed": 1216,
+    "schema_changed": 5587
+  }
+}
