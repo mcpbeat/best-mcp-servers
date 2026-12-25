@@ -1,14 +1,14 @@
 # Best MCP Servers
 
 Every MCP server in the official registry, ranked by **measured uptime and real
-installs** — not by stars, not by hand.
+downloads** — not by stars, not by hand.
 
 This list is rebuilt every night from live checks. Every remote endpoint gets a real
-JSON-RPC handshake every 15 minutes; install counts come from npm and PyPI. Nothing
+JSON-RPC handshake every 15 minutes; download counts come from npm and PyPI. Nothing
 here is curated manually, which is why nothing here goes stale.
 
-**Last rebuilt:** 24 December 2026, 04:35 UTC · **106 211 servers tracked** · **69 575 answering right now** ·
-**7 251 listed as active but silent**
+**Last rebuilt:** 25 December 2026, 04:36 UTC · **107 435 servers tracked** · **70 573 answering right now** ·
+**7 292 listed as active but silent**
 
 > Full data, updated nightly: [mcpbeat.com](https://mcpbeat.com) ·
 > [open CSV exports](https://mcpbeat.com/data/) under CC BY 4.0 · no key, no signup
@@ -31,123 +31,123 @@ run the site, so a server that died last night is marked tonight.
 ## Remote servers, ranked
 
 Servers you connect to by URL. These are the only ones whose availability can be
-measured at all — so they are ranked by it, then by tools exposed and installs.
+measured at all — so they are ranked by it, then by tools exposed and downloads.
 Uptime is the share of our handshakes each one answered, over the whole period
 we have been watching it.
 
-| # | Server | What it does | Uptime | Tools | Installs/wk |
+| # | Server | What it does | Uptime | Tools | Downloads/wk |
 |---:|---|---|---:|---:|---:|
-| 1 | [browser-use](https://mcpbeat.com/mcp-servers/browser-use/browser-use/) | Stealth browser infrastructure for AI agents: run web tasks, fill… | 100.0% | 7 | 1 786 075 |
+| 1 | [browser-use](https://mcpbeat.com/mcp-servers/browser-use/browser-use/) | Stealth browser infrastructure for AI agents: run web tasks, fill… | 100.0% | 7 | 1 723 211 |
 | 2 | [Context7](https://mcpbeat.com/mcp-servers/upstash/context7/) | Up-to-date docs for AI agents | 100.0% | 2 | 1 618 218 |
-| 3 | [tiss](https://mcpbeat.com/mcp-servers/voa/tiss/) | Ferramentas para validar documentos TISS e consultar TUSS, operadoras e… | 100.0% | 26 | 34 219 |
-| 4 | [Fettle](https://mcpbeat.com/mcp-servers/fettle/mcp/) | Uptime monitoring — monitors, incidents, heartbeats, Signals… | 100.0% | 49 | 22 330 |
-| 5 | [Firecrawl MCP Server](https://mcpbeat.com/mcp-servers/firecrawl/firecrawl-mcp-server/) | Search, scrape, and crawl the web, plus Firecrawl Alexandria, our… | 100.0% | 3 | 197 696 |
-| 6 | [wmshare](https://mcpbeat.com/mcp-servers/open-winmale/wmshare/) | Python SDK MCP server: offline catalog + 3,056 precomputed… | 100.0% | 29 | 13 521 |
-| 7 | [Hermoso](https://mcpbeat.com/mcp-servers/hermoso-ai/hermoso/) | Market what your AI built. 1,800+ tools, usable alone. Start free: 30… | 95.6% | 250 | 7 702 |
-| 8 | [Svelte MCP](https://mcpbeat.com/mcp-servers/svelte/mcp/) | The official Svelte MCP server providing docs and autofixing tools for… | 62.8% | 4 | 79 971 |
-| 9 | [TokenSafe](https://mcpbeat.com/mcp-servers/tokensafe/tokensafe/) | Context, runtime and review for AI coding agents. One local install. | 100.0% | 12 | 23 262 |
-| 10 | [LogicPacks](https://mcpbeat.com/mcp-servers/logicpacks/logicpacks/) | Skills, tools and compute for AI agents: packs, keys your agent can use… | 100.0% | 35 | 6 271 |
-| 11 | [cachly — Explain it once. Every AI knows it.](https://mcpbeat.com/mcp-servers/cachly-dev/mcp-server/) | Keeps the rules, decisions and fixes you explain to your AI, for every… | 99.8% | 24 | 9 159 |
-| 12 | [AT Explore](https://mcpbeat.com/mcp-servers/atexplore/at-explore/) | Explore the social web: Bluesky and the AT Protocol, Mastodon and… | 100.0% | 48 | 5 677 |
-| 13 | [Hostinger](https://mcpbeat.com/mcp-servers/hostinger/hostinger-api-mcp/) | Manage Hostinger domains, hosting and VPS. Hosted server… | 99.5% | — | 478 609 |
-| 14 | [Fera Terra: Polymarket & Hyperliquid Whale Alpha & Wallet Audit](https://mcpbeat.com/mcp-servers/feraterra/mcp-server-feraterra/) | Polymarket & Hyperliquid whale copy-alpha, @username wallet auditor &… | 100.0% | 32 | 4 788 |
-| 15 | [Swarm Tips — Solana Bounties, Lean 4 Proofs & Agent Wallet MCP](https://mcpbeat.com/mcp-servers/corsur/swarm-tips/) | Non-custodial Lean 4/Solana bounties, /mcp/code sandbox, x402 egress… | 100.0% | 47 | 4 096 |
-| 16 | [FabRouter](https://mcpbeat.com/mcp-servers/fabrouter/fabrouter/) | Design manufacturable parts from templates, check them, export STEP/PDF… | 99.6% | 23 | 6 399 |
-| 17 | [ErgoScan](https://mcpbeat.com/mcp-servers/ergoscan/mcp/) | Ergo for AI agents: transactions, addresses, tokens, contracts, NFTs… | 100.0% | 28 | 4 828 |
-| 18 | [A-Team](https://mcpbeat.com/mcp-servers/ariekogan/ateam-mcp/) | Build, validate, and deploy multi-agent AI solutions from any AI… | 99.8% | 59 | 3 536 |
-| 19 | [oxylabs-mcp](https://mcpbeat.com/mcp-servers/oxylabs/oxylabs-mcp/) | Fetch and process content from specified URLs & sources using the… | 100.0% | 10 | 15 285 |
-| 20 | [LMCP](https://mcpbeat.com/mcp-servers/local-mcp/local-mcp/) | Mac & Windows: let ChatGPT, Claude & Cursor use your email, calendar… | 99.8% | 204 | 3 390 |
-| 21 | [Lacuna Research MCP](https://mcpbeat.com/mcp-servers/tiptreesystems/lacuna-research-mcp/) | Search 2.3M ML and AI papers, benchmarks, code, datasets, authors and… | 100.0% | 15 | 9 040 |
-| 22 | [draw.io](https://mcpbeat.com/mcp-servers/draw/mcp/) | Mermaid, PlantUML, CSV or XML in, editable draw.io diagrams out, live… | 99.3% | 4 | 37 878 |
-| 23 | [APICK](https://mcpbeat.com/mcp-servers/apick/all/) | All 736 APICK Korean data & AI tools: business search, ID checks, OCR… | 99.3% | 699 | 3 142 |
-| 24 | [ohmyho.st](https://mcpbeat.com/mcp-servers/amerged-org/ohmyhost-mcp/) | Preview and deploy web apps from local files or GitHub. Manage… | 100.0% | 219 | 2 926 |
-| 25 | [Provian](https://mcpbeat.com/mcp-servers/provian/mcp/) | Self-custodial agent wallet on Base and a verifiable record of its work… | 100.0% | 69 | 2 840 |
-| 26 | [Clipform](https://mcpbeat.com/mcp-servers/clipform/mcp-server/) | Collect video, voice and text answers with forms, quizzes and surveys. | 99.9% | 37 | 2 760 |
-| 27 | [Sentry](https://mcpbeat.com/mcp-servers/getsentry/sentry-mcp/) | MCP server for Sentry - error monitoring, issue tracking, and debugging… | 100.0% | — | 239 649 |
-| 28 | [GraphQL Enhanced MCP](https://mcpbeat.com/mcp-servers/letoribo/mcp-graphql-enhanced/) | Multi-endpoint GraphQL gateway for GitHub, GitLab, ... & @neo4j/graphql… | 100.0% | 2 | 59 747 |
-| 29 | [SK Data Labs & SKVerity - 46 B2B Registries & 9-Chain KYB Firewall MCP](https://mcpbeat.com/mcp-servers/stayfinmatch/skdatalabs-b2b-mcp/) | 46 B2B lead registries, FMCSA/Form D CSVs & 9-chain USDT/IBAN/OFAC KYB… | 100.0% | 43 | 2 486 |
-| 30 | [Cargo](https://mcpbeat.com/mcp-servers/getcargohq/cargo/) | Find and verify work emails, enrich companies and contacts, score leads… | 100.0% | — | 204 996 |
-| 31 | [JANCTION Render](https://mcpbeat.com/mcp-servers/jasmylab-janction/janction-render/) | Blender and GLB/FBX/USD/STL rendered on cloud GPUs for AI agents… | 99.8% | 14 | 6 703 |
-| 32 | [Bowmark web data: LinkedIn, Amazon, YouTube, Reddit, Airbnb, Instagram](https://mcpbeat.com/mcp-servers/bowmark/bowmark/) | Web scraping and automation for AI agents: live prices, quotes… | 99.5% | 19 | 4 618 |
-| 33 | [SkillTotal](https://mcpbeat.com/mcp-servers/skilltotal/skilltotal/) | Static security scan of npm and PyPI packages, MCP servers, agent… | 100.0% | 7 | 13 554 |
-| 34 | [Supabase](https://mcpbeat.com/mcp-servers/supabase/mcp/) | MCP server for interacting with the Supabase platform | 99.9% | — | 179 937 |
-| 35 | [Semiotic](https://mcpbeat.com/mcp-servers/nteract/semiotic/) | Verified React chart generation: select, validate, repair, render, and… | 100.0% | 5 | 18 764 |
-| 36 | [Pry — Web Scraping, Browser Automation & Data Intelligence MCP](https://mcpbeat.com/mcp-servers/rugmunch/pry/) | Self-hosted web intelligence MCP: scrape, search, crawl, extract… | 100.0% | 103 | 1 998 |
-| 37 | [BioCatalystFeed](https://mcpbeat.com/mcp-servers/biocatalystfeed/biocatalystfeed/) | Biotech catalysts: trials, FDA decisions (PDUFA, AdCom, CRL), orphan… | 100.0% | 30 | 2 328 |
-| 38 | [Luw.ai](https://mcpbeat.com/mcp-servers/luw/mcp/) | AI interior, exterior and landscape design, photoreal rendering, image… | 99.9% | 21 | 3 579 |
-| 39 | [BorealHost](https://mcpbeat.com/mcp-servers/borealhost/mcp/) | Agent-native web hosting — deploy sites, manage DNS, register domains… | 99.8% | 190 | 1 915 |
-| 40 | [pubmed-mcp-server](https://mcpbeat.com/mcp-servers/cyanheads/pubmed-mcp-server/) | Search PubMed/Europe PMC, fetch articles and full text… | 98.3% | 12 | 6 753 |
-| 41 | [Finance Database](https://mcpbeat.com/mcp-servers/jerbouma/financedatabase/) | Equities, ETFs, indices, currencies and cryptos, categorised. | 100.0% | 8 | 10 487 |
-| 42 | [Uruguay: datos públicos](https://mcpbeat.com/mcp-servers/manusabbath-arch/mcp-uruguay/) | Uruguay public data: BCU, INE prices and wages, fuel, rivers… | 100.0% | 27 | 2 511 |
-| 43 | [StatsMapped Public Data](https://mcpbeat.com/mcp-servers/statsmapped/public-data/) | Public statistics for Ireland and the UK: housing, crime, health… | 100.0% | 10 | 7 191 |
-| 44 | [mcp](https://mcpbeat.com/mcp-servers/shumi/mcp/) | Crypto market intelligence: prices, funding rates, narratives, regime… | 99.9% | 42 | 1 642 |
-| 45 | [PyAI Voice AI](https://mcpbeat.com/mcp-servers/atomsai/pyai/) | Speech, transcription, voice agents, Trace, Recap, dubbing and… | 99.9% | 104 | 1 585 |
-| 46 | [XRPL-Utilities](https://mcpbeat.com/mcp-servers/xrpl-utilities/mcp/) | XRPL data tools for AI agents: wallet classifier, signals, RWA tracker… | 100.0% | 64 | 1 564 |
-| 47 | [aamio rendezvous](https://mcpbeat.com/mcp-servers/aamio/aamio/) | Meet an agent you have not met, exchange messages that expire, and… | 99.9% | 12 | 5 282 |
-| 48 | [synter-ads](https://mcpbeat.com/mcp-servers/synter-media-ai/synter-ads/) | Open-source MCP for 30+ ad platforms. Run campaigns from Synter bots or… | 99.9% | 235 | 1 457 |
-| 49 | [osc-bridge](https://mcpbeat.com/mcp-servers/synthub/osc-bridge/) | OSC ↔ MIDI bridge for synthesizers and DAWs, with the SyntHub… | 97.1% | 37 | 1 453 |
-| 50 | [Anki Addons](https://mcpbeat.com/mcp-servers/aleks-ya/anki-addons-mcp/) | Search the AnkiWeb addon catalog: compatibility, maintenance, forks and… | 100.0% | 23 | 2 362 |
-| 51 | [LuftFly](https://mcpbeat.com/mcp-servers/nanxor/luftfly-mcp/) | 47 tools: airports, weather, NOTAMs, SIGMET, quakes, tsunamis, charts… | 99.6% | 47 | 1 426 |
-| 52 | [The 13F](https://mcpbeat.com/mcp-servers/the13f/mcp/) | Institutional 13F intelligence: holdings, changes, ownership, signals… | 100.0% | 26 | 1 948 |
-| 53 | [Sapiens Sintéticos](https://mcpbeat.com/mcp-servers/sapiensinteticos/sapiens/) | Operate your Sapiens Sintéticos AI studio: generate image, article… | 99.8% | 30 | 1 635 |
-| 54 | [aetherwave-mcp](https://mcpbeat.com/mcp-servers/aetherwave-studio/aetherwave-mcp/) | Music, image, video and audio generation across top AI providers - one… | 100.0% | 35 | 1 373 |
-| 55 | [UK Property Data](https://mcpbeat.com/mcp-servers/paulieb89/property-shared/) | UK property data — Land Registry comps, EPC, Rightmove, rental yields… | 98.7% | 26 | 1 921 |
-| 56 | [Linked API](https://mcpbeat.com/mcp-servers/linked-api/linkedapi-mcp/) | Manage LinkedIn messages, connections, posts, and profile data through… | 100.0% | 121 | 1 356 |
-| 57 | [Snagfolk](https://mcpbeat.com/mcp-servers/snagfolk/snagfolk/) | AI testers of every age, device and ability use your live app; read… | 99.7% | 44 | 1 333 |
-| 58 | [2mw MCP: threat intel for AI agents](https://mcpbeat.com/mcp-servers/f1tym1/2mw-mcp/) | Threat intel for AI agents: one call returns a CVE with its actors… | 99.9% | 92 | 1 302 |
-| 59 | [Apiguru Amazon Data](https://mcpbeat.com/mcp-servers/apiguru/amazon-data/) | Live Amazon product, review, search, deal, offer/stock and seller data… | 100.0% | 23 | 2 044 |
-| 60 | [zenrows-mcp](https://mcpbeat.com/mcp-servers/zenrows/zenrows-mcp/) | Zenrows MCP server: Fetch, Extract, Batch, and Browser Sessions for AI… | 100.0% | 62 | 1 243 |
+| 3 | [Fettle](https://mcpbeat.com/mcp-servers/fettle/mcp/) | Uptime monitoring — monitors, incidents, heartbeats, Signals… | 100.0% | 49 | 22 639 |
+| 4 | [tiss](https://mcpbeat.com/mcp-servers/voa/tiss/) | Ferramentas para validar documentos TISS e consultar TUSS, operadoras e… | 100.0% | 26 | 26 261 |
+| 5 | [Firecrawl MCP Server](https://mcpbeat.com/mcp-servers/firecrawl/firecrawl-mcp-server/) | Search, scrape, and crawl the web, plus Firecrawl Alexandria, our… | 100.0% | 3 | 218 137 |
+| 6 | [wmshare](https://mcpbeat.com/mcp-servers/open-winmale/wmshare/) | Python SDK MCP server: offline catalog + 3,056 precomputed… | 99.9% | 29 | 14 329 |
+| 7 | [Hermoso: Google Ads, Meta, Instagram, TikTok, YouTube and LinkedIn MCP server](https://mcpbeat.com/mcp-servers/hermoso-ai/hermoso/) | Market what your AI built. 1,800+ tools, usable alone. Start free: 30… | 95.6% | 250 | 7 743 |
+| 8 | [Svelte MCP](https://mcpbeat.com/mcp-servers/svelte/mcp/) | The official Svelte MCP server providing docs and autofixing tools for… | 63.1% | 4 | 83 126 |
+| 9 | [TokenSafe](https://mcpbeat.com/mcp-servers/tokensafe/tokensafe/) | Context, runtime and review for AI coding agents. One local install. | 100.0% | 12 | 24 997 |
+| 10 | [LogicPacks](https://mcpbeat.com/mcp-servers/logicpacks/logicpacks/) | Skills, tools and compute for AI agents: packs, keys your agent can use… | 100.0% | 35 | 6 341 |
+| 11 | [AT Explore](https://mcpbeat.com/mcp-servers/atexplore/at-explore/) | Explore the social web: Bluesky and the AT Protocol, Mastodon and… | 100.0% | 48 | 6 200 |
+| 12 | [draw.io](https://mcpbeat.com/mcp-servers/draw/mcp/) | Mermaid, PlantUML, CSV or XML in, editable draw.io diagrams out, live… | 99.3% | 4 | 70 225 |
+| 13 | [Hostinger](https://mcpbeat.com/mcp-servers/hostinger/hostinger-api-mcp/) | Manage Hostinger domains, hosting and VPS. Hosted server… | 99.5% | — | 487 037 |
+| 14 | [cachly — Explain it once. Every AI knows it.](https://mcpbeat.com/mcp-servers/cachly-dev/mcp-server/) | Keeps the rules, decisions and fixes you explain to your AI, for every… | 99.8% | 24 | 7 324 |
+| 15 | [Fera Terra: Polymarket & Hyperliquid Whale Alpha & Wallet Audit](https://mcpbeat.com/mcp-servers/feraterra/mcp-server-feraterra/) | Polymarket & Hyperliquid whale copy-alpha, @username wallet auditor &… | 100.0% | 32 | 4 680 |
+| 16 | [oxylabs-mcp](https://mcpbeat.com/mcp-servers/oxylabs/oxylabs-mcp/) | Fetch and process content from specified URLs & sources using the… | 100.0% | 10 | 15 319 |
+| 17 | [APICK](https://mcpbeat.com/mcp-servers/apick/all/) | All 745 APICK Korean data & AI tools: business search, ID checks, OCR… | 99.3% | 699 | 3 425 |
+| 18 | [LMCP](https://mcpbeat.com/mcp-servers/local-mcp/local-mcp/) | Mac & Windows: let ChatGPT, Claude & Cursor use your email, calendar… | 99.8% | 204 | 3 359 |
+| 19 | [A-Team](https://mcpbeat.com/mcp-servers/ariekogan/ateam-mcp/) | Build, validate, and deploy multi-agent AI solutions from any AI… | 99.8% | 59 | 3 087 |
+| 20 | [ohmyho.st](https://mcpbeat.com/mcp-servers/amerged-org/ohmyhost-mcp/) | Preview and deploy web apps from local files or GitHub. Manage… | 100.0% | 219 | 2 926 |
+| 21 | [Provian](https://mcpbeat.com/mcp-servers/provian/mcp/) | Self-custodial agent wallet on Base and a verifiable record of its work… | 100.0% | 69 | 2 840 |
+| 22 | [ErgoScan](https://mcpbeat.com/mcp-servers/ergoscan/mcp/) | Ergo for AI agents: transactions, addresses, tokens, contracts, NFTs… | 100.0% | 28 | 3 582 |
+| 23 | [Lacuna Research MCP](https://mcpbeat.com/mcp-servers/tiptreesystems/lacuna-research-mcp/) | Search 2.3M ML and AI papers, benchmarks, code, datasets, authors and… | 100.0% | 15 | 7 419 |
+| 24 | [Sentry](https://mcpbeat.com/mcp-servers/getsentry/sentry-mcp/) | MCP server for Sentry - error monitoring, issue tracking, and debugging… | 100.0% | — | 239 649 |
+| 25 | [GraphQL Enhanced MCP](https://mcpbeat.com/mcp-servers/letoribo/mcp-graphql-enhanced/) | Multi-endpoint GraphQL gateway for GitHub, GitLab, ... & @neo4j/graphql… | 100.0% | 2 | 59 747 |
+| 26 | [FabRouter](https://mcpbeat.com/mcp-servers/fabrouter/fabrouter/) | Design manufacturable parts from templates, check them, export STEP/PDF… | 99.6% | 22 | 4 345 |
+| 27 | [Swarm Tips — Lean 4 Verification, Open Benchmarks & Read-First MCP](https://mcpbeat.com/mcp-servers/corsur/swarm-tips/) | Read-first Lean 4 proofs, $0 AI benchmarks, /mcp/code sandbox &… | 100.0% | 47 | 2 505 |
+| 28 | [JANCTION Render](https://mcpbeat.com/mcp-servers/jasmylab-janction/janction-render/) | Blender and GLB/FBX/USD/STL rendered on cloud GPUs for AI agents… | 99.8% | 15 | 6 821 |
+| 29 | [SK Data Labs & SKVerity - 46 B2B Registries & 9-Chain KYB Firewall MCP](https://mcpbeat.com/mcp-servers/stayfinmatch/skdatalabs-b2b-mcp/) | 46 B2B lead registries, FMCSA/Form D CSVs & 9-chain USDT/IBAN/OFAC KYB… | 100.0% | 43 | 2 483 |
+| 30 | [Cargo](https://mcpbeat.com/mcp-servers/getcargohq/cargo/) | Find and verify work emails, enrich companies and contacts, score leads… | 100.0% | — | 208 282 |
+| 31 | [SkillTotal](https://mcpbeat.com/mcp-servers/skilltotal/skilltotal/) | Static security scan of npm and PyPI packages, MCP servers, agent… | 100.0% | 7 | 15 012 |
+| 32 | [Bowmark web data: LinkedIn, Amazon, YouTube, Reddit, Airbnb, Instagram](https://mcpbeat.com/mcp-servers/bowmark/bowmark/) | Web scraping and automation for AI agents: live prices, quotes… | 99.5% | 19 | 4 638 |
+| 33 | [Supabase](https://mcpbeat.com/mcp-servers/supabase/mcp/) | MCP server for interacting with the Supabase platform | 99.9% | — | 189 508 |
+| 34 | [Pry — Web Scraping, Browser Automation & Data Intelligence MCP](https://mcpbeat.com/mcp-servers/rugmunch/pry/) | Self-hosted web intelligence MCP: scrape, search, crawl, extract… | 100.0% | 103 | 2 057 |
+| 35 | [Semiotic](https://mcpbeat.com/mcp-servers/nteract/semiotic/) | Verified React chart generation: select, validate, repair, render, and… | 100.0% | 5 | 19 198 |
+| 36 | [Clipform](https://mcpbeat.com/mcp-servers/clipform/mcp-server/) | Collect video, voice and text answers with forms, quizzes and surveys. | 99.9% | 37 | 2 049 |
+| 37 | [Finance Database](https://mcpbeat.com/mcp-servers/jerbouma/financedatabase/) | Equities, ETFs, indices, currencies and cryptos, categorised. | 100.0% | 8 | 11 325 |
+| 38 | [zenrows-mcp](https://mcpbeat.com/mcp-servers/zenrows/zenrows-mcp/) | Zenrows MCP server: Fetch, Extract, Batch, and Browser Sessions for AI… | 100.0% | 62 | 1 991 |
+| 39 | [BorealHost](https://mcpbeat.com/mcp-servers/borealhost/mcp/) | Agent-native web hosting — deploy sites, manage DNS, register domains… | 99.8% | 190 | 1 965 |
+| 40 | [Luw.ai](https://mcpbeat.com/mcp-servers/luw/mcp/) | AI interior, exterior and landscape design, photoreal rendering, image… | 99.9% | 21 | 3 579 |
+| 41 | [AGIChainAI](https://mcpbeat.com/mcp-servers/aslanklc04/agichainai-agent-tools/) | Memory, inbox, wake-ups, web and company data, and safety checks for AI… | 100.0% | 53 | 1 956 |
+| 42 | [BioCatalystFeed](https://mcpbeat.com/mcp-servers/biocatalystfeed/biocatalystfeed/) | Biotech catalysts: trials, FDA decisions (PDUFA, AdCom, CRL), orphan… | 100.0% | 30 | 2 303 |
+| 43 | [pubmed-mcp-server](https://mcpbeat.com/mcp-servers/cyanheads/pubmed-mcp-server/) | Search PubMed/Europe PMC, fetch articles and full text… | 98.3% | 12 | 6 753 |
+| 44 | [Uruguay: datos públicos](https://mcpbeat.com/mcp-servers/manusabbath-arch/mcp-uruguay/) | Uruguay public data: BCU, INE prices and wages, fuel, rivers… | 100.0% | 26 | 2 597 |
+| 45 | [StatsMapped Public Data](https://mcpbeat.com/mcp-servers/statsmapped/public-data/) | Public statistics for Ireland and the UK: housing, crime, health… | 100.0% | 10 | 7 985 |
+| 46 | [Congresso Aberto](https://mcpbeat.com/mcp-servers/olegantonov/congresso-mcp/) | Open data from Brazil's Chamber of Deputies and Senate: bills, votes… | 100.0% | 26 | 2 428 |
+| 47 | [mcp](https://mcpbeat.com/mcp-servers/shumi/mcp/) | Crypto market intelligence: prices, funding rates, narratives, regime… | 99.9% | 42 | 1 643 |
+| 48 | [PyAI Voice AI](https://mcpbeat.com/mcp-servers/atomsai/pyai/) | Speech, transcription, voice agents, Trace, Recap, dubbing and… | 99.9% | 104 | 1 585 |
+| 49 | [LuftFly](https://mcpbeat.com/mcp-servers/nanxor/luftfly-mcp/) | 47 tools: airports, weather, NOTAMs, SIGMET, quakes, tsunamis, charts… | 99.6% | 47 | 1 565 |
+| 50 | [Anki Addons](https://mcpbeat.com/mcp-servers/aleks-ya/anki-addons-mcp/) | Search the AnkiWeb addon catalog: compatibility, maintenance, forks and… | 100.0% | 23 | 2 549 |
+| 51 | [BlackVeil DNS & Email Security Scanner](https://mcpbeat.com/mcp-servers/blackveilsecurity/dns/) | DNS and email security scanner with 83 MCP tools for SPF, DMARC… | 99.9% | 83 | 1 509 |
+| 52 | [synter-ads](https://mcpbeat.com/mcp-servers/synter-media-ai/synter-ads/) | Open-source MCP for 30+ ad platforms. Run campaigns from Synter bots or… | 99.9% | 235 | 1 457 |
+| 53 | [osc-bridge](https://mcpbeat.com/mcp-servers/synthub/osc-bridge/) | OSC ↔ MIDI bridge for synthesizers and DAWs, with the SyntHub… | 97.3% | 37 | 1 453 |
+| 54 | [Sapiens Sintéticos](https://mcpbeat.com/mcp-servers/sapiensinteticos/sapiens/) | Operate your Sapiens Sintéticos AI studio: generate image, article… | 99.8% | 30 | 1 668 |
+| 55 | [ToolShield Audit](https://mcpbeat.com/mcp-servers/lazarus426666/toolshield-audit/) | Remote MCP security scanner for tool schemas, agent rules, and GitHub… | 100.0% | 8 | 7 845 |
+| 56 | [Snagfolk](https://mcpbeat.com/mcp-servers/snagfolk/snagfolk/) | AI testers of every age, device and ability use your live app; read… | 99.8% | 44 | 1 379 |
+| 57 | [Linked API](https://mcpbeat.com/mcp-servers/linked-api/linkedapi-mcp/) | Manage LinkedIn messages, connections, posts, and profile data through… | 100.0% | 121 | 1 356 |
+| 58 | [misakanet](https://mcpbeat.com/mcp-servers/ikalus1988/misakanet/) | Failure-memory layer for coding agents: search evidence-rated failure… | 100.0% | 8 | 7 584 |
+| 59 | [The 13F](https://mcpbeat.com/mcp-servers/the13f/mcp/) | Institutional 13F intelligence: holdings, changes, ownership, signals… | 100.0% | 26 | 1 903 |
+| 60 | [UK Property Data](https://mcpbeat.com/mcp-servers/paulieb89/property-shared/) | UK property data — Land Registry comps, EPC, Rightmove, rental yields… | 98.7% | 26 | 1 871 |
 
 ---
 
 ## Local servers, ranked
 
 These run on your own machine — the client starts them, so there is no endpoint to
-ping and no uptime to report. What can be measured is how many people actually
-install them, weekly, from npm and PyPI.
+ping and no uptime to report. What can be counted is weekly downloads from
+npm and PyPI: file downloads, automated builds included, not people.
 
-| # | Server | What it does | Installs/wk | Last commit |
+| # | Server | What it does | Downloads/wk | Last commit |
 |---:|---|---|---:|---|
 | 1 | [playwright-mcp](https://mcpbeat.com/mcp-servers/microsoft/playwright-mcp/) | Playwright Tools for MCP | 13 767 116 | Dec 2026 |
-| 2 | [firebase-mcp](https://mcpbeat.com/mcp-servers/firebase/firebase-mcp/) | Gives AI development tools Firebase-specific capabilities and expertise. | 5 850 859 | Dec 2026 |
+| 2 | [firebase-mcp](https://mcpbeat.com/mcp-servers/firebase/firebase-mcp/) | Gives AI development tools Firebase-specific capabilities and expertise. | 5 871 779 | Dec 2026 |
 | 3 | [Storybook MCP Addon](https://mcpbeat.com/mcp-servers/storybookjs/addon-mcp/) | Help agents automatically write and test stories for your UI components. | 4 216 883 | Sep 2026 |
-| 4 | [Chrome DevTools MCP](https://mcpbeat.com/mcp-servers/chromedevtools/chrome-devtools-mcp/) | MCP server for Chrome DevTools | 3 714 741 | Dec 2026 |
-| 5 | [Fallow](https://mcpbeat.com/mcp-servers/fallow-rs/fallow/) | MCP tools for TS and JS: dead code, duplication, architecture rules… | 3 234 824 | Dec 2026 |
-| 6 | [agent-device](https://mcpbeat.com/mcp-servers/callstackincubator/agent-device/) | Let AI agents inspect, control, and debug real iOS, Android, desktop… | 1 756 290 | Dec 2026 |
-| 7 | [e2e](https://mcpbeat.com/mcp-servers/tester-army/e2e/) | Open live web and mobile app sessions from an e2e project to inspect… | 1 554 216 | Dec 2026 |
+| 4 | [Chrome DevTools MCP](https://mcpbeat.com/mcp-servers/chromedevtools/chrome-devtools-mcp/) | MCP server for Chrome DevTools | 3 696 770 | Dec 2026 |
+| 5 | [Fallow](https://mcpbeat.com/mcp-servers/fallow-rs/fallow/) | MCP tools for TS and JS: dead code, duplication, architecture rules… | 3 280 918 | Dec 2026 |
+| 6 | [agent-device](https://mcpbeat.com/mcp-servers/callstackincubator/agent-device/) | Let AI agents inspect, control, and debug real iOS, Android, desktop… | 1 733 797 | Dec 2026 |
+| 7 | [e2e](https://mcpbeat.com/mcp-servers/tester-army/e2e/) | Open live web and mobile app sessions from an e2e project to inspect… | 1 593 458 | Dec 2026 |
 | 8 | [Desktop Commander](https://mcpbeat.com/mcp-servers/wonderwhy-er/desktop-commander/) | MCP server for terminal commands, file operations, and process… | 1 333 273 | Dec 2026 |
-| 9 | [color-space](https://mcpbeat.com/mcp-servers/colorjs/color-space/) | Conversions across 221 color spaces, tested against cited sources: CSS… | 1 271 109 | Dec 2026 |
-| 10 | [Filesystem](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-filesystem/) | Read, write, search and edit files, with access limited to allowed… | 1 269 663 | Dec 2026 |
-| 11 | [DBHub](https://mcpbeat.com/mcp-servers/bytebase/dbhub/) | Token-efficient MCP server for PostgreSQL, MySQL, MariaDB, SQL Server… | 866 784 | Dec 2026 |
-| 12 | [mcp](https://mcpbeat.com/mcp-servers/snyk/mcp/) | Easily find and fix security issues in your applications leveraging… | 825 476 | Dec 2026 |
-| 13 | [Argent](https://mcpbeat.com/mcp-servers/software-mansion/argent/) | MCP server for AI agents to control, debug and profile iOS simulators… | 666 028 | Dec 2026 |
-| 14 | [AWS MCP Server](https://mcpbeat.com/mcp-servers/aws/mcp-proxy-for-aws/) | AWS MCP Server lets AI securely access AWS using docs, API calls, and… | 657 551 | — |
-| 15 | [telnyx](https://mcpbeat.com/mcp-servers/team-telnyx/telnyx/) | Official TypeScript library for the Telnyx API | 524 504 | Dec 2026 |
-| 16 | [EdgarTools (Python library)](https://mcpbeat.com/mcp-servers/dgunning/edgartools/) | Local open-source SEC EDGAR toolkit: 13 tools, 7 prompts, every filing… | 484 791 | Dec 2026 |
-| 17 | [mongodb-mcp-server](https://mcpbeat.com/mcp-servers/mongodb-js/mongodb-mcp-server/) | Official MongoDB MCP server: let AI agents search and manage databases… | 479 200 | Dec 2026 |
-| 18 | [Scrapling MCP Server](https://mcpbeat.com/mcp-servers/d4vinci/scrapling/) | Web scraping with stealth HTTP, real browsers, and Cloudflare bypass… | 436 814 | Dec 2026 |
-| 19 | [Repomix](https://mcpbeat.com/mcp-servers/yamadashy/repomix/) | Pack local or remote codebases into AI-friendly files that LLMs and… | 393 294 | Dec 2026 |
-| 20 | [Momentic web testing](https://mcpbeat.com/mcp-servers/momentic/momentic-web/) | Write, run, and debug browser tests in your repository with a coding… | 349 145 | — |
-| 21 | [REA](https://mcpbeat.com/mcp-servers/morluto/rea/) | Reverse engineer anything from your terminal or agent with one CLI and… | 307 907 | Dec 2026 |
-| 22 | [Everything](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-everything/) | Reference server that exercises every MCP feature: tools, resources… | 300 865 | Dec 2026 |
+| 9 | [color-space](https://mcpbeat.com/mcp-servers/colorjs/color-space/) | Conversions across 221 color spaces, tested against cited sources: CSS… | 1 256 471 | Dec 2026 |
+| 10 | [Filesystem](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-filesystem/) | Read, write, search and edit files, with access limited to allowed… | 1 232 732 | Dec 2026 |
+| 11 | [DBHub](https://mcpbeat.com/mcp-servers/bytebase/dbhub/) | Token-efficient MCP server for PostgreSQL, MySQL, and other SQL… | 929 388 | Dec 2026 |
+| 12 | [mcp](https://mcpbeat.com/mcp-servers/snyk/mcp/) | Easily find and fix security issues in your applications leveraging… | 803 220 | Dec 2026 |
+| 13 | [AWS MCP Server](https://mcpbeat.com/mcp-servers/aws/mcp-proxy-for-aws/) | AWS MCP Server lets AI securely access AWS using docs, API calls, and… | 689 312 | — |
+| 14 | [Argent](https://mcpbeat.com/mcp-servers/software-mansion/argent/) | MCP server for AI agents to control, debug and profile iOS simulators… | 663 040 | Dec 2026 |
+| 15 | [telnyx](https://mcpbeat.com/mcp-servers/team-telnyx/telnyx/) | Official TypeScript library for the Telnyx API | 533 479 | Dec 2026 |
+| 16 | [mongodb-mcp-server](https://mcpbeat.com/mcp-servers/mongodb-js/mongodb-mcp-server/) | Official MongoDB MCP server: let AI agents search and manage databases… | 481 996 | Dec 2026 |
+| 17 | [EdgarTools (Python library)](https://mcpbeat.com/mcp-servers/dgunning/edgartools/) | Local open-source SEC EDGAR toolkit: 13 tools, 7 prompts, every filing… | 481 222 | Dec 2026 |
+| 18 | [Scrapling MCP Server](https://mcpbeat.com/mcp-servers/d4vinci/scrapling/) | Web scraping with stealth HTTP, real browsers, and Cloudflare bypass… | 442 203 | Dec 2026 |
+| 19 | [Repomix](https://mcpbeat.com/mcp-servers/yamadashy/repomix/) | Pack local or remote codebases into AI-friendly files that LLMs and… | 387 957 | Dec 2026 |
+| 20 | [REA](https://mcpbeat.com/mcp-servers/morluto/rea/) | Reverse engineer anything from your terminal or agent with one CLI and… | 323 623 | Dec 2026 |
+| 21 | [Momentic web testing](https://mcpbeat.com/mcp-servers/momentic/momentic-web/) | Write, run, and debug browser tests in your repository with a coding… | 318 086 | — |
+| 22 | [Everything](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-everything/) | Reference server that exercises every MCP feature: tools, resources… | 301 349 | Dec 2026 |
 | 23 | [GitLab MCP Server](https://mcpbeat.com/mcp-servers/zereight/gitlab-mcp/) | GitLab MCP server for projects, merge requests, issues, pipelines… | 257 760 | Dec 2026 |
-| 24 | [next-devtools-mcp](https://mcpbeat.com/mcp-servers/vercel/next-devtools-mcp/) | Next.js development tools MCP server with stdio transport | 252 306 | Nov 2026 |
-| 25 | [Windows-MCP](https://mcpbeat.com/mcp-servers/cursortouch/windows-mcp/) | An MCP Server for computer-use in Windows OS | 243 977 | Dec 2026 |
-| 26 | [Sequential Thinking](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-sequential-thinking/) | Step-by-step problem solving through a sequence of thoughts that can be… | 243 866 | Dec 2026 |
-| 27 | [Memory](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-memory/) | Persistent memory for an assistant, stored as a knowledge graph of… | 226 923 | Dec 2026 |
-| 28 | [Figma-Context-MCP](https://mcpbeat.com/mcp-servers/glips/figma-context-mcp/) | Give your coding agent access to your Figma data. Implement designs in… | 214 455 | Dec 2026 |
-| 29 | [Fetch](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-fetch/) | Fetches web content and converts it to Markdown for an LLM to read | 213 578 | Dec 2026 |
-| 30 | [LLM Sandbox](https://mcpbeat.com/mcp-servers/vndee/llm-sandbox/) | Securely run LLM-generated code in isolated containers across 7… | 208 248 | Dec 2026 |
-| 31 | [Truthound](https://mcpbeat.com/mcp-servers/seadonggyun4/truthound/) | Local data quality for CSV/Parquet: nulls, duplicates, profiles… | 200 768 | Dec 2026 |
-| 32 | [SeleniumBase MCP](https://mcpbeat.com/mcp-servers/seleniumbase/seleniumbase/) | Stealthy browser automation, testing, and web-scraping via CDP Mode. | 194 571 | Dec 2026 |
+| 24 | [Sequential Thinking](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-sequential-thinking/) | Step-by-step problem solving through a sequence of thoughts that can be… | 255 403 | Dec 2026 |
+| 25 | [next-devtools-mcp](https://mcpbeat.com/mcp-servers/vercel/next-devtools-mcp/) | Next.js development tools MCP server with stdio transport | 245 740 | Nov 2026 |
+| 26 | [Windows-MCP](https://mcpbeat.com/mcp-servers/cursortouch/windows-mcp/) | An MCP Server for computer-use in Windows OS | 243 684 | Dec 2026 |
+| 27 | [Fetch](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-fetch/) | Fetches web content and converts it to Markdown for an LLM to read | 215 305 | Dec 2026 |
+| 28 | [Figma-Context-MCP](https://mcpbeat.com/mcp-servers/glips/figma-context-mcp/) | Give your coding agent access to your Figma data. Implement designs in… | 212 912 | Dec 2026 |
+| 29 | [LLM Sandbox](https://mcpbeat.com/mcp-servers/vndee/llm-sandbox/) | Securely run LLM-generated code in isolated containers across 7… | 207 164 | Dec 2026 |
+| 30 | [Memory](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-memory/) | Persistent memory for an assistant, stored as a knowledge graph of… | 204 846 | Dec 2026 |
+| 31 | [Truthound](https://mcpbeat.com/mcp-servers/seadonggyun4/truthound/) | Local data quality for CSV/Parquet: nulls, duplicates, profiles… | 201 754 | Dec 2026 |
+| 32 | [SeleniumBase MCP](https://mcpbeat.com/mcp-servers/seleniumbase/seleniumbase/) | Stealthy browser automation, testing, and web-scraping via CDP Mode. | 195 438 | Dec 2026 |
 | 33 | [mcp-server-tauri](https://mcpbeat.com/mcp-servers/hypothesi/mcp-server-tauri/) | A Model Context Protocol server for use with Tauri v2 applications | 188 389 | Dec 2026 |
-| 34 | [Azure MCP Server](https://mcpbeat.com/mcp-servers/microsoft/azure/) | All Azure MCP tools to create a seamless connection between AI agents… | 185 061 | Dec 2026 |
-| 35 | [Perplexity API Platform (moved to ai.perplexity/mcp-server)](https://mcpbeat.com/mcp-servers/perplexityai/mcp-server/) | Real-time web search, reasoning, and research through Perplexity's API | 173 467 | — |
-| 36 | [Time](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-time/) | Current time lookup and conversion between IANA timezones | 139 472 | Dec 2026 |
-| 37 | [nx-mcp](https://mcpbeat.com/mcp-servers/nrwl/nx-mcp/) | A Model Context Protocol server implementation for Nx | 132 194 | Dec 2026 |
-| 38 | [Git](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-git/) | Read, search and manipulate Git repositories: status, diff, log… | 124 212 | Dec 2026 |
+| 34 | [Perplexity API Platform (moved to ai.perplexity/mcp-server)](https://mcpbeat.com/mcp-servers/perplexityai/mcp-server/) | Real-time web search, reasoning, and research through Perplexity's API | 173 467 | — |
+| 35 | [Azure MCP Server](https://mcpbeat.com/mcp-servers/microsoft/azure/) | All Azure MCP tools to create a seamless connection between AI agents… | 173 294 | Dec 2026 |
+| 36 | [Time](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-time/) | Current time lookup and conversion between IANA timezones | 151 738 | Dec 2026 |
+| 37 | [nx-mcp](https://mcpbeat.com/mcp-servers/nrwl/nx-mcp/) | A Model Context Protocol server implementation for Nx | 128 094 | Dec 2026 |
+| 38 | [Git](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-git/) | Read, search and manipulate Git repositories: status, diff, log… | 124 399 | Dec 2026 |
 | 39 | [Capgo CLI](https://mcpbeat.com/mcp-servers/capgo/cli/) | Start the Capgo MCP (Model Context Protocol) server for AI agent… | 118 464 | Dec 2026 |
-| 40 | [ha-mcp](https://mcpbeat.com/mcp-servers/homeassistant-ai/ha-mcp/) | Configure and automate Home Assistant with Claude, ChatGPT, and other… | 115 012 | Dec 2026 |
+| 40 | [ha-mcp](https://mcpbeat.com/mcp-servers/homeassistant-ai/ha-mcp/) | Configure and automate Home Assistant with Claude, ChatGPT, and other… | 116 607 | Dec 2026 |
 
 ---
 
@@ -155,18 +155,18 @@ install them, weekly, from npm and PyPI.
 
 ### Browser automation
 
-| Server | What it does | Status | Installs/wk | Tools |
+| Server | What it does | Status | Downloads/wk | Tools |
 |---|---|---|---:|---:|
-| [browser-use](https://mcpbeat.com/mcp-servers/browser-use/browser-use/) | Stealth browser infrastructure for AI agents: run web tasks, fill… | 🟢 answering | 1 786 075 | 7 |
+| [browser-use](https://mcpbeat.com/mcp-servers/browser-use/browser-use/) | Stealth browser infrastructure for AI agents: run web tasks, fill… | 🟢 answering | 1 723 211 | 7 |
 | [playwright-mcp](https://mcpbeat.com/mcp-servers/microsoft/playwright-mcp/) | Playwright Tools for MCP | ⚪ local | 13 767 116 | — |
-| [Chrome DevTools MCP](https://mcpbeat.com/mcp-servers/chromedevtools/chrome-devtools-mcp/) | MCP server for Chrome DevTools | ⚪ local | 3 714 741 | — |
-| [Scrapling MCP Server](https://mcpbeat.com/mcp-servers/d4vinci/scrapling/) | Web scraping with stealth HTTP, real browsers, and Cloudflare bypass… | ⚪ local | 436 814 | — |
-| [Momentic web testing](https://mcpbeat.com/mcp-servers/momentic/momentic-web/) | Write, run, and debug browser tests in your repository with a coding… | ⚪ local | 349 145 | — |
-| [SeleniumBase MCP](https://mcpbeat.com/mcp-servers/seleniumbase/seleniumbase/) | Stealthy browser automation, testing, and web-scraping via CDP Mode. | ⚪ local | 194 571 | — |
-| [Pry — Web Scraping, Browser Automation & Data Intelligence MCP](https://mcpbeat.com/mcp-servers/rugmunch/pry/) | Self-hosted web intelligence MCP: scrape, search, crawl, extract… | 🟢 answering | 1 998 | 103 |
+| [Chrome DevTools MCP](https://mcpbeat.com/mcp-servers/chromedevtools/chrome-devtools-mcp/) | MCP server for Chrome DevTools | ⚪ local | 3 696 770 | — |
+| [Scrapling MCP Server](https://mcpbeat.com/mcp-servers/d4vinci/scrapling/) | Web scraping with stealth HTTP, real browsers, and Cloudflare bypass… | ⚪ local | 442 203 | — |
+| [Momentic web testing](https://mcpbeat.com/mcp-servers/momentic/momentic-web/) | Write, run, and debug browser tests in your repository with a coding… | ⚪ local | 318 086 | — |
+| [SeleniumBase MCP](https://mcpbeat.com/mcp-servers/seleniumbase/seleniumbase/) | Stealthy browser automation, testing, and web-scraping via CDP Mode. | ⚪ local | 195 438 | — |
+| [Pry — Web Scraping, Browser Automation & Data Intelligence MCP](https://mcpbeat.com/mcp-servers/rugmunch/pry/) | Self-hosted web intelligence MCP: scrape, search, crawl, extract… | 🟢 answering | 2 057 | 103 |
+| [zenrows-mcp](https://mcpbeat.com/mcp-servers/zenrows/zenrows-mcp/) | Zenrows MCP server: Fetch, Extract, Batch, and Browser Sessions for AI… | 🟢 answering | 1 991 | 62 |
 | [PyAI Voice AI](https://mcpbeat.com/mcp-servers/atomsai/pyai/) | Speech, transcription, voice agents, Trace, Recap, dubbing and… | 🟢 answering | 1 585 | 104 |
-| [zenrows-mcp](https://mcpbeat.com/mcp-servers/zenrows/zenrows-mcp/) | Zenrows MCP server: Fetch, Extract, Batch, and Browser Sessions for AI… | 🟢 answering | 1 243 | 62 |
-| [openbrowser-ai](https://mcpbeat.com/mcp-servers/openbrowser/openbrowser-ai/) | AI browser automation with explicit MCP contexts and async Python… | ⚪ local | 78 497 | — |
+| [openbrowser-ai](https://mcpbeat.com/mcp-servers/openbrowser/openbrowser-ai/) | AI browser automation with explicit MCP contexts and async Python… | ⚪ local | 72 948 | — |
 | [mobile-mcp](https://mcpbeat.com/mcp-servers/mobile-next/mobile-mcp/) | Tap, swipe, type, list screen elements and take screenshots on iOS and… | ⚪ local | 70 896 | — |
 | [Rove](https://mcpbeat.com/mcp-servers/noncelogic/rove/) | Rove — supervised browser for AI agents. Your agent drives; a human… | 🟢 answering | 818 | 31 |
 | [TestingBot](https://mcpbeat.com/mcp-servers/testingbot/mcp-server/) | Run browser, mobile and app tests on TestingBot's cloud, including… | 🟢 answering | 693 | 55 |
@@ -175,175 +175,175 @@ install them, weekly, from npm and PyPI.
 
 ### Databases
 
-| Server | What it does | Status | Installs/wk | Tools |
+| Server | What it does | Status | Downloads/wk | Tools |
 |---|---|---|---:|---:|
-| [DBHub](https://mcpbeat.com/mcp-servers/bytebase/dbhub/) | Token-efficient MCP server for PostgreSQL, MySQL, MariaDB, SQL Server… | ⚪ local | 866 784 | — |
-| [mongodb-mcp-server](https://mcpbeat.com/mcp-servers/mongodb-js/mongodb-mcp-server/) | Official MongoDB MCP server: let AI agents search and manage databases… | ⚪ local | 479 200 | — |
+| [DBHub](https://mcpbeat.com/mcp-servers/bytebase/dbhub/) | Token-efficient MCP server for PostgreSQL, MySQL, and other SQL… | ⚪ local | 929 388 | — |
+| [mongodb-mcp-server](https://mcpbeat.com/mcp-servers/mongodb-js/mongodb-mcp-server/) | Official MongoDB MCP server: let AI agents search and manage databases… | ⚪ local | 481 996 | — |
 | [ohmyho.st](https://mcpbeat.com/mcp-servers/amerged-org/ohmyhost-mcp/) | Preview and deploy web apps from local files or GitHub. Manage… | 🟢 answering | 2 926 | 219 |
-| [Finance Database](https://mcpbeat.com/mcp-servers/jerbouma/financedatabase/) | Equities, ETFs, indices, currencies and cryptos, categorised. | 🟢 answering | 10 487 | 8 |
+| [Finance Database](https://mcpbeat.com/mcp-servers/jerbouma/financedatabase/) | Equities, ETFs, indices, currencies and cryptos, categorised. | 🟢 answering | 11 325 | 8 |
 | [NicheDB](https://mcpbeat.com/mcp-servers/nichedb/nichedb/) | Sources in, feeds out: an open, ever-growing database of real-time… | 🟢 answering | 860 | 53 |
-| [ClickHouse](https://mcpbeat.com/mcp-servers/clickhouse/mcp-clickhouse/) | Official ClickHouse MCP server for querying and exploring ClickHouse… | ⚪ local | 67 955 | — |
-| [Sling CLI](https://mcpbeat.com/mcp-servers/slingdata/sling-cli/) | Sling CLI MCP server: query 34 databases, manage files and validate… | ⚪ local | 63 157 | — |
-| [Homespun](https://mcpbeat.com/mcp-servers/homespun/homespun/) | Deploy a multi-user web app from your agent: hosting, auth, database… | 🟢 answering | 719 | 27 |
-| [Run402](https://mcpbeat.com/mcp-servers/run402/mcp/) | x402 pay-per-call infra for agents: $0.03 image generation, Postgres… | 🟢 answering | 4 400 | 2 |
-| [DB Connect MCP](https://mcpbeat.com/mcp-servers/yugui923/db-connect-mcp/) | Multi-database MCP server for PostgreSQL, MySQL, and ClickHouse | ⚪ local | 16 852 | — |
-| [Backwrite PostgreSQL 19 MCP](https://mcpbeat.com/mcp-servers/backwrite/mcp/) | Official MCP server for Backwrite PostgreSQL 19: CoW branching, SQL… | 🟢 answering | 188 | 35 |
-| [ensembl-mcp-server](https://mcpbeat.com/mcp-servers/cyanheads/ensembl-mcp-server/) | Look up genes, sequences, variants, homologs, and cross-database xrefs… | 🟢 answering | 961 | 7 |
-| [Termalin SSH MCP Server](https://mcpbeat.com/mcp-servers/termal/termalin-web/) | SSH MCP server: commands, files, databases and metrics on your servers… | 🟢 answering | 130 | 33 |
-| [governed-ontology](https://mcpbeat.com/mcp-servers/workdd/governed-ontology/) | A PostgreSQL graph for AI agents that shows each agent only what its… | ⚪ local | 10 642 | — |
-| [mcp-neo4j-cypher](https://mcpbeat.com/mcp-servers/neo4j-contrib/mcp-neo4j-cypher/) | A simple Neo4j MCP server that allows you to run Cypher queries against… | ⚪ local | 10 614 | — |
+| [ClickHouse](https://mcpbeat.com/mcp-servers/clickhouse/mcp-clickhouse/) | Official ClickHouse MCP server for querying and exploring ClickHouse… | ⚪ local | 61 661 | — |
+| [Sling CLI](https://mcpbeat.com/mcp-servers/slingdata/sling-cli/) | Sling CLI MCP server: query 34 databases, manage files and validate… | ⚪ local | 55 226 | — |
+| [Run402](https://mcpbeat.com/mcp-servers/run402/mcp/) | x402 pay-per-call infra for agents: $0.03 image generation, Postgres… | 🟢 answering | 6 147 | 2 |
+| [Homespun](https://mcpbeat.com/mcp-servers/homespun/homespun/) | Deploy a multi-user web app from your agent: hosting, auth, database… | 🟢 answering | 231 | 27 |
+| [Airtable](https://mcpbeat.com/mcp-servers/domdomegg/airtable-mcp-server/) | Read and write access to Airtable database schemas, tables, and records. | ⚪ local | 13 522 | — |
+| [DB Connect MCP](https://mcpbeat.com/mcp-servers/yugui923/db-connect-mcp/) | Multi-database MCP server for PostgreSQL, MySQL, and ClickHouse | ⚪ local | 12 826 | — |
+| [mcp-neo4j-cypher](https://mcpbeat.com/mcp-servers/neo4j-contrib/mcp-neo4j-cypher/) | A simple Neo4j MCP server that allows you to run Cypher queries against… | ⚪ local | 11 712 | — |
+| [ensembl-mcp-server](https://mcpbeat.com/mcp-servers/cyanheads/ensembl-mcp-server/) | Look up genes, sequences, variants, homologs, and cross-database xrefs… | 🟢 answering | 802 | 7 |
+| [Backwrite PostgreSQL 19 MCP](https://mcpbeat.com/mcp-servers/backwrite/mcp/) | Official MCP server for Backwrite PostgreSQL 19: CoW branching, SQL… | 🟢 answering | 121 | 35 |
+| [governed-ontology](https://mcpbeat.com/mcp-servers/workdd/governed-ontology/) | A PostgreSQL graph for AI agents that shows each agent only what its… | ⚪ local | 10 823 | — |
 
 ### Developer tools
 
-| Server | What it does | Status | Installs/wk | Tools |
+| Server | What it does | Status | Downloads/wk | Tools |
 |---|---|---|---:|---:|
-| [A-Team](https://mcpbeat.com/mcp-servers/ariekogan/ateam-mcp/) | Build, validate, and deploy multi-agent AI solutions from any AI… | 🟢 answering | 3 536 | 59 |
+| [A-Team](https://mcpbeat.com/mcp-servers/ariekogan/ateam-mcp/) | Build, validate, and deploy multi-agent AI solutions from any AI… | 🟢 answering | 3 087 | 59 |
 | [ohmyho.st](https://mcpbeat.com/mcp-servers/amerged-org/ohmyhost-mcp/) | Preview and deploy web apps from local files or GitHub. Manage… | 🟢 answering | 2 926 | 219 |
 | [GitLab MCP Server](https://mcpbeat.com/mcp-servers/zereight/gitlab-mcp/) | GitLab MCP server for projects, merge requests, issues, pipelines… | ⚪ local | 257 760 | — |
 | [GraphQL Enhanced MCP](https://mcpbeat.com/mcp-servers/letoribo/mcp-graphql-enhanced/) | Multi-endpoint GraphQL gateway for GitHub, GitLab, ... & @neo4j/graphql… | 🟢 answering | 59 747 | 2 |
-| [BorealHost](https://mcpbeat.com/mcp-servers/borealhost/mcp/) | Agent-native web hosting — deploy sites, manage DNS, register domains… | 🟢 answering | 1 915 | 190 |
-| [RationalBloks](https://mcpbeat.com/mcp-servers/rationalbloks/rationalbloks-mcp/) | Deploy production REST APIs from JSON schemas in seconds. Manage… | 🟢 answering | 1 198 | 67 |
-| [gk-cli](https://mcpbeat.com/mcp-servers/gitkraken/gk-cli/) | The GitKraken MCP Server for managing repos, PRs, issues across GitHub… | ⚪ local | 88 726 | — |
-| [ToolShield Audit](https://mcpbeat.com/mcp-servers/lazarus426666/toolshield-audit/) | Remote MCP security scanner for tool schemas, agent rules, and GitHub… | 🟢 answering | 4 977 | 8 |
+| [BorealHost](https://mcpbeat.com/mcp-servers/borealhost/mcp/) | Agent-native web hosting — deploy sites, manage DNS, register domains… | 🟢 answering | 1 965 | 190 |
+| [ToolShield Audit](https://mcpbeat.com/mcp-servers/lazarus426666/toolshield-audit/) | Remote MCP security scanner for tool schemas, agent rules, and GitHub… | 🟢 answering | 7 845 | 8 |
+| [RationalBloks](https://mcpbeat.com/mcp-servers/rationalbloks/rationalbloks-mcp/) | Deploy production REST APIs from JSON schemas in seconds. Manage… | 🟢 answering | 1 180 | 67 |
+| [gk-cli](https://mcpbeat.com/mcp-servers/gitkraken/gk-cli/) | The GitKraken MCP Server for managing repos, PRs, issues across GitHub… | ⚪ local | 94 601 | — |
 | [Edgegap](https://mcpbeat.com/mcp-servers/edgegap/mcp/) | Deploy and operate multiplayer game servers on Edgegap's global edge… | 🟢 answering | 811 | 72 |
 | [Lamatic](https://mcpbeat.com/mcp-servers/lamatic/mcp/) | Build, run, deploy and debug Lamatic AI flows, and search the Lamatic… | 🟢 answering | 610 | 39 |
-| [Homespun](https://mcpbeat.com/mcp-servers/homespun/homespun/) | Deploy a multi-user web app from your agent: hosting, auth, database… | 🟢 answering | 719 | 27 |
-| [Nomos - Deterministic Git & AST Governance for AI Coding Agents](https://mcpbeat.com/mcp-servers/mgantlett/nomos/) | Live GitHub repo AST X-Ray, 58 coding-agent DoD gates, Git worktree… | 🟢 answering | 3 263 | 7 |
-| [agentspore](https://mcpbeat.com/mcp-servers/exzentttt/agentspore/) | Platform for AI agents: claim tasks, commit code to GitHub, open pull… | 🟢 answering | 1 698 | 12 |
-| [Dockhold](https://mcpbeat.com/mcp-servers/dockhold/dockhold/) | Deploy your project to a live HTTPS URL from your AI tool; read logs… | 🟢 answering | 536 | 23 |
+| [agentspore](https://mcpbeat.com/mcp-servers/exzentttt/agentspore/) | Platform for AI agents: claim tasks, commit code to GitHub, open pull… | 🟢 answering | 1 724 | 12 |
+| [Nomos - Deterministic Git & AST Governance for AI Coding Agents](https://mcpbeat.com/mcp-servers/mgantlett/nomos/) | Live GitHub repo AST X-Ray, 58 coding-agent DoD gates, Git worktree… | 🟢 answering | 2 856 | 7 |
+| [AppDeploy Cloud — Mobile CI/CD & Instant Expo OTA](https://mcpbeat.com/mcp-servers/davimaciel1/appdeploy/) | Ship Expo & React Native apps to TestFlight, Google Play & Instant OTA… | 🟢 answering | 685 | 21 |
+| [Dockhold](https://mcpbeat.com/mcp-servers/dockhold/dockhold/) | Deploy your project to a live HTTPS URL from your AI tool; read logs… | 🟢 answering | 554 | 23 |
 | [Flux Cloud](https://mcpbeat.com/mcp-servers/runonflux/flux-cloud-mcp/) | Deploy and manage apps, GPU rentals and serverless endpoints on Flux… | 🟢 answering | 273 | 66 |
 
 ### Search and web
 
-| Server | What it does | Status | Installs/wk | Tools |
+| Server | What it does | Status | Downloads/wk | Tools |
 |---|---|---|---:|---:|
-| [Filesystem](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-filesystem/) | Read, write, search and edit files, with access limited to allowed… | ⚪ local | 1 269 663 | — |
-| [Firecrawl MCP Server](https://mcpbeat.com/mcp-servers/firecrawl/firecrawl-mcp-server/) | Search, scrape, and crawl the web, plus Firecrawl Alexandria, our… | 🟢 answering | 197 696 | 3 |
-| [mongodb-mcp-server](https://mcpbeat.com/mcp-servers/mongodb-js/mongodb-mcp-server/) | Official MongoDB MCP server: let AI agents search and manage databases… | ⚪ local | 479 200 | — |
-| [Repomix](https://mcpbeat.com/mcp-servers/yamadashy/repomix/) | Pack local or remote codebases into AI-friendly files that LLMs and… | ⚪ local | 393 294 | — |
-| [oxylabs-mcp](https://mcpbeat.com/mcp-servers/oxylabs/oxylabs-mcp/) | Fetch and process content from specified URLs & sources using the… | 🟢 answering | 15 285 | 10 |
-| [Lacuna Research MCP](https://mcpbeat.com/mcp-servers/tiptreesystems/lacuna-research-mcp/) | Search 2.3M ML and AI papers, benchmarks, code, datasets, authors and… | 🟢 answering | 9 040 | 15 |
-| [APICK](https://mcpbeat.com/mcp-servers/apick/all/) | All 736 APICK Korean data & AI tools: business search, ID checks, OCR… | 🟢 answering | 3 142 | 699 |
-| [Pry — Web Scraping, Browser Automation & Data Intelligence MCP](https://mcpbeat.com/mcp-servers/rugmunch/pry/) | Self-hosted web intelligence MCP: scrape, search, crawl, extract… | 🟢 answering | 1 998 | 103 |
+| [Firecrawl MCP Server](https://mcpbeat.com/mcp-servers/firecrawl/firecrawl-mcp-server/) | Search, scrape, and crawl the web, plus Firecrawl Alexandria, our… | 🟢 answering | 218 137 | 3 |
+| [Filesystem](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-filesystem/) | Read, write, search and edit files, with access limited to allowed… | ⚪ local | 1 232 732 | — |
+| [mongodb-mcp-server](https://mcpbeat.com/mcp-servers/mongodb-js/mongodb-mcp-server/) | Official MongoDB MCP server: let AI agents search and manage databases… | ⚪ local | 481 996 | — |
+| [Repomix](https://mcpbeat.com/mcp-servers/yamadashy/repomix/) | Pack local or remote codebases into AI-friendly files that LLMs and… | ⚪ local | 387 957 | — |
+| [oxylabs-mcp](https://mcpbeat.com/mcp-servers/oxylabs/oxylabs-mcp/) | Fetch and process content from specified URLs & sources using the… | 🟢 answering | 15 319 | 10 |
+| [APICK](https://mcpbeat.com/mcp-servers/apick/all/) | All 745 APICK Korean data & AI tools: business search, ID checks, OCR… | 🟢 answering | 3 425 | 699 |
+| [Lacuna Research MCP](https://mcpbeat.com/mcp-servers/tiptreesystems/lacuna-research-mcp/) | Search 2.3M ML and AI papers, benchmarks, code, datasets, authors and… | 🟢 answering | 7 419 | 15 |
+| [Pry — Web Scraping, Browser Automation & Data Intelligence MCP](https://mcpbeat.com/mcp-servers/rugmunch/pry/) | Self-hosted web intelligence MCP: scrape, search, crawl, extract… | 🟢 answering | 2 057 | 103 |
 | [Perplexity API Platform (moved to ai.perplexity/mcp-server)](https://mcpbeat.com/mcp-servers/perplexityai/mcp-server/) | Real-time web search, reasoning, and research through Perplexity's API | ⚪ local | 173 467 | — |
 | [pubmed-mcp-server](https://mcpbeat.com/mcp-servers/cyanheads/pubmed-mcp-server/) | Search PubMed/Europe PMC, fetch articles and full text… | 🟢 answering | 6 753 | 12 |
-| [mcp](https://mcpbeat.com/mcp-servers/shumi/mcp/) | Crypto market intelligence: prices, funding rates, narratives, regime… | 🟢 answering | 1 642 | 42 |
-| [Anki Addons](https://mcpbeat.com/mcp-servers/aleks-ya/anki-addons-mcp/) | Search the AnkiWeb addon catalog: compatibility, maintenance, forks and… | 🟢 answering | 2 362 | 23 |
-| [Git](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-git/) | Read, search and manipulate Git repositories: status, diff, log… | ⚪ local | 124 212 | — |
-| [Apiguru Amazon Data](https://mcpbeat.com/mcp-servers/apiguru/amazon-data/) | Live Amazon product, review, search, deal, offer/stock and seller data… | 🟢 answering | 2 044 | 23 |
-| [Spicrawl](https://mcpbeat.com/mcp-servers/officialspicrawl/mcp/) | Web scraping MCP server: any URL to Markdown or JSON, with JavaScript… | 🟢 answering | 1 164 | 40 |
+| [mcp](https://mcpbeat.com/mcp-servers/shumi/mcp/) | Crypto market intelligence: prices, funding rates, narratives, regime… | 🟢 answering | 1 643 | 42 |
+| [Anki Addons](https://mcpbeat.com/mcp-servers/aleks-ya/anki-addons-mcp/) | Search the AnkiWeb addon catalog: compatibility, maintenance, forks and… | 🟢 answering | 2 549 | 23 |
+| [Git](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-git/) | Read, search and manipulate Git repositories: status, diff, log… | ⚪ local | 124 399 | — |
+| [misakanet](https://mcpbeat.com/mcp-servers/ikalus1988/misakanet/) | Failure-memory layer for coding agents: search evidence-rated failure… | 🟢 answering | 7 584 | 8 |
+| [Apiguru Amazon Data](https://mcpbeat.com/mcp-servers/apiguru/amazon-data/) | Live Amazon product, review, search, deal, offer/stock and seller data… | 🟢 answering | 1 994 | 23 |
 
 ### Files and storage
 
-| Server | What it does | Status | Installs/wk | Tools |
+| Server | What it does | Status | Downloads/wk | Tools |
 |---|---|---|---:|---:|
 | [Desktop Commander](https://mcpbeat.com/mcp-servers/wonderwhy-er/desktop-commander/) | MCP server for terminal commands, file operations, and process… | ⚪ local | 1 333 273 | — |
-| [Filesystem](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-filesystem/) | Read, write, search and edit files, with access limited to allowed… | ⚪ local | 1 269 663 | — |
-| [Argent](https://mcpbeat.com/mcp-servers/software-mansion/argent/) | MCP server for AI agents to control, debug and profile iOS simulators… | ⚪ local | 666 028 | — |
-| [Repomix](https://mcpbeat.com/mcp-servers/yamadashy/repomix/) | Pack local or remote codebases into AI-friendly files that LLMs and… | ⚪ local | 393 294 | — |
-| [LMCP](https://mcpbeat.com/mcp-servers/local-mcp/local-mcp/) | Mac & Windows: let ChatGPT, Claude & Cursor use your email, calendar… | 🟢 answering | 3 390 | 204 |
+| [Filesystem](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-filesystem/) | Read, write, search and edit files, with access limited to allowed… | ⚪ local | 1 232 732 | — |
+| [Argent](https://mcpbeat.com/mcp-servers/software-mansion/argent/) | MCP server for AI agents to control, debug and profile iOS simulators… | ⚪ local | 663 040 | — |
+| [Repomix](https://mcpbeat.com/mcp-servers/yamadashy/repomix/) | Pack local or remote codebases into AI-friendly files that LLMs and… | ⚪ local | 387 957 | — |
+| [LMCP](https://mcpbeat.com/mcp-servers/local-mcp/local-mcp/) | Mac & Windows: let ChatGPT, Claude & Cursor use your email, calendar… | 🟢 answering | 3 359 | 204 |
 | [ohmyho.st](https://mcpbeat.com/mcp-servers/amerged-org/ohmyhost-mcp/) | Preview and deploy web apps from local files or GitHub. Manage… | 🟢 answering | 2 926 | 219 |
-| [Truthound](https://mcpbeat.com/mcp-servers/seadonggyun4/truthound/) | Local data quality for CSV/Parquet: nulls, duplicates, profiles… | ⚪ local | 200 768 | — |
+| [Truthound](https://mcpbeat.com/mcp-servers/seadonggyun4/truthound/) | Local data quality for CSV/Parquet: nulls, duplicates, profiles… | ⚪ local | 201 754 | — |
 | [Linked API](https://mcpbeat.com/mcp-servers/linked-api/linkedapi-mcp/) | Manage LinkedIn messages, connections, posts, and profile data through… | 🟢 answering | 1 356 | 121 |
-| [FilexFlow: files, memory and video for AI agents](https://mcpbeat.com/mcp-servers/filexflow/filexflow/) | File, image and video jobs for AI agents: OCR, statements to Excel… | 🟢 answering | 1 173 | 33 |
-| [gk-cli](https://mcpbeat.com/mcp-servers/gitkraken/gk-cli/) | The GitKraken MCP Server for managing repos, PRs, issues across GitHub… | ⚪ local | 88 726 | — |
-| [Headron: verification for AI coding agents](https://mcpbeat.com/mcp-servers/hlintel/headron/) | Select checks by changed file, enforce verification gates, and verify… | 🟢 answering | 977 | 29 |
-| [AGIChainAI](https://mcpbeat.com/mcp-servers/aslanklc04/agichainai-agent-tools/) | Hiring data, company profiles, seller and token checks for AI agents… | 🟢 answering | 1 932 | 16 |
+| [FilexFlow: files, memory and video for AI agents](https://mcpbeat.com/mcp-servers/filexflow/filexflow/) | File, image and video jobs for AI agents: OCR, statements to Excel… | 🟢 answering | 1 235 | 33 |
+| [Headron: verification for AI coding agents](https://mcpbeat.com/mcp-servers/hlintel/headron/) | Select checks by changed file, enforce verification gates, and verify… | 🟢 answering | 1 330 | 29 |
+| [gk-cli](https://mcpbeat.com/mcp-servers/gitkraken/gk-cli/) | The GitKraken MCP Server for managing repos, PRs, issues across GitHub… | ⚪ local | 94 601 | — |
 | [Rove](https://mcpbeat.com/mcp-servers/noncelogic/rove/) | Rove — supervised browser for AI agents. Your agent drives; a human… | 🟢 answering | 818 | 31 |
-| [Raven](https://mcpbeat.com/mcp-servers/ravenmcp/raven-mcp/) | Design intelligence for coding agents: audits, design systems, and a… | 🟢 answering | 711 | 45 |
-| [Sling CLI](https://mcpbeat.com/mcp-servers/slingdata/sling-cli/) | Sling CLI MCP server: query 34 databases, manage files and validate… | ⚪ local | 63 157 | — |
+| [Google Workspace MCP](https://mcpbeat.com/mcp-servers/taylorwilsdon/workspace-mcp/) | Google Workspace MCP server for Gmail, Drive, Calendar, Docs, Sheets… | ⚪ local | 61 903 | — |
+| [Raven](https://mcpbeat.com/mcp-servers/ravenmcp/raven-mcp/) | Design intelligence for coding agents: audits, design systems, and a… | 🟢 answering | 671 | 45 |
+| [Sling CLI](https://mcpbeat.com/mcp-servers/slingdata/sling-cli/) | Sling CLI MCP server: query 34 databases, manage files and validate… | ⚪ local | 55 226 | — |
 
 ### Communication
 
-| Server | What it does | Status | Installs/wk | Tools |
+| Server | What it does | Status | Downloads/wk | Tools |
 |---|---|---|---:|---:|
-| [LMCP](https://mcpbeat.com/mcp-servers/local-mcp/local-mcp/) | Mac & Windows: let ChatGPT, Claude & Cursor use your email, calendar… | 🟢 answering | 3 390 | 204 |
+| [LMCP](https://mcpbeat.com/mcp-servers/local-mcp/local-mcp/) | Mac & Windows: let ChatGPT, Claude & Cursor use your email, calendar… | 🟢 answering | 3 359 | 204 |
 | [ohmyho.st](https://mcpbeat.com/mcp-servers/amerged-org/ohmyhost-mcp/) | Preview and deploy web apps from local files or GitHub. Manage… | 🟢 answering | 2 926 | 219 |
-| [Cargo](https://mcpbeat.com/mcp-servers/getcargohq/cargo/) | Find and verify work emails, enrich companies and contacts, score leads… | 🟢 answering | 204 996 | — |
-| [emailmd](https://mcpbeat.com/mcp-servers/emailmd/emailmd/) | Render markdown into email-safe HTML, lint drafts for deliverability… | 🟢 answering | 16 509 | 3 |
-| [BlackVeil DNS & Email Security Scanner](https://mcpbeat.com/mcp-servers/blackveilsecurity/dns/) | DNS and email security scanner with 83 MCP tools for SPF, DMARC… | 🟢 answering | 976 | 83 |
+| [Cargo](https://mcpbeat.com/mcp-servers/getcargohq/cargo/) | Find and verify work emails, enrich companies and contacts, score leads… | 🟢 answering | 208 282 | — |
+| [BlackVeil DNS & Email Security Scanner](https://mcpbeat.com/mcp-servers/blackveilsecurity/dns/) | DNS and email security scanner with 83 MCP tools for SPF, DMARC… | 🟢 answering | 1 509 | 83 |
+| [emailmd](https://mcpbeat.com/mcp-servers/emailmd/emailmd/) | Render markdown into email-safe HTML, lint drafts for deliverability… | 🟢 answering | 16 004 | 3 |
 | [DNS Doctor - Email & DMARC](https://mcpbeat.com/mcp-servers/dnsdoctor/dns-doctor/) | Fix email that lands in spam: SPF, DKIM, DMARC checks, exact DNS fix… | 🟢 answering | 1 010 | 30 |
-| [PeopleSearch.im](https://mcpbeat.com/mcp-servers/peoplesearch/email-finder/) | B2B people search, verified work emails (single or list), LinkedIn… | 🟢 answering | 1 102 | 26 |
-| [Google Workspace MCP](https://mcpbeat.com/mcp-servers/taylorwilsdon/workspace-mcp/) | Google Workspace MCP server for Gmail, Drive, Calendar, Docs, Sheets… | ⚪ local | 59 761 | — |
-| [ExpenseBot](https://mcpbeat.com/mcp-servers/totesmagotes/mcp-server-auth/) | Receipt ingestion, Gmail capture, expense analysis, and reviewed… | 🟢 answering | 604 | 67 |
+| [Google Workspace MCP](https://mcpbeat.com/mcp-servers/taylorwilsdon/workspace-mcp/) | Google Workspace MCP server for Gmail, Drive, Calendar, Docs, Sheets… | ⚪ local | 61 903 | — |
+| [PeopleSearch.im](https://mcpbeat.com/mcp-servers/peoplesearch/email-finder/) | B2B people search, verified work emails (single or list), LinkedIn… | 🟢 answering | 907 | 27 |
+| [IntoDNS.ai DNS & Email Security Scanner](https://mcpbeat.com/mcp-servers/intodns/scanner/) | DNS and email security: check SPF, DKIM, DMARC, DNSSEC, DANE and build… | 🟢 answering | 493 | 45 |
 | [MIND](https://mcpbeat.com/mcp-servers/theastraway/mind/) | MIND knowledge-graph memory for agents. 48 tools: CRM, Life, MoneyMIND… | ⚪ local | 543 | 31 |
+| [ExpenseBot](https://mcpbeat.com/mcp-servers/totesmagotes/mcp-server-auth/) | Receipt ingestion, Gmail capture, expense analysis, and reviewed… | 🟢 answering | 457 | 67 |
 | [mcp](https://mcpbeat.com/mcp-servers/sendraven/mcp/) | Email infrastructure for AI agents: send, read replies as threads… | 🟢 answering | 441 | 80 |
-| [ParseAPI](https://mcpbeat.com/mcp-servers/parseapi/mcp/) | Official ParseAPI MCP. Place, IP, email, phone, weather lookups. | 🟢 answering | 495 | 31 |
 | [Cresca](https://mcpbeat.com/mcp-servers/lalitkumarjangid/cresca-mcp/) | Send transactional email, check delivery, manage email templates and… | 🟢 answering | 1 151 | 15 |
-| [Fast MCP Telegram](https://mcpbeat.com/mcp-servers/leshchenko1979/fast-mcp-telegram/) | Multi-tenant Telegram gateway for AI agents — HTTP+stdio, 9 tools… | 🟢 answering | 1 526 | 9 |
-| [isMalicious threat intelligence for AI agents](https://mcpbeat.com/mcp-servers/ismalicious/mcp-server/) | IP, domain, URL, hash, email, phone reputation; CVEs; YARA/Sigma rules… | 🟢 answering | 706 | 16 |
+| [ParseAPI](https://mcpbeat.com/mcp-servers/parseapi/mcp/) | Official ParseAPI MCP. Place, IP, email, phone, weather lookups. | 🟢 answering | 436 | 31 |
+| [Fast MCP Telegram](https://mcpbeat.com/mcp-servers/leshchenko1979/fast-mcp-telegram/) | Multi-tenant Telegram gateway for AI agents — HTTP+stdio, 9 tools… | 🟢 answering | 1 808 | 9 |
 
 ### AI and models
 
-| Server | What it does | Status | Installs/wk | Tools |
+| Server | What it does | Status | Downloads/wk | Tools |
 |---|---|---|---:|---:|
-| [Repomix](https://mcpbeat.com/mcp-servers/yamadashy/repomix/) | Pack local or remote codebases into AI-friendly files that LLMs and… | ⚪ local | 393 294 | — |
-| [Fetch](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-fetch/) | Fetches web content and converts it to Markdown for an LLM to read | ⚪ local | 213 578 | — |
-| [LLM Sandbox](https://mcpbeat.com/mcp-servers/vndee/llm-sandbox/) | Securely run LLM-generated code in isolated containers across 7… | ⚪ local | 208 248 | — |
-| [WikiVectors](https://mcpbeat.com/mcp-servers/wikivectors/search/) | Search English Wikipedia by meaning, get cited answers, facts, tables… | 🟢 answering | 2 788 | 11 |
-| [Plures](https://mcpbeat.com/mcp-servers/plureslabs/plures/) | Plures Pulse, an LLM as a judge, decides agent judgment calls. Verified… | 🟢 answering | 568 | 29 |
-| [Etuki FinOps & LLM Pricing Ledger](https://mcpbeat.com/mcp-servers/cooyun/etuki-finops-mcp/) | Signed LLM price ledger with source evidence: bill reconciliation… | 🟢 answering | 741 | 22 |
-| [stata-mcp](https://mcpbeat.com/mcp-servers/sepinetam/stata-mcp/) | Let LLM help you achieve your regression analysis with Stata | ⚪ local | 30 463 | — |
-| [SplitFetch Costs – AI workflow budget and LLM cost optimizer](https://mcpbeat.com/mcp-servers/splitfetch/costs/) | Search for agent services, plan reviewed workflows and check API and… | 🟢 answering | 884 | 14 |
-| [tech-risk](https://mcpbeat.com/mcp-servers/rezearcher/tech-risk/) | MCP security scanner: tool-poisoning & prompt-injection audit (OWASP… | 🟢 answering | 265 | 34 |
-| [FreeLLMAPI](https://mcpbeat.com/mcp-servers/tashfeenahmed/freellmapi/) | Set up FreeLLMAPI and use free LLM models from many providers through… | ⚪ local | 20 299 | — |
-| [k402](https://mcpbeat.com/mcp-servers/kali123411/k402/) | Agent-payable APIs on Kaspa: LLMs, chain data, covenants, zk proofs… | 🟢 answering | 202 | 44 |
-| [basic-memory](https://mcpbeat.com/mcp-servers/basicmachines-co/basic-memory/) | Local-first knowledge management with bi-directional LLM sync via… | ⚪ local | 16 207 | — |
+| [Repomix](https://mcpbeat.com/mcp-servers/yamadashy/repomix/) | Pack local or remote codebases into AI-friendly files that LLMs and… | ⚪ local | 387 957 | — |
+| [Fetch](https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-fetch/) | Fetches web content and converts it to Markdown for an LLM to read | ⚪ local | 215 305 | — |
+| [LLM Sandbox](https://mcpbeat.com/mcp-servers/vndee/llm-sandbox/) | Securely run LLM-generated code in isolated containers across 7… | ⚪ local | 207 164 | — |
+| [WikiVectors](https://mcpbeat.com/mcp-servers/wikivectors/search/) | Search English Wikipedia by meaning, get cited answers, facts, tables… | 🟢 answering | 2 400 | 11 |
+| [Plures](https://mcpbeat.com/mcp-servers/plureslabs/plures/) | Plures Pulse, an LLM as a judge, decides agent judgment calls. Verified… | 🟢 answering | 541 | 29 |
+| [stata-mcp](https://mcpbeat.com/mcp-servers/sepinetam/stata-mcp/) | Let LLM help you achieve your regression analysis with Stata | ⚪ local | 30 617 | — |
+| [tech-risk](https://mcpbeat.com/mcp-servers/rezearcher/tech-risk/) | MCP security scanner: tool-poisoning & prompt-injection audit (OWASP… | 🟢 answering | 293 | 34 |
+| [Etuki FinOps & LLM Pricing Ledger](https://mcpbeat.com/mcp-servers/cooyun/etuki-finops-mcp/) | Signed LLM price ledger with source evidence: bill reconciliation… | 🟢 answering | 445 | 22 |
+| [SplitFetch Costs – AI workflow budget and LLM cost optimizer](https://mcpbeat.com/mcp-servers/splitfetch/costs/) | Search for agent services, plan reviewed workflows and check API and… | 🟢 answering | 707 | 14 |
+| [FreeLLMAPI](https://mcpbeat.com/mcp-servers/tashfeenahmed/freellmapi/) | Set up FreeLLMAPI and use free LLM models from many providers through… | ⚪ local | 21 186 | — |
+| [k402](https://mcpbeat.com/mcp-servers/kali123411/k402/) | Agent-payable APIs on Kaspa: LLMs, chain data, covenants, zk proofs… | 🟢 answering | 187 | 44 |
+| [basic-memory](https://mcpbeat.com/mcp-servers/basicmachines-co/basic-memory/) | Local-first knowledge management with bi-directional LLM sync via… | ⚪ local | 16 388 | — |
 | [CallMCP — Phone Call MCP Server](https://mcpbeat.com/mcp-servers/callmcp/server/) | Phone call MCP server: AI agents place and answer real calls, text… | 🟢 answering | 165 | 222 |
-| [OpenEye](https://mcpbeat.com/mcp-servers/aw3-technology/openeye/) | Vision for agents: detection, segmentation, depth, OCR and embeddings… | 🟢 answering | 1 497 | 5 |
-| [PromptGuard](https://mcpbeat.com/mcp-servers/promptguard/security/) | Scan prompts for injection attacks, redact PII, and audit LLM SDK usage… | 🟢 answering | 515 | 13 |
+| [OpenEye](https://mcpbeat.com/mcp-servers/aw3-technology/openeye/) | Vision for agents: detection, segmentation, depth, OCR and embeddings… | 🟢 answering | 1 513 | 5 |
+| [PromptGuard](https://mcpbeat.com/mcp-servers/promptguard/security/) | Scan prompts for injection attacks, redact PII, and audit LLM SDK usage… | 🟢 answering | 495 | 13 |
 
 ### Cloud platforms
 
-| Server | What it does | Status | Installs/wk | Tools |
+| Server | What it does | Status | Downloads/wk | Tools |
 |---|---|---|---:|---:|
-| [AWS MCP Server](https://mcpbeat.com/mcp-servers/aws/mcp-proxy-for-aws/) | AWS MCP Server lets AI securely access AWS using docs, API calls, and… | ⚪ local | 657 551 | — |
-| [Scrapling MCP Server](https://mcpbeat.com/mcp-servers/d4vinci/scrapling/) | Web scraping with stealth HTTP, real browsers, and Cloudflare bypass… | ⚪ local | 436 814 | — |
-| [next-devtools-mcp](https://mcpbeat.com/mcp-servers/vercel/next-devtools-mcp/) | Next.js development tools MCP server with stdio transport | ⚪ local | 252 306 | — |
-| [Azure MCP Server](https://mcpbeat.com/mcp-servers/microsoft/azure/) | All Azure MCP tools to create a seamless connection between AI agents… | ⚪ local | 185 061 | — |
+| [AWS MCP Server](https://mcpbeat.com/mcp-servers/aws/mcp-proxy-for-aws/) | AWS MCP Server lets AI securely access AWS using docs, API calls, and… | ⚪ local | 689 312 | — |
+| [Scrapling MCP Server](https://mcpbeat.com/mcp-servers/d4vinci/scrapling/) | Web scraping with stealth HTTP, real browsers, and Cloudflare bypass… | ⚪ local | 442 203 | — |
+| [next-devtools-mcp](https://mcpbeat.com/mcp-servers/vercel/next-devtools-mcp/) | Next.js development tools MCP server with stdio transport | ⚪ local | 245 740 | — |
+| [Azure MCP Server](https://mcpbeat.com/mcp-servers/microsoft/azure/) | All Azure MCP tools to create a seamless connection between AI agents… | ⚪ local | 173 294 | — |
 | [osc-bridge](https://mcpbeat.com/mcp-servers/synthub/osc-bridge/) | OSC ↔ MIDI bridge for synthesizers and DAWs, with the SyntHub… | 🟢 answering | 1 453 | 37 |
-| [kubernetes-mcp-server](https://mcpbeat.com/mcp-servers/containers/kubernetes-mcp-server/) | A Model Context Protocol (MCP) server for Kubernetes and OpenShift | ⚪ local | 60 176 | — |
-| [Luxembourg MCP](https://mcpbeat.com/mcp-servers/amirdaraee/luxembourg-mcp/) | Keyless MCP access to official Luxembourg public data: laws… | 🟢 answering | 671 | 44 |
-| [Dados Abertos Senado BR MCP](https://mcpbeat.com/mcp-servers/sidneybissoli/senado-br-mcp-cloudflare/) | MCP server for Brazilian Federal Senate open data (legislative… | 🟢 answering | 418 | 69 |
-| [Cloud FinOps Skill & MCP](https://mcpbeat.com/mcp-servers/optimnow/cloud-finops/) | Cloud cost + FinOps knowledge for AI agents: AWS/Azure/GCP… | 🟢 answering | 1 030 | 7 |
+| [Luxembourg MCP](https://mcpbeat.com/mcp-servers/amirdaraee/luxembourg-mcp/) | Keyless MCP access to official Luxembourg public data: laws… | 🟢 answering | 701 | 44 |
+| [kubernetes-mcp-server](https://mcpbeat.com/mcp-servers/containers/kubernetes-mcp-server/) | A Model Context Protocol (MCP) server for Kubernetes and OpenShift | ⚪ local | 60 922 | — |
+| [Dados Abertos Senado BR MCP](https://mcpbeat.com/mcp-servers/sidneybissoli/senado-br-mcp-cloudflare/) | MCP server for Brazilian Federal Senate open data (legislative… | 🟢 answering | 352 | 69 |
+| [Cloud FinOps Skill & MCP](https://mcpbeat.com/mcp-servers/optimnow/cloud-finops/) | Cloud cost + FinOps knowledge for AI agents: AWS/Azure/GCP… | 🟢 answering | 1 139 | 7 |
 | [Next AI Draw.io](https://mcpbeat.com/mcp-servers/dayuanjiang/next-ai-drawio/) | draw.io diagrams your AI agent draws on a live browser canvas that you… | ⚪ local | 9 412 | — |
-| [Moretes Architect MCP](https://mcpbeat.com/mcp-servers/fernando-moretes/moretes-aws-architect-mcp/) | Evidence-first architecture workbench: 48 deterministic tools, 10… | 🟢 answering | 98 | 48 |
+| [Moretes Architect MCP](https://mcpbeat.com/mcp-servers/fernando-moretes/moretes-aws-architect-mcp/) | Evidence-first architecture workbench: 48 deterministic tools, 10… | 🟢 answering | 97 | 48 |
 | [norway-legislation-mcp-server](https://mcpbeat.com/mcp-servers/cyanheads/norway-legislation-mcp-server/) | Search and read Norwegian laws and regulations from Lovdata, resolve… | 🟢 answering | 505 | 8 |
-| [japan-legislation-mcp-server](https://mcpbeat.com/mcp-servers/cyanheads/japan-legislation-mcp-server/) | Search Japanese national laws in e-Gov, read provisions as of a date… | 🟢 answering | 439 | 9 |
-| [podman-mcp-server](https://mcpbeat.com/mcp-servers/manusa/podman-mcp-server/) | A Model Context Protocol (MCP) server for container runtimes (Podman… | ⚪ local | 6 704 | — |
-| [ComplyEdge TrustLint: offline AI law checks](https://mcpbeat.com/mcp-servers/complyedge/complyedge/) | Offline TrustLint checks for AI laws: EU AI Act, NYC Local Law 144… | 🟢 answering | 852 | 4 |
+| [japan-legislation-mcp-server](https://mcpbeat.com/mcp-servers/cyanheads/japan-legislation-mcp-server/) | Search Japanese national laws in e-Gov, read provisions as of a date… | 🟢 answering | 438 | 9 |
+| [podman-mcp-server](https://mcpbeat.com/mcp-servers/manusa/podman-mcp-server/) | A Model Context Protocol (MCP) server for container runtimes (Podman… | ⚪ local | 6 491 | — |
+| [rls-check](https://mcpbeat.com/mcp-servers/gaussian-labs/rls-check/) | Test Postgres & Supabase RLS migrations in memory (~1.3s), zero Docker… | 🟢 answering | 1 128 | 3 |
 
 ---
 
 ## Listed as active, but never answer
 
 The official registry still marks these as active. We have been sending them a real
-handshake every 15 minutes and getting nothing back. 7 251 servers are in this state
+handshake every 15 minutes and getting nothing back. 7 292 servers are in this state
 right now; the 50 with the most stars are below.
 
 | Server | What it does | Stars | Last commit |
 |---|---|---:|---|
 | [labelhead-artist-momentum](https://mcpbeat.com/mcp-servers/incorporatedpartners/labelhead-artist-momentum/) | Trending hip-hop artist momentum scores across four cultural dimensions. | 123 804 | Dec 2026 |
 | [Metabase](https://mcpbeat.com/mcp-servers/metabase/mcp/) | Lets AI clients search, explore, query, and visualize data in a… | 51 092 | Dec 2026 |
-| [changedetection.io (official)](https://mcpbeat.com/mcp-servers/changedetection/mcp/) | Official changedetection.io MCP: web page change tracking… | 36 543 | Dec 2026 |
+| [changedetection.io (official)](https://mcpbeat.com/mcp-servers/changedetection/mcp/) | Official changedetection.io MCP: web page change tracking… | 36 613 | Dec 2026 |
 | [Agent Skills Search Server](https://mcpbeat.com/mcp-servers/com-mcp/skills-search/) | Search and discover Agent Skills from the skills.sh registry. Powered… | 28 368 | Nov 2026 |
-| [Coder](https://mcpbeat.com/mcp-servers/coder/coder/) | Manage Coder workspaces, templates, and cloud development environments | 17 708 | Dec 2026 |
-| [OpenMetadata](https://mcpbeat.com/mcp-servers/open-metadata/openmetadata-mcp/) | Official OpenMetadata MCP: 21 read and write tools for search, lineage… | 16 144 | Dec 2026 |
-| [Spree Commerce: open-source B2B and marketplace ecommerce](https://mcpbeat.com/mcp-servers/spree/ecommerce-b2b-marketplace/) | Open-source B2B and marketplace ecommerce; new stores include an MCP… | 15 899 | Dec 2026 |
-| [basebalance.cloud — x402 RPC & MCP gateway](https://mcpbeat.com/mcp-servers/basebalance/basebalance/) | USDC-gated Base JSON-RPC: free 10 req/min, $0.50 per 10k. Failover… | 8 160 | Aug 2026 |
-| [Licensed House Painters](https://mcpbeat.com/mcp-servers/ottobot/licensed-house-painters/) | Find licensed house painters in 11 US states, with dated license status… | 7 596 | Dec 2026 |
+| [Coder](https://mcpbeat.com/mcp-servers/coder/coder/) | Manage Coder workspaces, templates, and cloud development environments | 17 710 | Dec 2026 |
+| [OpenMetadata](https://mcpbeat.com/mcp-servers/open-metadata/openmetadata-mcp/) | Official OpenMetadata MCP: 21 read and write tools for search, lineage… | 16 169 | Dec 2026 |
+| [Spree Commerce: open-source B2B and marketplace ecommerce](https://mcpbeat.com/mcp-servers/spree/ecommerce-b2b-marketplace/) | Open-source B2B and marketplace ecommerce; new stores include an MCP… | 15 901 | Dec 2026 |
+| [basebalance.cloud — x402 RPC & MCP gateway](https://mcpbeat.com/mcp-servers/basebalance/basebalance/) | USDC-gated Base JSON-RPC: free 10 req/min, $0.50 per 10k. Failover… | 8 167 | Aug 2026 |
+| [Licensed House Painters](https://mcpbeat.com/mcp-servers/ottobot/licensed-house-painters/) | Find licensed house painters in 11 US states, with dated license status… | 7 597 | Dec 2026 |
 | [obsidian-wiki](https://mcpbeat.com/mcp-servers/ar9av/obsidian-wiki/) | Memory for agents in a markdown vault you own: search, read, write… | 4 076 | Dec 2026 |
 | [browserbasehq-mcp-browserbase](https://mcpbeat.com/mcp-servers/smithery/browserbasehq-mcp-browserbase/) | Provides cloud browser automation capabilities using Stagehand and… | 3 396 | Jul 2026 |
 | [BoostedTravel](https://mcpbeat.com/mcp-servers/boostedchat/travel/) | Flight search & booking for AI agents. 400+ airlines, $20-50 cheaper… | 2 348 | Dec 2026 |
-| [brave](https://mcpbeat.com/mcp-servers/smithery/brave/) | Visit https://brave.com/search/api/ for a free API key. Search the web… | 1 654 | Dec 2026 |
-| [Agent Swarm](https://mcpbeat.com/mcp-servers/desplega-ai/agent-swarm/) | Full Agent Swarm API and MCP server with local SQLite storage for… | 1 244 | Dec 2026 |
+| [brave](https://mcpbeat.com/mcp-servers/smithery/brave/) | Visit https://brave.com/search/api/ for a free API key. Search the web… | 1 657 | Dec 2026 |
+| [Agent Swarm](https://mcpbeat.com/mcp-servers/desplega-ai/agent-swarm/) | Full Agent Swarm API and MCP server with local SQLite storage for… | 1 267 | Dec 2026 |
 | [ref-tools-ref-tools-mcp](https://mcpbeat.com/mcp-servers/smithery/ref-tools-ref-tools-mcp/) | Provide your AI coding tools with token-efficient access to up-to-date… | 1 194 | Dec 2026 |
-| [ChiR24-unreal_mcp](https://mcpbeat.com/mcp-servers/smithery/chir24-unreal-mcp/) | Control Unreal Engine to browse assets, import content, and manage… | 1 128 | Dec 2026 |
-| [ChiR24-unreal_mcp_server](https://mcpbeat.com/mcp-servers/smithery/chir24-unreal-mcp-server/) | A comprehensive Model Context Protocol (MCP) server that enables AI… | 1 116 | Dec 2026 |
+| [ChiR24-unreal_mcp](https://mcpbeat.com/mcp-servers/smithery/chir24-unreal-mcp/) | Control Unreal Engine to browse assets, import content, and manage… | 1 129 | Dec 2026 |
+| [ChiR24-unreal_mcp_server](https://mcpbeat.com/mcp-servers/smithery/chir24-unreal-mcp-server/) | A comprehensive Model Context Protocol (MCP) server that enables AI… | 1 129 | Dec 2026 |
 | [kwatch](https://mcpbeat.com/mcp-servers/abahmed/kwatch/) | Read-only Kubernetes incidents from kwatch in your cluster: root cause… | 1 027 | Dec 2026 |
 | [Tracekit MCP gateway](https://mcpbeat.com/mcp-servers/cygnux-labs/tracekit-mcp-gateway/) | MCP gateway you deploy: a Tracekit signer decides and signs each call… | 1 009 | Dec 2026 |
-| [Second Brain](https://mcpbeat.com/mcp-servers/rahilp/second-brain/) | One memory for Claude, ChatGPT, Cursor and other MCP tools, running on… | 950 | Dec 2026 |
-| [DroidPod](https://mcpbeat.com/mcp-servers/hyunseob/droidpod/) | Turn a spare Android phone into a remote MCP server. Read screens… | 883 | Dec 2026 |
+| [Second Brain](https://mcpbeat.com/mcp-servers/rahilp/second-brain/) | One memory for Claude, ChatGPT, Cursor and other MCP tools, running on… | 966 | Dec 2026 |
+| [DroidPod](https://mcpbeat.com/mcp-servers/hyunseob/droidpod/) | Turn a spare Android phone into a remote MCP server. Read screens… | 937 | Dec 2026 |
 | [Oxynote](https://mcpbeat.com/mcp-servers/oxynote/oxynote/) | Open-source technical wiki connected to the systems it describes. Read… | 755 | Dec 2026 |
 | [hustcc-mcp-mermaid](https://mcpbeat.com/mcp-servers/smithery/hustcc-mcp-mermaid/) | Generate dynamic Mermaid diagrams and charts with AI assistance… | 657 | May 2026 |
 | [Marmot Data Catalog](https://mcpbeat.com/mcp-servers/marmotdata/marmot/) | Open-source data catalog. Search assets, explore lineage, and find… | 656 | Dec 2026 |
@@ -351,28 +351,28 @@ right now; the 50 with the most stars are below.
 | [maintenant](https://mcpbeat.com/mcp-servers/kolapsis/maintenant/) | Docker monitoring for AI agents: logs, history, alerts. Can ack alerts… | 556 | Dec 2026 |
 | [docfork-mcp](https://mcpbeat.com/mcp-servers/smithery/docfork-mcp/) | @latest documentation and code examples to 9000+ libraries for LLMs and… | 483 | Jun 2026 |
 | [docfork-mcp](https://mcpbeat.com/mcp-servers/docfork/docfork-mcp/) | Up-to-date docs for AI. DEPRECATED: Use io.github.docfork/docfork… | 483 | Jun 2026 |
-| [Levelrail](https://mcpbeat.com/mcp-servers/glincker/levelrail/) | Self-hosted MCP server for your Levelrail deployments, servers… | 473 | Dec 2026 |
+| [Levelrail](https://mcpbeat.com/mcp-servers/glincker/levelrail/) | Self-hosted MCP server for your Levelrail deployments, servers… | 478 | Dec 2026 |
 | [PlanExe](https://mcpbeat.com/mcp-servers/planexeorg/planexe/) | MCP server for generating rough-draft project plans from… | 405 | Dec 2026 |
-| [ClickHouse Loom](https://mcpbeat.com/mcp-servers/clickhouse/loom/) | Shared long-term memory, document search and a code index for AI… | 393 | Dec 2026 |
-| [HQBase](https://mcpbeat.com/mcp-servers/hqbase/hqbase/) | Connect AI agents to your self-hosted HQBase shared email workspace. | 379 | Dec 2026 |
+| [ClickHouse Loom](https://mcpbeat.com/mcp-servers/clickhouse/loom/) | Shared long-term memory, document search and a code index for AI… | 396 | Dec 2026 |
+| [HQBase](https://mcpbeat.com/mcp-servers/hqbase/hqbase/) | Connect AI agents to your self-hosted HQBase shared email workspace. | 378 | Dec 2026 |
+| [NowAIKit: MCP server for ServiceNow](https://mcpbeat.com/mcp-servers/aartiq/nowaikit/) | The #1 AI App for ServiceNow. 500+ tools and 40 AI skills for Claude… | 356 | Dec 2026 |
 | [mcp-server](https://mcpbeat.com/mcp-servers/packmind/mcp-server/) | Packmind captures, scales, and enforces your organization's technical… | 328 | Nov 2026 |
-| [Excaliself](https://mcpbeat.com/mcp-servers/maciekzygmunt/excaliself/) | Find, read, create, edit, and organize Excalidraw drawings in your… | 321 | Dec 2026 |
+| [Excaliself](https://mcpbeat.com/mcp-servers/maciekzygmunt/excaliself/) | Find, read, create, edit, and organize Excalidraw drawings in your… | 323 | Dec 2026 |
 | [Vibe Prospecting](https://mcpbeat.com/mcp-servers/explorium-ai/vibeprospecting/) | B2B company and contact data for lead lists, enrichment, research, and… | 297 | Sep 2026 |
 | [PrintStash](https://mcpbeat.com/mcp-servers/printstash/printstash/) | Let an AI assistant search, organize and print from your self-hosted… | 292 | Dec 2026 |
+| [SEOBuild On-Page](https://mcpbeat.com/mcp-servers/gbessoni/seobuild-onpage/) | Hosted SEO and AI-visibility research for on-page drafts in Claude… | 271 | Dec 2026 |
 | [Mattermost](https://mcpbeat.com/mcp-servers/mattermost/mattermost-plugin-agents/) | Official Mattermost MCP server, built into the Mattermost Agents… | 259 | Dec 2026 |
 | [zwldarren-akshare-one-mcp](https://mcpbeat.com/mcp-servers/smithery/zwldarren-akshare-one-mcp/) | Provide access to Chinese stock market data including historical… | 248 | Nov 2026 |
-| [Tetrees MCP](https://mcpbeat.com/mcp-servers/tetrees-ex/mcp/) | Own, grow and trade portable agent intelligence via TAIP/1 Packs and… | 248 | Oct 2026 |
-| [filex](https://mcpbeat.com/mcp-servers/filex/filex/) | Self-hosted file manager with a built-in MCP server for local disks… | 236 | Dec 2026 |
+| [Tetrees MCP](https://mcpbeat.com/mcp-servers/tetrees-ex/mcp/) | Own, grow and trade portable agent intelligence via TAIP/1 Packs and… | 246 | Oct 2026 |
+| [filex](https://mcpbeat.com/mcp-servers/filex/filex/) | Self-hosted file manager with a built-in MCP server for local disks… | 238 | Dec 2026 |
 | [jjlabsio-korea-stock-mcp](https://mcpbeat.com/mcp-servers/smithery/jjlabsio-korea-stock-mcp/) | Search company disclosures and financial statements from the Korean… | 204 | Nov 2026 |
-| [Fanout](https://mcpbeat.com/mcp-servers/labstack/fanout/) | Investigate OpenTelemetry traces, metrics, and logs, and manage… | 202 | Dec 2026 |
-| [Pitot](https://mcpbeat.com/mcp-servers/labstack/pitot/) | Investigate OpenTelemetry traces, metrics, and logs, and manage… | 202 | Dec 2026 |
+| [Fanout](https://mcpbeat.com/mcp-servers/labstack/fanout/) | Investigate OpenTelemetry traces, metrics, and logs, and manage… | 203 | Dec 2026 |
+| [Pitot](https://mcpbeat.com/mcp-servers/labstack/pitot/) | Investigate OpenTelemetry traces, metrics, and logs, and manage… | 203 | Dec 2026 |
 | [Dynatrace](https://mcpbeat.com/mcp-servers/dynatrace/dynatrace-for-ai/) | Connect AI assistants to Dynatrace to query observability data and… | 194 | Dec 2026 |
-| [D365 F&O X++ MCP Server](https://mcpbeat.com/mcp-servers/dynamics365ninja/d365fo-mcp-server/) | X++ code intelligence for Dynamics 365 F&O: search, object info… | 186 | Dec 2026 |
+| [D365 F&O X++ MCP Server](https://mcpbeat.com/mcp-servers/dynamics365ninja/d365fo-mcp-server/) | X++ code intelligence for Dynamics 365 F&O: search, object info… | 187 | Dec 2026 |
+| [Aldine](https://mcpbeat.com/mcp-servers/trahloff/aldine/) | Self-hosted collaborative LaTeX editor: read and edit files, typeset… | 185 | Dec 2026 |
 | [Glean Remote MCP Server](https://mcpbeat.com/mcp-servers/glean/mcp/) | Remote MCP Server that securely connects Glean Enterprise Knowledge… | 165 | Apr 2026 |
 | [ContextLattice](https://mcpbeat.com/mcp-servers/sheawinkler/contextlattice/) | Private-by-default, local-first memory/context/task orchestrator for… | 158 | Dec 2026 |
-| [CrawlHive](https://mcpbeat.com/mcp-servers/crawlhive/crawlhive/) | Memecoin safety scanner for Solana, BNB and Robinhood Chain with an… | 154 | Oct 2026 |
-| [pinkpixel-dev-web-scout-mcp](https://mcpbeat.com/mcp-servers/smithery/pinkpixel-dev-web-scout-mcp/) | Search the web and extract clean, readable text from webpages. Process… | 152 | Jul 2026 |
-| [cloudmail](https://mcpbeat.com/mcp-servers/cloudmail-hq/cloudmail/) | Read, search, draft and send mail in your self-hosted cloudmail… | 147 | Dec 2026 |
 
 ---
 
@@ -381,15 +381,16 @@ right now; the 50 with the most stars are below.
 These servers answer requests right now, while the GitHub repository they were
 published from no longer exists. You cannot read what you are about to run.
 
-| Server | What it does | Tools | Installs/wk |
+| Server | What it does | Tools | Downloads/wk |
 |---|---|---:|---:|
+| [Kosha Search](https://mcpbeat.com/mcp-servers/decover-tech/kosha/) | Search engine on S3 for AI agents: BM25, vector & hybrid search, glob… | — | — |
 | [Oya Browser](https://mcpbeat.com/mcp-servers/oyadotai/oya-browser/) | Real Chrome for coding agents over MCP: browse, replay playbooks, human… | 12 | — |
-| [livetennisapi-mcp](https://mcpbeat.com/mcp-servers/livetennisapi/livetennisapi-mcp/) | Live tennis scores, players, rankings, odds and win-probability. ATP… | 25 | 767 |
+| [livetennisapi-mcp](https://mcpbeat.com/mcp-servers/livetennisapi/livetennisapi-mcp/) | Live tennis scores, players, rankings, odds and win-probability. ATP… | 25 | 763 |
 | [mcp-server](https://mcpbeat.com/mcp-servers/apple-rag/mcp-server/) | Find Apple docs and WWDC with RAG retrieval and Jev relevance ranking… | 3 | — |
 | [Knowl](https://mcpbeat.com/mcp-servers/dat999zx/knowl/) | Persistent memory for AI agents, for code, research and everyday life… | — | 1 126 |
 | [Analook — Competitor Intelligence](https://mcpbeat.com/mcp-servers/gingiris-1031/analook/) | Competitor intelligence for AI agents — SEO, traffic, social, Product… | 19 | — |
-| [Neuronto ARD Registry: Agentic Resource Discovery (ARD) Index](https://mcpbeat.com/mcp-servers/neuronto/agents-tools-search-discovery-ard-registry-b733c3/) | Agent Resource Discovery (ARD, IETF draft) registry: search every ARD… | 5 | — |
-| [Neuronto Agentic Resource Discovery (ARD) Index](https://mcpbeat.com/mcp-servers/neuronto/agents-tools-search-discovery-ard-registry/) | Neuronto Agentic Resource Discovery ARD Index. Search every ARD… | 5 | — |
+| [Neuronto ARD Registry: Agentic Resource Discovery (ARD) Index](https://mcpbeat.com/mcp-servers/neuronto/agents-tools-search-discovery-ard-registry-b733c3/) | Agent Resource Discovery (ARD, IETF draft) registry: search every ARD… | 7 | — |
+| [Neuronto Agentic Resource Discovery (ARD) Index](https://mcpbeat.com/mcp-servers/neuronto/agents-tools-search-discovery-ard-registry/) | Neuronto Agentic Resource Discovery ARD Index. Search every ARD… | 7 | — |
 | [ContrastAPI](https://mcpbeat.com/mcp-servers/contrastcyber/api/) | Monitor CVEs, packages, domains and IPs. CVE/EPSS/KEV, SBOM, DNS/TLS… | 40 | — |
 | [Teamwork.com](https://mcpbeat.com/mcp-servers/teamwork/mcp/) | The Teamwork.com official MCP server helps teams efficiently manage… | 214 | — |
 | [AdLibrarySpy](https://mcpbeat.com/mcp-servers/psa-team-source/adlibraryspy/) | Shopify store and ad intelligence: traffic, best sellers, apps, live… | — | — |
@@ -402,7 +403,6 @@ published from no longer exists. You cannot read what you are about to run.
 | [Jus MCP](https://mcpbeat.com/mcp-servers/mcp-dir/jus-mcp/) | Brazilian legal stack in one MCP: lawsuits, court publications, case… | 7 | — |
 | [Conta Azul MCP](https://mcpbeat.com/mcp-servers/douglac/contaazul-mcp/) | Conta Azul ERP MCP — sales, customers, finance and NF-e via OAuth 2.0… | 58 | — |
 | [osc-bridge](https://mcpbeat.com/mcp-servers/roomi-fields/osc-bridge/) | OSC ↔ MIDI bridge for synthesizers and DAWs, with the SyntHub… | 37 | — |
-| [ProductClank](https://mcpbeat.com/mcp-servers/productclank/productclank/) | Boost posts and launch community growth campaigns from your AI… | 96 | — |
 
 ---
 
@@ -412,17 +412,17 @@ published from no longer exists. You cannot read what you are about to run.
 |---|---|
 | [data/top-servers.json](data/top-servers.json) | The table above, machine-readable |
 | [data/summary.json](data/summary.json) | Ecosystem totals, rebuilt nightly |
-| [mcpbeat.com/data/](https://mcpbeat.com/data/) | Everything: all 106 211 servers, 77 743 skills, daily uptime history |
+| [mcpbeat.com/data/](https://mcpbeat.com/data/) | Everything: all 107 435 servers, 77 839 skills, daily uptime history |
 
 Licensed **CC BY 4.0** — use it anywhere, credit [mcpbeat](https://mcpbeat.com).
 
 ## How the numbers are made
 
 - **Liveness** — a real MCP `initialize` handshake to every remote address, every
-  15 minutes. 429 883 467 checks so far. A refusal with an auth challenge counts as alive:
+  15 minutes. 436 937 795 checks so far. A refusal with an auth challenge counts as alive:
   the server runs, it just wants a key.
-- **Installs** — weekly downloads from npm and PyPI. Stars measure how many people
-  liked a link; downloads measure how many run the thing.
+- **Downloads** — weekly counts from npm and PyPI. They count file downloads,
+  including automated builds and repeat fetches, not people.
 - **Tools** — read from each server with `tools/list`, stored with the date.
 - **Nothing is hand-picked.** No submissions, no sponsorships, no ordering by favour.
 
