@@ -1,7 +1,7 @@
 {
   "source": "https://mcpbeat.com",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "generated": "2026-12-25T04:36:31Z",
+  "generated": "2026-12-26T04:36:21Z",
   "servers": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "url": "https://mcpbeat.com/mcp-servers/browser-use/browser-use/",
       "status": "alive",
       "uptime_30d": 100,
-      "installs_per_week": 1723211,
+      "installs_per_week": 1634429,
       "tools": 7,
       "repository": "https://github.com/browser-use/browser-use"
     },
@@ -21,7 +21,7 @@
       "url": "https://mcpbeat.com/mcp-servers/upstash/context7/",
       "status": "alive",
       "uptime_30d": 100,
-      "installs_per_week": 1618218,
+      "installs_per_week": 1315617,
       "tools": 2,
       "repository": "https://github.com/upstash/context7"
     },
@@ -32,7 +32,7 @@
       "url": "https://mcpbeat.com/mcp-servers/fettle/mcp/",
       "status": "alive",
       "uptime_30d": 100,
-      "installs_per_week": 22639,
+      "installs_per_week": 22293,
       "tools": 49,
       "repository": "https://github.com/fettlesh/monitoring-mcp"
     },
@@ -43,7 +43,7 @@
       "url": "https://mcpbeat.com/mcp-servers/voa/tiss/",
       "status": "alive",
       "uptime_30d": 100,
-      "installs_per_week": 26261,
+      "installs_per_week": 19572,
       "tools": 26,
       "repository": "https://github.com/Voa-Health/tiss"
     },
@@ -54,7 +54,7 @@
       "url": "https://mcpbeat.com/mcp-servers/firecrawl/firecrawl-mcp-server/",
       "status": "alive",
       "uptime_30d": 100,
-      "installs_per_week": 218137,
+      "installs_per_week": 171862,
       "tools": 3,
       "repository": "https://github.com/firecrawl/firecrawl-mcp-server"
     },
@@ -65,7 +65,7 @@
       "url": "https://mcpbeat.com/mcp-servers/open-winmale/wmshare/",
       "status": "alive",
       "uptime_30d": 99.9,
-      "installs_per_week": 14329,
+      "installs_per_week": 12317,
       "tools": 29,
       "repository": "https://github.com/open-winmale/wmshare"
     },
@@ -75,8 +75,8 @@
       "title": "Hermoso: Google Ads, Meta, Instagram, TikTok, YouTube and LinkedIn MCP server",
       "url": "https://mcpbeat.com/mcp-servers/hermoso-ai/hermoso/",
       "status": "alive",
-      "uptime_30d": 95.6,
-      "installs_per_week": 7743,
+      "uptime_30d": 95.5,
+      "installs_per_week": 8285,
       "tools": 250,
       "repository": "https://github.com/hermoso-ai/hermoso"
     },
@@ -86,7 +86,7 @@
       "title": "Svelte MCP",
       "url": "https://mcpbeat.com/mcp-servers/svelte/mcp/",
       "status": "alive",
-      "uptime_30d": 63.1,
+      "uptime_30d": 63.3,
       "installs_per_week": 83126,
       "tools": 4,
       "repository": "https://github.com/sveltejs/ai-tools"
@@ -98,33 +98,12 @@
       "url": "https://mcpbeat.com/mcp-servers/tokensafe/tokensafe/",
       "status": "alive",
       "uptime_30d": 100,
-      "installs_per_week": 24997,
+      "installs_per_week": 24921,
       "tools": 12,
       "repository": "https://github.com/tokensafe-dev/tokensafe"
     },
     {
       "rank": 10,
-      "name": "io.logicpacks/logicpacks",
-      "title": "LogicPacks",
-      "url": "https://mcpbeat.com/mcp-servers/logicpacks/logicpacks/",
-      "status": "alive",
-      "uptime_30d": 100,
-      "installs_per_week": 6341,
-      "tools": 35,
-      "repository": "https://github.com/Tech-Realm/logicpacks-cli"
-    },
-    {
-      "rank": 11,
-      "name": "social.atexplore/at-explore",
-      "title": "AT Explore",
-      "url": "https://mcpbeat.com/mcp-servers/atexplore/at-explore/",
-      "status": "alive",
-      "uptime_30d": 100,
-      "installs_per_week": 6200,
-      "tools": 48
-    },
-    {
-      "rank": 12,
       "name": "io.draw/mcp",
       "title": "draw.io",
       "url": "https://mcpbeat.com/mcp-servers/draw/mcp/",
@@ -133,6 +112,27 @@
       "installs_per_week": 70225,
       "tools": 4,
       "repository": "https://github.com/jgraph/drawio-mcp"
+    },
+    {
+      "rank": 11,
+      "name": "social.atexplore/at-explore",
+      "title": "AT Explore",
+      "url": "https://mcpbeat.com/mcp-servers/atexplore/at-explore/",
+      "status": "alive",
+      "uptime_30d": 100,
+      "installs_per_week": 5814,
+      "tools": 48
+    },
+    {
+      "rank": 12,
+      "name": "io.logicpacks/logicpacks",
+      "title": "LogicPacks",
+      "url": "https://mcpbeat.com/mcp-servers/logicpacks/logicpacks/",
+      "status": "alive",
+      "uptime_30d": 100,
+      "installs_per_week": 5812,
+      "tools": 35,
+      "repository": "https://github.com/Tech-Realm/logicpacks-cli"
     },
     {
       "rank": 13,
@@ -158,14 +158,14 @@
     },
     {
       "rank": 15,
-      "name": "io.github.FeraTerra/mcp-server-feraterra",
-      "title": "Fera Terra: Polymarket \u0026 Hyperliquid Whale Alpha \u0026 Wallet Audit",
-      "url": "https://mcpbeat.com/mcp-servers/feraterra/mcp-server-feraterra/",
+      "name": "app.apick/all",
+      "title": "APICK",
+      "url": "https://mcpbeat.com/mcp-servers/apick/all/",
       "status": "alive",
-      "uptime_30d": 100,
-      "installs_per_week": 4680,
-      "tools": 32,
-      "repository": "https://github.com/FeraTerra/mcp-server-feraterra"
+      "uptime_30d": 99.3,
+      "installs_per_week": 4095,
+      "tools": 699,
+      "repository": "https://github.com/lead788/apick-mcp"
     },
     {
       "rank": 16,
@@ -174,34 +174,23 @@
       "url": "https://mcpbeat.com/mcp-servers/oxylabs/oxylabs-mcp/",
       "status": "alive",
       "uptime_30d": 100,
-      "installs_per_week": 15319,
+      "installs_per_week": 15199,
       "tools": 10,
       "repository": "https://github.com/oxylabs/oxylabs-mcp"
     },
     {
       "rank": 17,
-      "name": "app.apick/all",
-      "title": "APICK",
-      "url": "https://mcpbeat.com/mcp-servers/apick/all/",
-      "status": "alive",
-      "uptime_30d": 99.3,
-      "installs_per_week": 3425,
-      "tools": 699,
-      "repository": "https://github.com/lead788/apick-mcp"
-    },
-    {
-      "rank": 18,
       "name": "com.local-mcp/local-mcp",
       "title": "LMCP",
       "url": "https://mcpbeat.com/mcp-servers/local-mcp/local-mcp/",
       "status": "alive",
       "uptime_30d": 99.8,
-      "installs_per_week": 3359,
+      "installs_per_week": 3281,
       "tools": 204,
       "repository": "https://github.com/colibird-ai/local-mcp-releases"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "io.github.ariekogan/ateam-mcp",
       "title": "A-Team",
       "url": "https://mcpbeat.com/mcp-servers/ariekogan/ateam-mcp/",
@@ -212,7 +201,7 @@
       "repository": "https://github.com/ariekogan/ateam-mcp"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "io.github.amerged-org/ohmyhost-mcp",
       "title": "ohmyho.st",
       "url": "https://mcpbeat.com/mcp-servers/amerged-org/ohmyhost-mcp/",
@@ -223,73 +212,29 @@
       "repository": "https://github.com/amerged-org/ohmyhost-mcp"
     },
     {
-      "rank": 21,
-      "name": "ai.provian/mcp",
-      "title": "Provian",
-      "url": "https://mcpbeat.com/mcp-servers/provian/mcp/",
-      "status": "alive",
-      "uptime_30d": 100,
-      "installs_per_week": 2840,
-      "tools": 69,
-      "repository": "https://github.com/LongevityManiac/provian"
-    },
-    {
-      "rank": 22,
-      "name": "io.github.ergoscan/mcp",
-      "title": "ErgoScan",
-      "url": "https://mcpbeat.com/mcp-servers/ergoscan/mcp/",
-      "status": "alive",
-      "uptime_30d": 100,
-      "installs_per_week": 3582,
-      "tools": 28,
-      "repository": "https://github.com/ergoscan/mcp"
-    },
-    {
-      "rank": 23,
-      "name": "io.github.tiptreesystems/lacuna-research-mcp",
-      "title": "Lacuna Research MCP",
-      "url": "https://mcpbeat.com/mcp-servers/tiptreesystems/lacuna-research-mcp/",
-      "status": "alive",
-      "uptime_30d": 100,
-      "installs_per_week": 7419,
-      "tools": 15,
-      "repository": "https://github.com/tiptreesystems/lacuna-research-mcp"
-    },
-    {
-      "rank": 24,
+      "rank": 20,
       "name": "io.github.getsentry/sentry-mcp",
       "title": "Sentry",
       "url": "https://mcpbeat.com/mcp-servers/getsentry/sentry-mcp/",
       "status": "alive",
       "uptime_30d": 100,
-      "installs_per_week": 239649,
+      "installs_per_week": 243312,
       "tools": 0,
       "repository": "https://github.com/getsentry/toolkit"
     },
     {
-      "rank": 25,
-      "name": "io.github.letoribo/mcp-graphql-enhanced",
-      "title": "GraphQL Enhanced MCP",
-      "url": "https://mcpbeat.com/mcp-servers/letoribo/mcp-graphql-enhanced/",
+      "rank": 21,
+      "name": "ai.skilltotal/skilltotal",
+      "title": "SkillTotal",
+      "url": "https://mcpbeat.com/mcp-servers/skilltotal/skilltotal/",
       "status": "alive",
       "uptime_30d": 100,
-      "installs_per_week": 59747,
-      "tools": 2,
-      "repository": "https://github.com/letoribo/mcp-graphql-enhanced"
+      "installs_per_week": 16778,
+      "tools": 7,
+      "repository": "https://github.com/pezhik/skilltotal"
     },
     {
-      "rank": 26,
-      "name": "io.github.FabRouter/fabrouter",
-      "title": "FabRouter",
-      "url": "https://mcpbeat.com/mcp-servers/fabrouter/fabrouter/",
-      "status": "alive",
-      "uptime_30d": 99.6,
-      "installs_per_week": 4345,
-      "tools": 22,
-      "repository": "https://github.com/FabRouter/fabrouter"
-    },
-    {
-      "rank": 27,
+      "rank": 22,
       "name": "io.github.corsur/swarm-tips",
       "title": "Swarm Tips — Lean 4 Verification, Open Benchmarks \u0026 Read-First MCP",
       "url": "https://mcpbeat.com/mcp-servers/corsur/swarm-tips/",
@@ -300,29 +245,50 @@
       "repository": "https://github.com/corsur/swarm-tips"
     },
     {
-      "rank": 28,
-      "name": "io.github.JasmyLab-JANCTION/janction-render",
-      "title": "JANCTION Render",
-      "url": "https://mcpbeat.com/mcp-servers/jasmylab-janction/janction-render/",
-      "status": "alive",
-      "uptime_30d": 99.8,
-      "installs_per_week": 6821,
-      "tools": 15,
-      "repository": "https://github.com/JasmyLab-JANCTION/janction-render"
-    },
-    {
-      "rank": 29,
-      "name": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
-      "title": "SK Data Labs \u0026 SKVerity - 46 B2B Registries \u0026 9-Chain KYB Firewall MCP",
-      "url": "https://mcpbeat.com/mcp-servers/stayfinmatch/skdatalabs-b2b-mcp/",
+      "rank": 23,
+      "name": "io.github.ergoscan/mcp",
+      "title": "ErgoScan",
+      "url": "https://mcpbeat.com/mcp-servers/ergoscan/mcp/",
       "status": "alive",
       "uptime_30d": 100,
-      "installs_per_week": 2483,
-      "tools": 43,
-      "repository": "https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp"
+      "installs_per_week": 3189,
+      "tools": 28,
+      "repository": "https://github.com/ergoscan/mcp"
     },
     {
-      "rank": 30,
+      "rank": 24,
+      "name": "io.github.letoribo/mcp-graphql-enhanced",
+      "title": "GraphQL Enhanced MCP",
+      "url": "https://mcpbeat.com/mcp-servers/letoribo/mcp-graphql-enhanced/",
+      "status": "alive",
+      "uptime_30d": 100,
+      "installs_per_week": 54342,
+      "tools": 2,
+      "repository": "https://github.com/letoribo/mcp-graphql-enhanced"
+    },
+    {
+      "rank": 25,
+      "name": "io.github.manusabbath-arch/mcp-uruguay",
+      "title": "Uruguay: datos públicos",
+      "url": "https://mcpbeat.com/mcp-servers/manusabbath-arch/mcp-uruguay/",
+      "status": "alive",
+      "uptime_30d": 100,
+      "installs_per_week": 3538,
+      "tools": 25,
+      "repository": "https://github.com/manusabbath-arch/mcp-uruguay"
+    },
+    {
+      "rank": 26,
+      "name": "com.nanxor/luftfly-mcp",
+      "title": "LuftFly",
+      "url": "https://mcpbeat.com/mcp-servers/nanxor/luftfly-mcp/",
+      "status": "alive",
+      "uptime_30d": 99.6,
+      "installs_per_week": 2382,
+      "tools": 48
+    },
+    {
+      "rank": 27,
       "name": "io.github.getcargohq/cargo",
       "title": "Cargo",
       "url": "https://mcpbeat.com/mcp-servers/getcargohq/cargo/",
@@ -332,26 +298,59 @@
       "tools": 0
     },
     {
-      "rank": 31,
-      "name": "ai.skilltotal/skilltotal",
-      "title": "SkillTotal",
-      "url": "https://mcpbeat.com/mcp-servers/skilltotal/skilltotal/",
+      "rank": 28,
+      "name": "io.github.JasmyLab-JANCTION/janction-render",
+      "title": "JANCTION Render",
+      "url": "https://mcpbeat.com/mcp-servers/jasmylab-janction/janction-render/",
       "status": "alive",
-      "uptime_30d": 100,
-      "installs_per_week": 15012,
-      "tools": 7,
-      "repository": "https://github.com/pezhik/skilltotal"
+      "uptime_30d": 99.8,
+      "installs_per_week": 6101,
+      "tools": 15,
+      "repository": "https://github.com/JasmyLab-JANCTION/janction-render"
     },
     {
-      "rank": 32,
+      "rank": 29,
+      "name": "io.github.Ikalus1988/misakanet",
+      "title": "io.github.Ikalus1988/misakanet",
+      "url": "https://mcpbeat.com/mcp-servers/ikalus1988/misakanet/",
+      "status": "alive",
+      "uptime_30d": 100,
+      "installs_per_week": 12532,
+      "tools": 8,
+      "repository": "https://github.com/Ikalus1988/MisakaNet"
+    },
+    {
+      "rank": 30,
       "name": "ai.bowmark/bowmark",
       "title": "Bowmark web data: LinkedIn, Amazon, YouTube, Reddit, Airbnb, Instagram",
       "url": "https://mcpbeat.com/mcp-servers/bowmark/bowmark/",
       "status": "alive",
       "uptime_30d": 99.5,
-      "installs_per_week": 4638,
+      "installs_per_week": 4579,
       "tools": 19,
       "repository": "https://github.com/bowmark-ai/skill"
+    },
+    {
+      "rank": 31,
+      "name": "io.github.tiptreesystems/lacuna-research-mcp",
+      "title": "Lacuna Research MCP",
+      "url": "https://mcpbeat.com/mcp-servers/tiptreesystems/lacuna-research-mcp/",
+      "status": "alive",
+      "uptime_30d": 100,
+      "installs_per_week": 5849,
+      "tools": 15,
+      "repository": "https://github.com/tiptreesystems/lacuna-research-mcp"
+    },
+    {
+      "rank": 32,
+      "name": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
+      "title": "SK Data Labs \u0026 SKVerity - 46 B2B Registries \u0026 9-Chain KYB Firewall MCP",
+      "url": "https://mcpbeat.com/mcp-servers/stayfinmatch/skdatalabs-b2b-mcp/",
+      "status": "alive",
+      "uptime_30d": 100,
+      "installs_per_week": 2137,
+      "tools": 43,
+      "repository": "https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp"
     },
     {
       "rank": 33,
@@ -366,28 +365,61 @@
     },
     {
       "rank": 34,
+      "name": "io.github.FabRouter/fabrouter",
+      "title": "FabRouter",
+      "url": "https://mcpbeat.com/mcp-servers/fabrouter/fabrouter/",
+      "status": "alive",
+      "uptime_30d": 99.6,
+      "installs_per_week": 3670,
+      "tools": 22,
+      "repository": "https://github.com/FabRouter/fabrouter"
+    },
+    {
+      "rank": 35,
       "name": "io.rugmunch/pry",
       "title": "Pry — Web Scraping, Browser Automation \u0026 Data Intelligence MCP",
       "url": "https://mcpbeat.com/mcp-servers/rugmunch/pry/",
       "status": "alive",
       "uptime_30d": 100,
-      "installs_per_week": 2057,
+      "installs_per_week": 2076,
       "tools": 103,
       "repository": "https://github.com/Rug-Munch-Media-LLC/pryscraper"
     },
     {
-      "rank": 35,
+      "rank": 36,
+      "name": "app.apiguru/amazon-data",
+      "title": "Apiguru Amazon Data",
+      "url": "https://mcpbeat.com/mcp-servers/apiguru/amazon-data/",
+      "status": "alive",
+      "uptime_30d": 100,
+      "installs_per_week": 2930,
+      "tools": 26,
+      "repository": "https://github.com/apiguru-app/agent-kit"
+    },
+    {
+      "rank": 37,
+      "name": "ai.provian/mcp",
+      "title": "Provian",
+      "url": "https://mcpbeat.com/mcp-servers/provian/mcp/",
+      "status": "alive",
+      "uptime_30d": 100,
+      "installs_per_week": 2070,
+      "tools": 69,
+      "repository": "https://github.com/LongevityManiac/provian"
+    },
+    {
+      "rank": 38,
       "name": "io.github.nteract/semiotic",
       "title": "Semiotic",
       "url": "https://mcpbeat.com/mcp-servers/nteract/semiotic/",
       "status": "alive",
       "uptime_30d": 100,
-      "installs_per_week": 19198,
+      "installs_per_week": 19349,
       "tools": 5,
       "repository": "https://github.com/nteract/semiotic"
     },
     {
-      "rank": 36,
+      "rank": 39,
       "name": "io.github.Clipform/mcp-server",
       "title": "Clipform",
       "url": "https://mcpbeat.com/mcp-servers/clipform/mcp-server/",
@@ -398,18 +430,40 @@
       "repository": "https://github.com/Clipform/mcp-server"
     },
     {
-      "rank": 37,
+      "rank": 40,
       "name": "io.github.JerBouma/financedatabase",
       "title": "Finance Database",
       "url": "https://mcpbeat.com/mcp-servers/jerbouma/financedatabase/",
       "status": "alive",
       "uptime_30d": 100,
-      "installs_per_week": 11325,
+      "installs_per_week": 11373,
       "tools": 8,
       "repository": "https://github.com/JerBouma/FinanceDatabase"
     },
     {
-      "rank": 38,
+      "rank": 41,
+      "name": "com.blackveilsecurity/dns",
+      "title": "BlackVeil DNS \u0026 Email Security Scanner",
+      "url": "https://mcpbeat.com/mcp-servers/blackveilsecurity/dns/",
+      "status": "alive",
+      "uptime_30d": 99.9,
+      "installs_per_week": 2022,
+      "tools": 83,
+      "repository": "https://github.com/MadaBurns/bv-mcp"
+    },
+    {
+      "rank": 42,
+      "name": "io.github.aslanklc04/agichainai-agent-tools",
+      "title": "AGIChainAI",
+      "url": "https://mcpbeat.com/mcp-servers/aslanklc04/agichainai-agent-tools/",
+      "status": "alive",
+      "uptime_30d": 100,
+      "installs_per_week": 1999,
+      "tools": 59,
+      "repository": "https://github.com/aslanklc04/agichainai-agent-tools"
+    },
+    {
+      "rank": 43,
       "name": "io.github.ZenRows/zenrows-mcp",
       "title": "io.github.ZenRows/zenrows-mcp",
       "url": "https://mcpbeat.com/mcp-servers/zenrows/zenrows-mcp/",
@@ -420,18 +474,18 @@
       "repository": "https://github.com/ZenRows/zenrows-mcp"
     },
     {
-      "rank": 39,
+      "rank": 44,
       "name": "ai.borealhost/mcp",
       "title": "BorealHost",
       "url": "https://mcpbeat.com/mcp-servers/borealhost/mcp/",
       "status": "alive",
       "uptime_30d": 99.8,
-      "installs_per_week": 1965,
+      "installs_per_week": 1976,
       "tools": 190,
       "repository": "https://github.com/alainsvrd/borealhost-mcp"
     },
     {
-      "rank": 40,
+      "rank": 45,
       "name": "ai.luw/mcp",
       "title": "Luw.ai",
       "url": "https://mcpbeat.com/mcp-servers/luw/mcp/",
@@ -442,73 +496,73 @@
       "repository": "https://github.com/Luvi-io/luw-mcp"
     },
     {
-      "rank": 41,
-      "name": "io.github.aslanklc04/agichainai-agent-tools",
-      "title": "AGIChainAI",
-      "url": "https://mcpbeat.com/mcp-servers/aslanklc04/agichainai-agent-tools/",
-      "status": "alive",
-      "uptime_30d": 100,
-      "installs_per_week": 1956,
-      "tools": 53,
-      "repository": "https://github.com/aslanklc04/agichainai-agent-tools"
-    },
-    {
-      "rank": 42,
+      "rank": 46,
       "name": "io.github.biocatalystfeed/biocatalystfeed",
       "title": "BioCatalystFeed",
       "url": "https://mcpbeat.com/mcp-servers/biocatalystfeed/biocatalystfeed/",
       "status": "alive",
       "uptime_30d": 100,
-      "installs_per_week": 2303,
+      "installs_per_week": 2267,
       "tools": 30,
       "repository": "https://github.com/biocatalystfeed/biocatalystfeed"
     },
     {
-      "rank": 43,
-      "name": "io.github.cyanheads/pubmed-mcp-server",
-      "title": "io.github.cyanheads/pubmed-mcp-server",
-      "url": "https://mcpbeat.com/mcp-servers/cyanheads/pubmed-mcp-server/",
-      "status": "alive",
-      "uptime_30d": 98.3,
-      "installs_per_week": 6753,
-      "tools": 12,
-      "repository": "https://github.com/cyanheads/pubmed-mcp-server"
-    },
-    {
-      "rank": 44,
-      "name": "io.github.manusabbath-arch/mcp-uruguay",
-      "title": "Uruguay: datos públicos",
-      "url": "https://mcpbeat.com/mcp-servers/manusabbath-arch/mcp-uruguay/",
-      "status": "alive",
-      "uptime_30d": 100,
-      "installs_per_week": 2597,
-      "tools": 26,
-      "repository": "https://github.com/manusabbath-arch/mcp-uruguay"
-    },
-    {
-      "rank": 45,
-      "name": "com.statsmapped/public-data",
-      "title": "StatsMapped Public Data",
-      "url": "https://mcpbeat.com/mcp-servers/statsmapped/public-data/",
-      "status": "alive",
-      "uptime_30d": 100,
-      "installs_per_week": 7985,
-      "tools": 10,
-      "repository": "https://github.com/ActiveGuy/statsmapped-mcp"
-    },
-    {
-      "rank": 46,
+      "rank": 47,
       "name": "io.github.olegantonov/congresso-mcp",
       "title": "Congresso Aberto",
       "url": "https://mcpbeat.com/mcp-servers/olegantonov/congresso-mcp/",
       "status": "alive",
       "uptime_30d": 100,
-      "installs_per_week": 2428,
+      "installs_per_week": 2636,
       "tools": 26,
       "repository": "https://github.com/olegantonov/congresso-mcp"
     },
     {
-      "rank": 47,
+      "rank": 48,
+      "name": "com.testingbot/mcp-server",
+      "title": "TestingBot",
+      "url": "https://mcpbeat.com/mcp-servers/testingbot/mcp-server/",
+      "status": "alive",
+      "uptime_30d": 100,
+      "installs_per_week": 1707,
+      "tools": 55,
+      "repository": "https://github.com/testingbot/mcp-server"
+    },
+    {
+      "rank": 49,
+      "name": "com.statsmapped/public-data",
+      "title": "StatsMapped Public Data",
+      "url": "https://mcpbeat.com/mcp-servers/statsmapped/public-data/",
+      "status": "alive",
+      "uptime_30d": 100,
+      "installs_per_week": 7252,
+      "tools": 10,
+      "repository": "https://github.com/ActiveGuy/statsmapped-mcp"
+    },
+    {
+      "rank": 50,
+      "name": "io.github.cyanheads/pubmed-mcp-server",
+      "title": "io.github.cyanheads/pubmed-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/cyanheads/pubmed-mcp-server/",
+      "status": "alive",
+      "uptime_30d": 98.4,
+      "installs_per_week": 5865,
+      "tools": 12,
+      "repository": "https://github.com/cyanheads/pubmed-mcp-server"
+    },
+    {
+      "rank": 51,
+      "name": "io.github.lazarus426666/toolshield-audit",
+      "title": "ToolShield Audit",
+      "url": "https://mcpbeat.com/mcp-servers/lazarus426666/toolshield-audit/",
+      "status": "alive",
+      "uptime_30d": 100,
+      "installs_per_week": 9245,
+      "tools": 8,
+      "repository": "https://github.com/lazarus426666/toolshield-audit"
+    },
+    {
+      "rank": 52,
       "name": "ai.shumi/mcp",
       "title": "ai.shumi/mcp",
       "url": "https://mcpbeat.com/mcp-servers/shumi/mcp/",
@@ -519,7 +573,7 @@
       "repository": "https://github.com/shumi-ai/shumi-mcp"
     },
     {
-      "rank": 48,
+      "rank": 53,
       "name": "io.github.atomsai/pyai",
       "title": "PyAI Voice AI",
       "url": "https://mcpbeat.com/mcp-servers/atomsai/pyai/",
@@ -530,80 +584,26 @@
       "repository": "https://github.com/atomsai/pyai-plugin"
     },
     {
-      "rank": 49,
-      "name": "com.nanxor/luftfly-mcp",
-      "title": "LuftFly",
-      "url": "https://mcpbeat.com/mcp-servers/nanxor/luftfly-mcp/",
-      "status": "alive",
-      "uptime_30d": 99.6,
-      "installs_per_week": 1565,
-      "tools": 47
-    },
-    {
-      "rank": 50,
+      "rank": 54,
       "name": "io.github.Aleks-Ya/anki-addons-mcp",
       "title": "Anki Addons",
       "url": "https://mcpbeat.com/mcp-servers/aleks-ya/anki-addons-mcp/",
       "status": "alive",
       "uptime_30d": 100,
-      "installs_per_week": 2549,
+      "installs_per_week": 2448,
       "tools": 23,
       "repository": "https://github.com/Aleks-Ya/anki-addons-mcp"
     },
     {
-      "rank": 51,
-      "name": "com.blackveilsecurity/dns",
-      "title": "BlackVeil DNS \u0026 Email Security Scanner",
-      "url": "https://mcpbeat.com/mcp-servers/blackveilsecurity/dns/",
-      "status": "alive",
-      "uptime_30d": 99.9,
-      "installs_per_week": 1509,
-      "tools": 83,
-      "repository": "https://github.com/MadaBurns/bv-mcp"
-    },
-    {
-      "rank": 52,
-      "name": "io.github.Synter-Media-AI/synter-ads",
-      "title": "io.github.Synter-Media-AI/synter-ads",
-      "url": "https://mcpbeat.com/mcp-servers/synter-media-ai/synter-ads/",
-      "status": "alive",
-      "uptime_30d": 99.9,
-      "installs_per_week": 1457,
-      "tools": 235,
-      "repository": "https://github.com/Synter-Media-AI/mcp-server"
-    },
-    {
-      "rank": 53,
-      "name": "org.synthub/osc-bridge",
-      "title": "osc-bridge",
-      "url": "https://mcpbeat.com/mcp-servers/synthub/osc-bridge/",
-      "status": "alive",
-      "uptime_30d": 97.3,
-      "installs_per_week": 1453,
-      "tools": 37,
-      "repository": "https://gitlab.com/Roomi-Fields/osc-bridge"
-    },
-    {
-      "rank": 54,
+      "rank": 55,
       "name": "com.sapiensinteticos/sapiens",
       "title": "Sapiens Sintéticos",
       "url": "https://mcpbeat.com/mcp-servers/sapiensinteticos/sapiens/",
       "status": "alive",
       "uptime_30d": 99.8,
-      "installs_per_week": 1668,
+      "installs_per_week": 1763,
       "tools": 30,
       "repository": "https://github.com/inhabitants/sapiens-mcp"
-    },
-    {
-      "rank": 55,
-      "name": "io.github.lazarus426666/toolshield-audit",
-      "title": "ToolShield Audit",
-      "url": "https://mcpbeat.com/mcp-servers/lazarus426666/toolshield-audit/",
-      "status": "alive",
-      "uptime_30d": 100,
-      "installs_per_week": 7845,
-      "tools": 8,
-      "repository": "https://github.com/lazarus426666/toolshield-audit"
     },
     {
       "rank": 56,
@@ -612,52 +612,52 @@
       "url": "https://mcpbeat.com/mcp-servers/snagfolk/snagfolk/",
       "status": "alive",
       "uptime_30d": 99.8,
-      "installs_per_week": 1379,
+      "installs_per_week": 1404,
       "tools": 44
     },
     {
       "rank": 57,
+      "name": "org.synthub/osc-bridge",
+      "title": "osc-bridge",
+      "url": "https://mcpbeat.com/mcp-servers/synthub/osc-bridge/",
+      "status": "alive",
+      "uptime_30d": 97.6,
+      "installs_per_week": 1403,
+      "tools": 37,
+      "repository": "https://gitlab.com/Roomi-Fields/osc-bridge"
+    },
+    {
+      "rank": 58,
+      "name": "io.github.henrylee746/ottawamcp",
+      "title": "Ottawa transit",
+      "url": "https://mcpbeat.com/mcp-servers/henrylee746/ottawamcp/",
+      "status": "alive",
+      "uptime_30d": 99.7,
+      "installs_per_week": 4830,
+      "tools": 12,
+      "repository": "https://github.com/henrylee746/ottawamcp"
+    },
+    {
+      "rank": 59,
       "name": "io.github.Linked-API/linkedapi-mcp",
       "title": "Linked API",
       "url": "https://mcpbeat.com/mcp-servers/linked-api/linkedapi-mcp/",
       "status": "alive",
       "uptime_30d": 100,
-      "installs_per_week": 1356,
+      "installs_per_week": 1329,
       "tools": 121,
       "repository": "https://github.com/Linked-API/linkedapi-mcp"
     },
     {
-      "rank": 58,
-      "name": "io.github.Ikalus1988/misakanet",
-      "title": "io.github.Ikalus1988/misakanet",
-      "url": "https://mcpbeat.com/mcp-servers/ikalus1988/misakanet/",
-      "status": "alive",
-      "uptime_30d": 100,
-      "installs_per_week": 7584,
-      "tools": 8,
-      "repository": "https://github.com/Ikalus1988/MisakaNet"
-    },
-    {
-      "rank": 59,
-      "name": "com.the13f/mcp",
-      "title": "The 13F",
-      "url": "https://mcpbeat.com/mcp-servers/the13f/mcp/",
-      "status": "alive",
-      "uptime_30d": 100,
-      "installs_per_week": 1903,
-      "tools": 26,
-      "repository": "https://github.com/pickelfintech/the13f-mcp"
-    },
-    {
       "rank": 60,
-      "name": "io.github.paulieb89/property-shared",
-      "title": "UK Property Data",
-      "url": "https://mcpbeat.com/mcp-servers/paulieb89/property-shared/",
+      "name": "io.github.Synter-Media-AI/synter-ads",
+      "title": "io.github.Synter-Media-AI/synter-ads",
+      "url": "https://mcpbeat.com/mcp-servers/synter-media-ai/synter-ads/",
       "status": "alive",
-      "uptime_30d": 98.7,
-      "installs_per_week": 1871,
-      "tools": 26,
-      "repository": "https://github.com/paulieb89/property-shared"
+      "uptime_30d": 99.9,
+      "installs_per_week": 1305,
+      "tools": 235,
+      "repository": "https://github.com/Synter-Media-AI/mcp-server"
     },
     {
       "rank": 61,
@@ -665,7 +665,7 @@
       "title": "io.github.microsoft/playwright-mcp",
       "url": "https://mcpbeat.com/mcp-servers/microsoft/playwright-mcp/",
       "status": "local",
-      "installs_per_week": 13767116,
+      "installs_per_week": 13019245,
       "tools": 0,
       "repository": "https://github.com/microsoft/playwright-mcp"
     },
@@ -675,7 +675,7 @@
       "title": "io.github.firebase/firebase-mcp",
       "url": "https://mcpbeat.com/mcp-servers/firebase/firebase-mcp/",
       "status": "local",
-      "installs_per_week": 5871779,
+      "installs_per_week": 5671134,
       "tools": 0,
       "repository": "https://github.com/firebase/firebase-tools"
     },
@@ -685,7 +685,7 @@
       "title": "Storybook MCP Addon",
       "url": "https://mcpbeat.com/mcp-servers/storybookjs/addon-mcp/",
       "status": "local",
-      "installs_per_week": 4216883,
+      "installs_per_week": 3826620,
       "tools": 0,
       "repository": "https://github.com/storybookjs/mcp"
     },
@@ -695,7 +695,7 @@
       "title": "Chrome DevTools MCP",
       "url": "https://mcpbeat.com/mcp-servers/chromedevtools/chrome-devtools-mcp/",
       "status": "local",
-      "installs_per_week": 3696770,
+      "installs_per_week": 3419558,
       "tools": 0,
       "repository": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
     },
@@ -705,7 +705,7 @@
       "title": "Fallow",
       "url": "https://mcpbeat.com/mcp-servers/fallow-rs/fallow/",
       "status": "local",
-      "installs_per_week": 3280918,
+      "installs_per_week": 3216655,
       "tools": 0,
       "repository": "https://github.com/fallow-rs/fallow"
     },
@@ -715,7 +715,7 @@
       "title": "agent-device",
       "url": "https://mcpbeat.com/mcp-servers/callstackincubator/agent-device/",
       "status": "local",
-      "installs_per_week": 1733797,
+      "installs_per_week": 1695759,
       "tools": 0,
       "repository": "https://github.com/callstack/agent-device"
     },
@@ -725,7 +725,7 @@
       "title": "e2e",
       "url": "https://mcpbeat.com/mcp-servers/tester-army/e2e/",
       "status": "local",
-      "installs_per_week": 1593458,
+      "installs_per_week": 1612746,
       "tools": 0,
       "repository": "https://github.com/e2e-inc/e2e"
     },
@@ -735,22 +735,12 @@
       "title": "Desktop Commander",
       "url": "https://mcpbeat.com/mcp-servers/wonderwhy-er/desktop-commander/",
       "status": "local",
-      "installs_per_week": 1333273,
+      "installs_per_week": 1539036,
       "tools": 0,
       "repository": "https://github.com/wonderwhy-er/DesktopCommanderMCP"
     },
     {
       "rank": 69,
-      "name": "io.github.colorjs/color-space",
-      "title": "color-space",
-      "url": "https://mcpbeat.com/mcp-servers/colorjs/color-space/",
-      "status": "local",
-      "installs_per_week": 1256471,
-      "tools": 0,
-      "repository": "https://github.com/colorjs/color-space"
-    },
-    {
-      "rank": 70,
       "name": "io.github.modelcontextprotocol/server-filesystem",
       "title": "Filesystem",
       "url": "https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-filesystem/",
@@ -758,6 +748,16 @@
       "installs_per_week": 1232732,
       "tools": 0,
       "repository": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+      "rank": 70,
+      "name": "io.github.colorjs/color-space",
+      "title": "color-space",
+      "url": "https://mcpbeat.com/mcp-servers/colorjs/color-space/",
+      "status": "local",
+      "installs_per_week": 1166680,
+      "tools": 0,
+      "repository": "https://github.com/colorjs/color-space"
     },
     {
       "rank": 71,
@@ -775,7 +775,7 @@
       "title": "io.snyk/mcp",
       "url": "https://mcpbeat.com/mcp-servers/snyk/mcp/",
       "status": "local",
-      "installs_per_week": 803220,
+      "installs_per_week": 750090,
       "tools": 0,
       "repository": "https://github.com/snyk/studio-mcp"
     },
@@ -785,7 +785,7 @@
       "title": "AWS MCP Server",
       "url": "https://mcpbeat.com/mcp-servers/aws/mcp-proxy-for-aws/",
       "status": "local",
-      "installs_per_week": 689312,
+      "installs_per_week": 697712,
       "tools": 0
     },
     {
@@ -804,29 +804,29 @@
       "title": "io.github.team-telnyx/telnyx",
       "url": "https://mcpbeat.com/mcp-servers/team-telnyx/telnyx/",
       "status": "local",
-      "installs_per_week": 533479,
+      "installs_per_week": 505321,
       "tools": 0,
       "repository": "https://github.com/team-telnyx/telnyx-node"
     },
     {
       "rank": 76,
-      "name": "io.github.mongodb-js/mongodb-mcp-server",
-      "title": "io.github.mongodb-js/mongodb-mcp-server",
-      "url": "https://mcpbeat.com/mcp-servers/mongodb-js/mongodb-mcp-server/",
-      "status": "local",
-      "installs_per_week": 481996,
-      "tools": 0,
-      "repository": "https://github.com/mongodb-js/mongodb-mcp-server"
-    },
-    {
-      "rank": 77,
       "name": "io.github.dgunning/edgartools",
       "title": "EdgarTools (Python library)",
       "url": "https://mcpbeat.com/mcp-servers/dgunning/edgartools/",
       "status": "local",
-      "installs_per_week": 481222,
+      "installs_per_week": 495382,
       "tools": 0,
       "repository": "https://github.com/dgunning/edgartools"
+    },
+    {
+      "rank": 77,
+      "name": "io.github.mongodb-js/mongodb-mcp-server",
+      "title": "io.github.mongodb-js/mongodb-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/mongodb-js/mongodb-mcp-server/",
+      "status": "local",
+      "installs_per_week": 491228,
+      "tools": 0,
+      "repository": "https://github.com/mongodb-js/mongodb-mcp-server"
     },
     {
       "rank": 78,
@@ -834,7 +834,7 @@
       "title": "Scrapling MCP Server",
       "url": "https://mcpbeat.com/mcp-servers/d4vinci/scrapling/",
       "status": "local",
-      "installs_per_week": 442203,
+      "installs_per_week": 449248,
       "tools": 0,
       "repository": "https://github.com/D4Vinci/Scrapling"
     },
@@ -844,7 +844,7 @@
       "title": "Repomix",
       "url": "https://mcpbeat.com/mcp-servers/yamadashy/repomix/",
       "status": "local",
-      "installs_per_week": 387957,
+      "installs_per_week": 347732,
       "tools": 0,
       "repository": "https://github.com/yamadashy/repomix"
     },
@@ -854,21 +854,12 @@
       "title": "REA",
       "url": "https://mcpbeat.com/mcp-servers/morluto/rea/",
       "status": "local",
-      "installs_per_week": 323623,
+      "installs_per_week": 312100,
       "tools": 0,
       "repository": "https://github.com/morluto/rea"
     },
     {
       "rank": 81,
-      "name": "ai.momentic/momentic-web",
-      "title": "Momentic web testing",
-      "url": "https://mcpbeat.com/mcp-servers/momentic/momentic-web/",
-      "status": "local",
-      "installs_per_week": 318086,
-      "tools": 0
-    },
-    {
-      "rank": 82,
       "name": "io.github.modelcontextprotocol/server-everything",
       "title": "Everything",
       "url": "https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-everything/",
@@ -878,17 +869,16 @@
       "repository": "https://github.com/modelcontextprotocol/servers"
     },
     {
-      "rank": 83,
-      "name": "io.github.zereight/gitlab-mcp",
-      "title": "GitLab MCP Server",
-      "url": "https://mcpbeat.com/mcp-servers/zereight/gitlab-mcp/",
+      "rank": 82,
+      "name": "ai.momentic/momentic-web",
+      "title": "Momentic web testing",
+      "url": "https://mcpbeat.com/mcp-servers/momentic/momentic-web/",
       "status": "local",
-      "installs_per_week": 257760,
-      "tools": 0,
-      "repository": "https://github.com/zereight/gitlab-mcp"
+      "installs_per_week": 266559,
+      "tools": 0
     },
     {
-      "rank": 84,
+      "rank": 83,
       "name": "io.github.modelcontextprotocol/server-sequential-thinking",
       "title": "Sequential Thinking",
       "url": "https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-sequential-thinking/",
@@ -898,57 +888,37 @@
       "repository": "https://github.com/modelcontextprotocol/servers"
     },
     {
+      "rank": 84,
+      "name": "io.github.CursorTouch/Windows-MCP",
+      "title": "io.github.CursorTouch/Windows-MCP",
+      "url": "https://mcpbeat.com/mcp-servers/cursortouch/windows-mcp/",
+      "status": "local",
+      "installs_per_week": 245812,
+      "tools": 0,
+      "repository": "https://github.com/CursorTouch/Windows-MCP"
+    },
+    {
       "rank": 85,
       "name": "io.github.vercel/next-devtools-mcp",
       "title": "io.github.vercel/next-devtools-mcp",
       "url": "https://mcpbeat.com/mcp-servers/vercel/next-devtools-mcp/",
       "status": "local",
-      "installs_per_week": 245740,
+      "installs_per_week": 230748,
       "tools": 0,
       "repository": "https://github.com/vercel/next-devtools-mcp"
     },
     {
       "rank": 86,
-      "name": "io.github.CursorTouch/Windows-MCP",
-      "title": "io.github.CursorTouch/Windows-MCP",
-      "url": "https://mcpbeat.com/mcp-servers/cursortouch/windows-mcp/",
+      "name": "io.github.zereight/gitlab-mcp",
+      "title": "GitLab MCP Server",
+      "url": "https://mcpbeat.com/mcp-servers/zereight/gitlab-mcp/",
       "status": "local",
-      "installs_per_week": 243684,
+      "installs_per_week": 219589,
       "tools": 0,
-      "repository": "https://github.com/CursorTouch/Windows-MCP"
+      "repository": "https://github.com/zereight/gitlab-mcp"
     },
     {
       "rank": 87,
-      "name": "io.github.modelcontextprotocol/server-fetch",
-      "title": "Fetch",
-      "url": "https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-fetch/",
-      "status": "local",
-      "installs_per_week": 215305,
-      "tools": 0,
-      "repository": "https://github.com/modelcontextprotocol/servers"
-    },
-    {
-      "rank": 88,
-      "name": "io.github.GLips/Figma-Context-MCP",
-      "title": "io.github.GLips/Figma-Context-MCP",
-      "url": "https://mcpbeat.com/mcp-servers/glips/figma-context-mcp/",
-      "status": "local",
-      "installs_per_week": 212912,
-      "tools": 0,
-      "repository": "https://github.com/GLips/Figma-Context-MCP"
-    },
-    {
-      "rank": 89,
-      "name": "io.github.vndee/llm-sandbox",
-      "title": "LLM Sandbox",
-      "url": "https://mcpbeat.com/mcp-servers/vndee/llm-sandbox/",
-      "status": "local",
-      "installs_per_week": 207164,
-      "tools": 0,
-      "repository": "https://github.com/vndee/llm-sandbox"
-    },
-    {
-      "rank": 90,
       "name": "io.github.modelcontextprotocol/server-memory",
       "title": "Memory",
       "url": "https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-memory/",
@@ -958,24 +928,54 @@
       "repository": "https://github.com/modelcontextprotocol/servers"
     },
     {
-      "rank": 91,
+      "rank": 88,
       "name": "io.github.seadonggyun4/truthound",
       "title": "Truthound",
       "url": "https://mcpbeat.com/mcp-servers/seadonggyun4/truthound/",
       "status": "local",
-      "installs_per_week": 201754,
+      "installs_per_week": 201528,
       "tools": 0,
       "repository": "https://github.com/seadonggyun4/truthound"
     },
     {
-      "rank": 92,
+      "rank": 89,
+      "name": "io.github.vndee/llm-sandbox",
+      "title": "LLM Sandbox",
+      "url": "https://mcpbeat.com/mcp-servers/vndee/llm-sandbox/",
+      "status": "local",
+      "installs_per_week": 197503,
+      "tools": 0,
+      "repository": "https://github.com/vndee/llm-sandbox"
+    },
+    {
+      "rank": 90,
+      "name": "io.github.GLips/Figma-Context-MCP",
+      "title": "io.github.GLips/Figma-Context-MCP",
+      "url": "https://mcpbeat.com/mcp-servers/glips/figma-context-mcp/",
+      "status": "local",
+      "installs_per_week": 196220,
+      "tools": 0,
+      "repository": "https://github.com/GLips/Figma-Context-MCP"
+    },
+    {
+      "rank": 91,
       "name": "io.github.seleniumbase/seleniumbase",
       "title": "SeleniumBase MCP",
       "url": "https://mcpbeat.com/mcp-servers/seleniumbase/seleniumbase/",
       "status": "local",
-      "installs_per_week": 195438,
+      "installs_per_week": 196181,
       "tools": 0,
       "repository": "https://github.com/seleniumbase/SeleniumBase"
+    },
+    {
+      "rank": 92,
+      "name": "io.github.modelcontextprotocol/server-fetch",
+      "title": "Fetch",
+      "url": "https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-fetch/",
+      "status": "local",
+      "installs_per_week": 184295,
+      "tools": 0,
+      "repository": "https://github.com/modelcontextprotocol/servers"
     },
     {
       "rank": 93,
@@ -983,21 +983,12 @@
       "title": "io.github.hypothesi/mcp-server-tauri",
       "url": "https://mcpbeat.com/mcp-servers/hypothesi/mcp-server-tauri/",
       "status": "local",
-      "installs_per_week": 188389,
+      "installs_per_week": 174551,
       "tools": 0,
       "repository": "https://github.com/hypothesi/mcp-server-tauri"
     },
     {
       "rank": 94,
-      "name": "io.github.perplexityai/mcp-server",
-      "title": "Perplexity API Platform (moved to ai.perplexity/mcp-server)",
-      "url": "https://mcpbeat.com/mcp-servers/perplexityai/mcp-server/",
-      "status": "local",
-      "installs_per_week": 173467,
-      "tools": 0
-    },
-    {
-      "rank": 95,
       "name": "com.microsoft/azure",
       "title": "Azure MCP Server",
       "url": "https://mcpbeat.com/mcp-servers/microsoft/azure/",
@@ -1007,12 +998,21 @@
       "repository": "https://github.com/microsoft/mcp"
     },
     {
+      "rank": 95,
+      "name": "io.github.perplexityai/mcp-server",
+      "title": "Perplexity API Platform (moved to ai.perplexity/mcp-server)",
+      "url": "https://mcpbeat.com/mcp-servers/perplexityai/mcp-server/",
+      "status": "local",
+      "installs_per_week": 170490,
+      "tools": 0
+    },
+    {
       "rank": 96,
       "name": "io.github.modelcontextprotocol/server-time",
       "title": "Time",
       "url": "https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-time/",
       "status": "local",
-      "installs_per_week": 151738,
+      "installs_per_week": 154761,
       "tools": 0,
       "repository": "https://github.com/modelcontextprotocol/servers"
     },
@@ -1022,39 +1022,39 @@
       "title": "io.github.nrwl/nx-mcp",
       "url": "https://mcpbeat.com/mcp-servers/nrwl/nx-mcp/",
       "status": "local",
-      "installs_per_week": 128094,
+      "installs_per_week": 120688,
       "tools": 0,
       "repository": "https://github.com/nrwl/nx-console"
     },
     {
       "rank": 98,
-      "name": "io.github.modelcontextprotocol/server-git",
-      "title": "Git",
-      "url": "https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-git/",
-      "status": "local",
-      "installs_per_week": 124399,
-      "tools": 0,
-      "repository": "https://github.com/modelcontextprotocol/servers"
-    },
-    {
-      "rank": 99,
-      "name": "app.capgo/cli",
-      "title": "Capgo CLI",
-      "url": "https://mcpbeat.com/mcp-servers/capgo/cli/",
-      "status": "local",
-      "installs_per_week": 118464,
-      "tools": 0,
-      "repository": "https://github.com/Cap-go/mcp"
-    },
-    {
-      "rank": 100,
       "name": "io.github.homeassistant-ai/ha-mcp",
       "title": "io.github.homeassistant-ai/ha-mcp",
       "url": "https://mcpbeat.com/mcp-servers/homeassistant-ai/ha-mcp/",
       "status": "local",
-      "installs_per_week": 116607,
+      "installs_per_week": 117985,
       "tools": 0,
       "repository": "https://github.com/homeassistant-ai/ha-mcp"
+    },
+    {
+      "rank": 99,
+      "name": "io.github.modelcontextprotocol/server-git",
+      "title": "Git",
+      "url": "https://mcpbeat.com/mcp-servers/modelcontextprotocol/server-git/",
+      "status": "local",
+      "installs_per_week": 114808,
+      "tools": 0,
+      "repository": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+      "rank": 100,
+      "name": "io.github.chrisryugj/kordoc",
+      "title": "kordoc",
+      "url": "https://mcpbeat.com/mcp-servers/chrisryugj/kordoc/",
+      "status": "local",
+      "installs_per_week": 109724,
+      "tools": 0,
+      "repository": "https://github.com/chrisryugj/kordoc"
     }
   ]
 }
