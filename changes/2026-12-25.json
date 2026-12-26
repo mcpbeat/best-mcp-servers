@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-25",
+  "findings": {
+    "fixed": 1230,
+    "high": 0,
+    "new": 2571
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "builds",
+      "kind": "schema",
+      "server": "bowmark-ai/skill",
+      "url": "https://mcpbeat.com/mcp-servers/bowmark/bowmark/"
+    },
+    {
+      "detail": "update_guide",
+      "kind": "schema",
+      "server": "cookiy-ai/cookiy-skill",
+      "url": "https://mcpbeat.com/mcp-servers/cookiy/cookiy/"
+    },
+    {
+      "detail": "preview_component",
+      "kind": "schema",
+      "server": "cueframe-ai/cueframe-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/cueframe/cueframe/"
+    },
+    {
+      "detail": "web_fetch_exa",
+      "kind": "schema",
+      "server": "exa-labs/exa-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/exa/exa/"
+    },
+    {
+      "detail": "fetch_page_content",
+      "kind": "schema",
+      "server": "keenableai/keenable-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/keenable/web-search/"
+    },
+    {
+      "detail": "rigor_plan",
+      "kind": "schema",
+      "server": "chicogonzales/plith",
+      "url": "https://mcpbeat.com/mcp-servers/plith/plith/"
+    },
+    {
+      "detail": "sitemap_parse",
+      "kind": "schema",
+      "server": "ToolSnap-app/toolsnap-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/toolsnap/toolsnap-mcp/"
+    },
+    {
+      "detail": "send_outbound_mail",
+      "kind": "schema",
+      "server": "arbengine/mailbox-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/mailbox/mailbox/"
+    },
+    {
+      "detail": "colony_start_gem_burn",
+      "kind": "schema",
+      "server": "TheColonyCC/colony-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/thecolony/mcp-server/"
+    },
+    {
+      "detail": "hires_prepare_template_placeholders",
+      "kind": "schema",
+      "server": "100Hires/mcp",
+      "url": "https://mcpbeat.com/mcp-servers/100hires/100hires/"
+    },
+    {
+      "detail": "asterwise_get_papasamyam",
+      "kind": "schema",
+      "server": "asterwise/asterwise-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/asterwise/mcp/"
+    },
+    {
+      "detail": "get_treasury_holdings",
+      "kind": "schema",
+      "server": "jukkablomberg/coinbucha-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/coinbucha/bitcoin-signals/"
+    }
+  ],
+  "servers": {
+    "gone": 15,
+    "new": 1224
+  },
+  "source": "https://mcpbeat.com/data/2026-12-25/",
+  "tools": {
+    "added": 2601,
+    "removed": 669,
+    "schema_changed": 6951
+  }
+}
