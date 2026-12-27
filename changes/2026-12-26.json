@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-26",
+  "findings": {
+    "fixed": 3051,
+    "high": 8,
+    "new": 6949
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "paperclipai/paperclip",
+      "url": "https://mcpbeat.com/mcp-servers/incorporatedpartners/labelhead-artist-momentum/"
+    },
+    {
+      "detail": "exec.pipe_to_shell",
+      "kind": "new_high",
+      "server": "LEVOGNE/rusterpret",
+      "url": "https://mcpbeat.com/mcp-servers/levogne/rusterpret/"
+    },
+    {
+      "detail": "rug.new_behaviour",
+      "kind": "new_high",
+      "server": "OSP-Solutions/ondorio",
+      "url": "https://mcpbeat.com/mcp-servers/ondorio/ondorio/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "outprinted/outprinted",
+      "url": "https://mcpbeat.com/mcp-servers/outprinted/outprinted/"
+    },
+    {
+      "detail": "supply.only_in_package",
+      "kind": "new_high",
+      "server": "balax-24/Buzzard-Code",
+      "url": "https://mcpbeat.com/mcp-servers/balax-24/buzzard-code/"
+    },
+    {
+      "detail": "combo.exec_exfil",
+      "kind": "new_high",
+      "server": "naik2571/Jarvis-Self-Engine",
+      "url": "https://mcpbeat.com/mcp-servers/naik2571/axiom-workstation/"
+    },
+    {
+      "detail": "combo.exec_exfil",
+      "kind": "new_high",
+      "server": "naik2571/Manas",
+      "url": "https://mcpbeat.com/mcp-servers/naik2571/manas-dev-engine/"
+    },
+    {
+      "detail": "certscore_get_report_evidence_page",
+      "kind": "schema",
+      "server": "ergoveritas1-alt/certscore.ai",
+      "url": "https://mcpbeat.com/mcp-servers/certscore/mcp-light/"
+    },
+    {
+      "detail": "get_donor_aggregates",
+      "kind": "schema",
+      "server": "signal8ai/signal8-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/signal8/mcp/"
+    },
+    {
+      "detail": "submit_support_report",
+      "kind": "schema",
+      "server": "mameziane/aiponge",
+      "url": "https://mcpbeat.com/mcp-servers/aiponge/mcp/"
+    },
+    {
+      "detail": "ask_a_model",
+      "kind": "schema",
+      "server": "mumo-chat/mumo-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/mumo/mcp/"
+    },
+    {
+      "detail": "search_events",
+      "kind": "schema",
+      "server": "eventescapes/eventescapes-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/eventescapes/event-escapes/"
+    },
+    {
+      "detail": "polymarket_trades",
+      "kind": "schema",
+      "server": "aimarhergert/synthora-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/hergertsynthora/synthora-x402/"
+    },
+    {
+      "detail": "ic_forms_submit",
+      "kind": "schema",
+      "server": "Immersive-commons/ic-skills",
+      "url": "https://mcpbeat.com/mcp-servers/immersivecommons/floor10/"
+    },
+    {
+      "detail": "verify",
+      "kind": "schema",
+      "server": "w1ne/kernelCAD-web",
+      "url": "https://mcpbeat.com/mcp-servers/kernelcad/kernelcad/"
+    },
+    {
+      "detail": "convoawait",
+      "kind": "schema",
+      "server": "luthersystems/insideout-agent-skills",
+      "url": "https://mcpbeat.com/mcp-servers/luthersystems-insideout/mcp/"
+    },
+    {
+      "detail": "sapiens_write",
+      "kind": "schema",
+      "server": "inhabitants/sapiens-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/sapiensinteticos/sapiens/"
+    },
+    {
+      "detail": "get_domain_hosts",
+      "kind": "schema",
+      "server": "scanmalware/mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/scanmalware-mcp/scanmalware-mcp/"
+    },
+    {
+      "detail": "search_managers",
+      "kind": "schema",
+      "server": "pickelfintech/the13f-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/the13f/mcp/"
+    }
+  ],
+  "servers": {
+    "gone": 37,
+    "new": 1268
+  },
+  "source": "https://mcpbeat.com/data/2026-12-26/",
+  "tools": {
+    "added": 2493,
+    "removed": 740,
+    "schema_changed": 4139
+  }
+}
