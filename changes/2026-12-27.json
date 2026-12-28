@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-27",
+  "findings": {
+    "fixed": 1674,
+    "high": 0,
+    "new": 3900
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "run",
+      "kind": "schema",
+      "server": "bowmark-ai/skill",
+      "url": "https://mcpbeat.com/mcp-servers/bowmark/bowmark/"
+    },
+    {
+      "detail": "create_agent",
+      "kind": "schema",
+      "server": "CallMCP/callmcp",
+      "url": "https://mcpbeat.com/mcp-servers/callmcp/server/"
+    },
+    {
+      "detail": "get_filing_exhibits",
+      "kind": "schema",
+      "server": "signal8ai/signal8-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/signal8/mcp/"
+    },
+    {
+      "detail": "get_preview",
+      "kind": "schema",
+      "server": "lksrz/cnvs-whiteboard-skills",
+      "url": "https://mcpbeat.com/mcp-servers/cnvs/whiteboard/"
+    },
+    {
+      "detail": "market_stats",
+      "kind": "schema",
+      "server": "Evlek/evlek-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/evlek/mcp-server/"
+    },
+    {
+      "detail": "sonar_scan_competitor",
+      "kind": "schema",
+      "server": "trysonar/mcp",
+      "url": "https://mcpbeat.com/mcp-servers/trysonar/sonar/"
+    },
+    {
+      "detail": "nfe_emitir",
+      "kind": "schema",
+      "server": "BrasilNFe/brasilnfe-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/com-brasilnfe/fiscal/"
+    },
+    {
+      "detail": "check_job_status",
+      "kind": "schema",
+      "server": "BizVerify/bizverify-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/bizverify/mcp/"
+    },
+    {
+      "detail": "run_session",
+      "kind": "schema",
+      "server": "browser-use/browser-use",
+      "url": "https://mcpbeat.com/mcp-servers/browser-use/browser-use/"
+    },
+    {
+      "detail": "cierre_cerrar_org",
+      "kind": "schema",
+      "server": "danioni/coordinalo-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/coordinalo/mcp-server/"
+    },
+    {
+      "detail": "get_event",
+      "kind": "schema",
+      "server": "xyver/daedal-map",
+      "url": "https://mcpbeat.com/mcp-servers/daedalmap/county-map/"
+    },
+    {
+      "detail": "update_task",
+      "kind": "schema",
+      "server": "Tekgnosis/GnosisMemory",
+      "url": "https://mcpbeat.com/mcp-servers/gnosismemory/memory/"
+    }
+  ],
+  "servers": {
+    "gone": 21,
+    "new": 1186
+  },
+  "source": "https://mcpbeat.com/data/2026-12-27/",
+  "tools": {
+    "added": 2487,
+    "removed": 1821,
+    "schema_changed": 5662
+  }
+}
