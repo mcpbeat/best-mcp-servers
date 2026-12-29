@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-28",
+  "findings": {
+    "fixed": 2530,
+    "high": 6,
+    "new": 5173
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "rug.new_behaviour",
+      "kind": "new_high",
+      "server": "ODU33104/rive-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/odu33104/rive-mcp/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "astandrik/local-ydb-toolkit",
+      "url": "https://mcpbeat.com/mcp-servers/astandrik/local-ydb-mcp/"
+    },
+    {
+      "detail": "rug.new_behaviour",
+      "kind": "new_high",
+      "server": "sheetxl/sheetxl",
+      "url": "https://mcpbeat.com/mcp-servers/sheetxl/sheetxl/"
+    },
+    {
+      "detail": "rug.new_install_hook",
+      "kind": "new_high",
+      "server": "all3n2601/deskhand-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/all3n2601/deskhand-mcp/"
+    },
+    {
+      "detail": "combo.exec_obfuscated",
+      "kind": "new_high",
+      "server": "motionbyjeske/ae-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/motionbyjeske/ae-mcp/"
+    },
+    {
+      "detail": "find_sap_clients",
+      "kind": "schema",
+      "server": "analyticslegends/analytics-legends-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/analyticslegends/sap-analytics/"
+    },
+    {
+      "detail": "cancel_booking",
+      "kind": "schema",
+      "server": "autonomad-ai/autonomad",
+      "url": "https://mcpbeat.com/mcp-servers/autonomad/travel/"
+    },
+    {
+      "detail": "create_schema_from_description",
+      "kind": "schema",
+      "server": "TOT-Concept/mcp-server-entity-enricher",
+      "url": "https://mcpbeat.com/mcp-servers/entityenricher/enricher/"
+    },
+    {
+      "detail": "list_contacts",
+      "kind": "schema",
+      "server": "FlowCastle/telegram-bot-templates",
+      "url": "https://mcpbeat.com/mcp-servers/flowcastle/flowcastle/"
+    },
+    {
+      "detail": "list_kavel_models",
+      "kind": "schema",
+      "server": "hanshs474/kavel-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/kavel/kavel-mcp/"
+    },
+    {
+      "detail": "get_summaries",
+      "kind": "schema",
+      "server": "memoket/memoket-backend-go",
+      "url": "https://mcpbeat.com/mcp-servers/memoket/memoket/"
+    },
+    {
+      "detail": "get_bulk_minute_bars",
+      "kind": "schema",
+      "server": "signal8ai/signal8-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/signal8/mcp/"
+    },
+    {
+      "detail": "write_source_files",
+      "kind": "schema",
+      "server": "thomasbillen-netizen/vibedeploy-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/vibedeploy/vibedeploy/"
+    },
+    {
+      "detail": "search_medicines",
+      "kind": "schema",
+      "server": "techgardeners/atlarium-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/atlarium/habitat-database/"
+    },
+    {
+      "detail": "get_energy_prices",
+      "kind": "schema",
+      "server": "azmartone671/dchub-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/dchub/mcp-server/"
+    },
+    {
+      "detail": "adw.catalog_get",
+      "kind": "schema",
+      "server": "btabiado/adw-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/alpinedataworks/adw-intelligence-server/"
+    },
+    {
+      "detail": "get_liquidations",
+      "kind": "schema",
+      "server": "bykarantelicom/bykaranteli-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/bykaranteli/mcp/"
+    }
+  ],
+  "servers": {
+    "gone": 28,
+    "new": 1155
+  },
+  "source": "https://mcpbeat.com/data/2026-12-28/",
+  "tools": {
+    "added": 2215,
+    "removed": 1153,
+    "schema_changed": 6755
+  }
+}
