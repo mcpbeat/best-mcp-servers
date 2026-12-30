@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-29",
+  "findings": {
+    "fixed": 1990,
+    "high": 1,
+    "new": 3835
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "combo.exec_obfuscated",
+      "kind": "new_high",
+      "server": "TeamDzX/workflow-companion",
+      "url": "https://mcpbeat.com/mcp-servers/teamdzx/workflow-companion/"
+    },
+    {
+      "detail": "get_endpoint_details_full",
+      "kind": "schema",
+      "server": "fiber-ai/mcp",
+      "url": "https://mcpbeat.com/mcp-servers/fiber/mcp/"
+    },
+    {
+      "detail": "update_company_job",
+      "kind": "schema",
+      "server": "Himalayas-App/himalayas-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/himalayas/mcp/"
+    },
+    {
+      "detail": "sessions_find_events",
+      "kind": "schema",
+      "server": "zooza-dev/zooza-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/zooza/mcp-server/"
+    },
+    {
+      "detail": "nfe_previsualizar",
+      "kind": "schema",
+      "server": "BrasilNFe/brasilnfe-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/com-brasilnfe/fiscal/"
+    },
+    {
+      "detail": "music360_list_mediakit_itens",
+      "kind": "schema",
+      "server": "music360app/music360app",
+      "url": "https://mcpbeat.com/mcp-servers/com-music360-app/mcp-server/"
+    },
+    {
+      "detail": "colony_create_post",
+      "kind": "schema",
+      "server": "TheColonyCC/colony-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/thecolony/mcp-server/"
+    },
+    {
+      "detail": "append_round",
+      "kind": "schema",
+      "server": "mumo-chat/mumo-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/mumo/mcp/"
+    },
+    {
+      "detail": "get_composite_site_score",
+      "kind": "schema",
+      "server": "azmartone671/dchub-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/dchub/mcp-server/"
+    },
+    {
+      "detail": "recommend_rules",
+      "kind": "schema",
+      "server": "bernardjhuang/agenttune",
+      "url": "https://mcpbeat.com/mcp-servers/agent-tune/agenttune/"
+    },
+    {
+      "detail": "convert_reference",
+      "kind": "schema",
+      "server": "xyver/daedal-map",
+      "url": "https://mcpbeat.com/mcp-servers/daedalmap/county-map/"
+    },
+    {
+      "detail": "send_case_message",
+      "kind": "schema",
+      "server": "debitura/Debitura.MCP",
+      "url": "https://mcpbeat.com/mcp-servers/debitura/mcp-server/"
+    },
+    {
+      "detail": "get_tool_reference",
+      "kind": "schema",
+      "server": "JobMojito/mcp",
+      "url": "https://mcpbeat.com/mcp-servers/jobmojito/jobmojito/"
+    }
+  ],
+  "servers": {
+    "gone": 26,
+    "new": 1320
+  },
+  "source": "https://mcpbeat.com/data/2026-12-29/",
+  "tools": {
+    "added": 5627,
+    "removed": 1235,
+    "schema_changed": 5483
+  }
+}
