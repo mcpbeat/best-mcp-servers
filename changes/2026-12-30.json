@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-30",
+  "findings": {
+    "fixed": 6589,
+    "high": 5,
+    "new": 10476
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "rug.new_behaviour",
+      "kind": "new_high",
+      "server": "flisk-sh/flisk-cli",
+      "url": "https://mcpbeat.com/mcp-servers/flisk-sh/flisk/"
+    },
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "ghorbelhamdi/buddy-android",
+      "url": "https://mcpbeat.com/mcp-servers/ghorbelhamdi/buddy-phone-bridge/"
+    },
+    {
+      "detail": "rug.new_behaviour",
+      "kind": "new_high",
+      "server": "n24q02m/workspace",
+      "url": "https://mcpbeat.com/mcp-servers/n24q02m/workspace/"
+    },
+    {
+      "detail": "rug.new_behaviour",
+      "kind": "new_high",
+      "server": "disabro/mokt",
+      "url": "https://mcpbeat.com/mcp-servers/disabro/mokt/"
+    },
+    {
+      "detail": "exec.pipe_to_shell",
+      "kind": "new_high",
+      "server": "nyszyedel/sprig-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/nyszyedel/sprig-mcp/"
+    },
+    {
+      "detail": "query_knowledge_graph",
+      "kind": "schema",
+      "server": "analyticslegends/analytics-legends-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/analyticslegends/sap-analytics/"
+    },
+    {
+      "detail": "run",
+      "kind": "schema",
+      "server": "bowmark-ai/skill",
+      "url": "https://mcpbeat.com/mcp-servers/bowmark/bowmark/"
+    },
+    {
+      "detail": "search_images",
+      "kind": "schema",
+      "server": "Ed-Relight/memestack-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/memestack/mcp/"
+    },
+    {
+      "detail": "trends___get_context",
+      "kind": "schema",
+      "server": "trendsmcp-ai/amazon-trends-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/trendsmcp/amazon/"
+    },
+    {
+      "detail": "trends___get_context",
+      "kind": "schema",
+      "server": "trendsmcp-ai/app-store-trends-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/trendsmcp/app-store/"
+    },
+    {
+      "detail": "trends___get_context",
+      "kind": "schema",
+      "server": "trendsmcp-ai/Trends-MCP",
+      "url": "https://mcpbeat.com/mcp-servers/trendsmcp/competitor-tracking/"
+    },
+    {
+      "detail": "trends___get_context",
+      "kind": "schema",
+      "server": "trendsmcp-ai/Trends-MCP",
+      "url": "https://mcpbeat.com/mcp-servers/trendsmcp/content-strategy/"
+    },
+    {
+      "detail": "trends___get_context",
+      "kind": "schema",
+      "server": "trendsmcp-ai/Trends-MCP",
+      "url": "https://mcpbeat.com/mcp-servers/trendsmcp/crypto/"
+    },
+    {
+      "detail": "trends___get_context",
+      "kind": "schema",
+      "server": "trendsmcp-ai/Trends-MCP",
+      "url": "https://mcpbeat.com/mcp-servers/trendsmcp/ecommerce/"
+    },
+    {
+      "detail": "trends___get_context",
+      "kind": "schema",
+      "server": "trendsmcp-ai/google-trends-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/trendsmcp/google-trends/"
+    },
+    {
+      "detail": "trends___get_context",
+      "kind": "schema",
+      "server": "trendsmcp-ai/Trends-MCP",
+      "url": "https://mcpbeat.com/mcp-servers/trendsmcp/market-research/"
+    },
+    {
+      "detail": "trends___get_context",
+      "kind": "schema",
+      "server": "trendsmcp-ai/news-sentiment-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/trendsmcp/news-sentiment/"
+    }
+  ],
+  "servers": {
+    "gone": 37,
+    "new": 1408
+  },
+  "source": "https://mcpbeat.com/data/2026-12-30/",
+  "tools": {
+    "added": 2468,
+    "removed": 1538,
+    "schema_changed": 6626
+  }
+}
