@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-31",
+  "findings": {
+    "fixed": 1817,
+    "high": 1,
+    "new": 4827
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "rug.new_behaviour",
+      "kind": "new_high",
+      "server": "grethel-labs/excaliplant",
+      "url": "https://mcpbeat.com/mcp-servers/grethel-labs/excaliplant/"
+    },
+    {
+      "detail": "create_schema_from_sample",
+      "kind": "schema",
+      "server": "TOT-Concept/mcp-server-entity-enricher",
+      "url": "https://mcpbeat.com/mcp-servers/entityenricher/enricher/"
+    },
+    {
+      "detail": "rigor_execute",
+      "kind": "schema",
+      "server": "chicogonzales/plith",
+      "url": "https://mcpbeat.com/mcp-servers/plith/plith/"
+    },
+    {
+      "detail": "get_listing_events",
+      "kind": "schema",
+      "server": "signal8ai/signal8-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/signal8/mcp/"
+    },
+    {
+      "detail": "check_recalls",
+      "kind": "schema",
+      "server": "cardog-ai/mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/cardog/mcp/"
+    },
+    {
+      "detail": "read_source_files",
+      "kind": "schema",
+      "server": "thomasbillen-netizen/vibedeploy-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/vibedeploy/vibedeploy/"
+    },
+    {
+      "detail": "colony_request_removal",
+      "kind": "schema",
+      "server": "TheColonyCC/colony-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/thecolony/mcp-server/"
+    },
+    {
+      "detail": "get_changes",
+      "kind": "schema",
+      "server": "azmartone671/dchub-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/dchub/mcp-server/"
+    },
+    {
+      "detail": "search_domains",
+      "kind": "schema",
+      "server": "Sambel/catchdoms-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/catchdoms/expired-domains/"
+    },
+    {
+      "detail": "references_of",
+      "kind": "schema",
+      "server": "citestamp/mcp",
+      "url": "https://mcpbeat.com/mcp-servers/citestamp/citestamp/"
+    },
+    {
+      "detail": "get_cost_seg_quote",
+      "kind": "schema",
+      "server": "costsegsmart/cost-seg-smart-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/costsegsmart/cost-seg-smart/"
+    },
+    {
+      "detail": "fifteen_min_board",
+      "kind": "schema",
+      "server": "predictionmarketspicks/mcp",
+      "url": "https://mcpbeat.com/mcp-servers/predictionmarketspicks/quant/"
+    },
+    {
+      "detail": "find_paid_service",
+      "kind": "schema",
+      "server": "jalcodev/nohumans-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/nohumans/registry/"
+    }
+  ],
+  "servers": {
+    "gone": 31,
+    "new": 1290
+  },
+  "source": "https://mcpbeat.com/data/2026-12-31/",
+  "tools": {
+    "added": 2656,
+    "removed": 1182,
+    "schema_changed": 7729
+  }
+}
