@@ -1,0 +1,105 @@
+{
+  "date": "2027-01-01",
+  "findings": {
+    "fixed": 1413,
+    "high": 3,
+    "new": 3074
+  },
+  "licence": "CC BY 4.0",
+  "notable": [
+    {
+      "detail": "destroy.fs",
+      "kind": "new_high",
+      "server": "apenugon/chronovm",
+      "url": "https://mcpbeat.com/mcp-servers/apenugon/chronovm/"
+    },
+    {
+      "detail": "docker.privileged",
+      "kind": "new_high",
+      "server": "tobiasosDev/gespann-core",
+      "url": "https://mcpbeat.com/mcp-servers/gespann/gespann/"
+    },
+    {
+      "detail": "projects_search",
+      "kind": "schema",
+      "server": "CMS87/epinu-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/epinu/epinu/"
+    },
+    {
+      "detail": "create_entity_records",
+      "kind": "schema",
+      "server": "finestructure-ai/claude-plugin",
+      "url": "https://mcpbeat.com/mcp-servers/finestructure/fine-structure/"
+    },
+    {
+      "detail": "realty_notice_text",
+      "kind": "schema",
+      "server": "sallim-app/korea-realty",
+      "url": "https://mcpbeat.com/mcp-servers/sallim/korea-realty/"
+    },
+    {
+      "detail": "nfse_emitir",
+      "kind": "schema",
+      "server": "BrasilNFe/brasilnfe-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/com-brasilnfe/fiscal/"
+    },
+    {
+      "detail": "search_documents",
+      "kind": "schema",
+      "server": "ArchieAngelBeWithUs-prog/operandi-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/operandi/operandi/"
+    },
+    {
+      "detail": "colony_get_marketplace_payment",
+      "kind": "schema",
+      "server": "TheColonyCC/colony-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/thecolony/mcp-server/"
+    },
+    {
+      "detail": "execute_plan",
+      "kind": "schema",
+      "server": "azmartone671/dchub-mcp-server",
+      "url": "https://mcpbeat.com/mcp-servers/dchub/mcp-server/"
+    },
+    {
+      "detail": "register",
+      "kind": "schema",
+      "server": "ee324/a2awire",
+      "url": "https://mcpbeat.com/mcp-servers/a2awire/a2awire/"
+    },
+    {
+      "detail": "compare_providers",
+      "kind": "schema",
+      "server": "ntlgnc/Agentery-Plugin",
+      "url": "https://mcpbeat.com/mcp-servers/agentery/agentery/"
+    },
+    {
+      "detail": "asterwise_get_compatibility",
+      "kind": "schema",
+      "server": "asterwise/asterwise-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/asterwise/mcp/"
+    },
+    {
+      "detail": "validate",
+      "kind": "schema",
+      "server": "babyblueviper1/invinoveritas-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/babyblueviper/invinoveritas/"
+    },
+    {
+      "detail": "start_checkout",
+      "kind": "schema",
+      "server": "droplinked/droplinked-mcp",
+      "url": "https://mcpbeat.com/mcp-servers/droplinked-mcp/server/"
+    }
+  ],
+  "servers": {
+    "gone": 31,
+    "new": 1019
+  },
+  "source": "https://mcpbeat.com/data/2027-01-01/",
+  "tools": {
+    "added": 3734,
+    "removed": 695,
+    "schema_changed": 4265
+  }
+}
